@@ -20299,7 +20299,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/api/catalog/media/$digest"
 			],
 			preloads: [
-				"/assets/index-3yqkfHtQ.js",
+				"/assets/index-C_JufrBt.js",
 				"/assets/rolldown-runtime-hePW80VL.js",
 				"/assets/text-f1wxz183ckq7qtl7-DR2rnJ_v.js",
 				"/assets/preload-helper-ILokx1PP.js",
@@ -20336,7 +20336,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			scripts: [{ attrs: {
 				type: "module",
 				async: !0,
-				src: "/assets/index-3yqkfHtQ.js"
+				src: "/assets/index-C_JufrBt.js"
 			} }]
 		},
 		"/_app": {
@@ -20365,7 +20365,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/_app/install/github/$owner/$repo"
 			],
 			preloads: [
-				"/assets/_app-MFO64aEe.js",
+				"/assets/_app-B6qQ0Q5v.js",
 				"/assets/useLocation-yuGeqzEg.js",
 				"/assets/badge-dq8bx752b9dp7dst-DEMjLPt2.js",
 				"/assets/ArrowCircleUp.es-_-GHKsIl.js",
@@ -20380,16 +20380,16 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/Sparkle.es-BZADIY1T.js",
 				"/assets/Star.es-DOCdM_iI.js",
 				"/assets/Storefront.es-xg_wThEP.js",
-				"/assets/auth-layout-D2XB-JeI.js",
+				"/assets/auth-layout-BKrofHMd.js",
 				"/assets/layer-dialog-j5ywmzs46ccg6oqy-UMsT8bKE.js",
-				"/assets/settings-nav-Btr4vjQo.js",
+				"/assets/settings-nav-BVu067MW.js",
 				"/assets/live-job-IcpWxwLl.js",
 				"/assets/timestamp-C1b90rYk.js",
 				"/assets/display-name-B9G9KstV.js",
-				"/assets/status-dot-BdC2GCCy.js",
+				"/assets/status-dot-7G4Q6QsF.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/markdown-u3yWZwrS.js",
-				"/assets/use-color-mode-DUlS0bCc.js",
+				"/assets/use-color-mode-D08V-eV1.js",
 				"/assets/hash-target-Bo-28uEI.js",
 				"/assets/catalog-media-o9OKpGwu.js"
 			]
@@ -20398,11 +20398,11 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/forgot-password.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/forgot-password-B321Dtyb.js",
+				"/assets/forgot-password-iHpuTZqP.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/Key.es-DTwA2yWt.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
-				"/assets/auth-layout-D2XB-JeI.js",
+				"/assets/auth-layout-BKrofHMd.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/recovery-messages-Dw5lWgyP.js",
 				"/assets/password-input-kR_QNty2.js"
@@ -20412,9 +20412,9 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/login.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/login-X3vWMwJG.js",
+				"/assets/login-DxJz9TOO.js",
 				"/assets/Fingerprint.es-D9cJ9X_P.js",
-				"/assets/auth-layout-D2XB-JeI.js",
+				"/assets/auth-layout-BKrofHMd.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/sign-in-errors-Cic_IwWo.js",
 				"/assets/password-input-kR_QNty2.js"
@@ -20424,8 +20424,8 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/reset-password.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/reset-password-CQgXGlhv.js",
-				"/assets/auth-layout-D2XB-JeI.js",
+				"/assets/reset-password-CH8wk5gp.js",
+				"/assets/auth-layout-BKrofHMd.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/recovery-messages-Dw5lWgyP.js",
 				"/assets/password-input-kR_QNty2.js"
@@ -20435,14 +20435,14 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/setup.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/setup-uPvs4mSS.js",
+				"/assets/setup-BK7g2omo.js",
 				"/assets/wildcard-domain-input-DLO9cp5A.js",
 				"/assets/SignOut.es-BWAddG2H.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
-				"/assets/auth-layout-D2XB-JeI.js",
+				"/assets/auth-layout-BKrofHMd.js",
 				"/assets/radio-35dx7y6rjrezbjsp-CFBjQ_XQ.js",
 				"/assets/client-CabN1jrJ.js",
-				"/assets/schemas-CQItf7aB.js",
+				"/assets/schemas-BlVHyWDP.js",
 				"/assets/sign-in-errors-Cic_IwWo.js",
 				"/assets/password-input-kR_QNty2.js"
 			]
@@ -20451,24 +20451,24 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/index.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_app-DdebQBLg.js",
+				"/assets/_app-DCK5fjx_.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
-				"/assets/job-started-BydGpgup.js",
+				"/assets/job-started-DVO3SJqp.js",
 				"/assets/Copy.es-Crz9-2Ku.js",
 				"/assets/Package.es-D_Lg86oN.js",
-				"/assets/pause-resume-buttons-CIHuHmET.js",
-				"/assets/docs-link-D3C5kzgZ.js",
+				"/assets/pause-resume-buttons-DAb07ebh.js",
+				"/assets/docs-link-D3fCm43-.js",
 				"/assets/page-header-Ch80HcZf.js",
 				"/assets/capability-rows-B9k-kyE-.js",
 				"/assets/section-vzNxDtx7.js",
-				"/assets/update-banner-Btk47uLs.js",
+				"/assets/update-banner-D2Eyeifb.js",
 				"/assets/attention-format-rfE1If5b.js",
 				"/assets/attention-DFBlS6mh.js",
 				"/assets/attention-copy-BskeFIAe.js",
 				"/assets/format-C0jomU3t.js",
 				"/assets/connection-view-Cp41gZZo.js",
-				"/assets/use-optimistic-dismiss-DvBpDt0p.js",
+				"/assets/use-optimistic-dismiss-DtIb6-4P.js",
 				"/assets/installCanvasRenderer-B9zg246J.js"
 			]
 		},
@@ -20476,12 +20476,12 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/apps/$installId.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_installId-CaO617nQ.js",
+				"/assets/_installId-hG-9YqPV.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
-				"/assets/job-started-BydGpgup.js",
-				"/assets/cron-triggers-field-BkKNNAwq.js",
-				"/assets/unusual-factors-HYaqjT93.js",
+				"/assets/job-started-DVO3SJqp.js",
+				"/assets/cron-triggers-field-C1UOkvSg.js",
+				"/assets/unusual-factors-0gUlvbfm.js",
 				"/assets/origin-badge-BEJAe_fX.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
@@ -20489,11 +20489,11 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/Key.es-DTwA2yWt.js",
 				"/assets/Trash.es-DPiMwAX3.js",
 				"/assets/Package.es-D_Lg86oN.js",
-				"/assets/pause-resume-buttons-CIHuHmET.js",
+				"/assets/pause-resume-buttons-DAb07ebh.js",
 				"/assets/wildcard-domain-input-DLO9cp5A.js",
 				"/assets/Plus.es-BX4ElIRL.js",
 				"/assets/cost-Rc-HQZrq.js",
-				"/assets/docs-link-D3C5kzgZ.js",
+				"/assets/docs-link-D3fCm43-.js",
 				"/assets/input-group-fjr4r5ax0x78ppax-DxzpTj3e.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
 				"/assets/select-futox5zqr3r80y9a-CHjU_u73.js",
@@ -20507,13 +20507,13 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/zone-hostname-field-DT7iLkZF.js",
 				"/assets/section-vzNxDtx7.js",
 				"/assets/format-ClX3Gheg.js",
-				"/assets/update-banner-Btk47uLs.js",
+				"/assets/update-banner-D2Eyeifb.js",
 				"/assets/auto-update-BKN5me7X.js",
 				"/assets/install-again-Qe2YMTyq.js",
 				"/assets/attention-format-rfE1If5b.js",
 				"/assets/attention-DFBlS6mh.js",
 				"/assets/description-list-CQ5EvSnJ.js",
-				"/assets/external-domains.functions-DxnrvbiV.js",
+				"/assets/external-domains.functions-BLcyKN1L.js",
 				"/assets/use-account-id-CHyE8_ap.js",
 				"/assets/attention-copy-BskeFIAe.js",
 				"/assets/status-badge-DXCmQkFu.js",
@@ -20524,17 +20524,18 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/catalog/$slug.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_slug-BUftjPG3.js",
-				"/assets/job-started-BydGpgup.js",
+				"/assets/_slug-BvTtANVg.js",
+				"/assets/job-started-DVO3SJqp.js",
 				"/assets/BookOpen.es-Cqp5gDs2.js",
 				"/assets/CaretLeft.es-CBc2lQV3.js",
-				"/assets/install-form-zvjokPx_.js",
+				"/assets/cron-triggers-field-C1UOkvSg.js",
+				"/assets/install-form-CvkQSS2C.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
 				"/assets/GithubLogo.es-1jiInLfn.js",
 				"/assets/Globe.es-BvR9bl_4.js",
 				"/assets/Package.es-D_Lg86oN.js",
 				"/assets/Plus.es-BX4ElIRL.js",
-				"/assets/docs-link-D3C5kzgZ.js",
+				"/assets/docs-link-D3fCm43-.js",
 				"/assets/sandbox-first-1-NnbQe5.js",
 				"/assets/source-build-fields-CKjHlQ6k.js",
 				"/assets/page-header-Ch80HcZf.js",
@@ -20550,17 +20551,17 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 		"/_app/install/$slug": {
 			filePath: "src/routes/_app/install/$slug.tsx",
 			children: void 0,
-			preloads: ["/assets/_slug-Cf-1VmXE.js", "/assets/install-link-problem-CalhGqyZ.js"]
+			preloads: ["/assets/_slug-C8zt_5Cv.js", "/assets/install-link-problem-CalhGqyZ.js"]
 		},
 		"/_app/jobs/$jobId": {
 			filePath: "src/routes/_app/jobs/$jobId.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_jobId-BdBbB8o5.js",
+				"/assets/_jobId-BXHZWhyc.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
-				"/assets/docs-link-D3C5kzgZ.js",
+				"/assets/docs-link-D3fCm43-.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
 				"/assets/code-eu8kzwqnlhoyin24-CB-LY80h.js",
 				"/assets/responsive-table-CX1AfI2O.js",
@@ -20578,64 +20579,64 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/settings/account.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/account-DDA0asKM.js",
-				"/assets/settings-pages-B8KOtadB.js",
+				"/assets/account-DraY5ohf.js",
+				"/assets/settings-pages-QJOutQcj.js",
 				"/assets/capability-rows-B9k-kyE-.js"
 			]
 		},
 		"/_app/settings/anonymous-report": {
 			filePath: "src/routes/_app/settings/anonymous-report.tsx",
 			children: void 0,
-			preloads: ["/assets/anonymous-report-CQYVx912.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/anonymous-report-BKin2OkC.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/settings/building": {
 			filePath: "src/routes/_app/settings/building.tsx",
 			children: void 0,
-			preloads: ["/assets/building-BM9DLMEK.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/building-UXjniYe3.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/settings/catalogs": {
 			filePath: "src/routes/_app/settings/catalogs.tsx",
 			children: void 0,
-			preloads: ["/assets/catalogs-34gPSyVC.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/catalogs-iy6kYtzU.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/settings/domains": {
 			filePath: "src/routes/_app/settings/domains.tsx",
 			children: void 0,
-			preloads: ["/assets/domains-DR1ZNLeH.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/domains-Bmm8JkB3.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/settings/notifications": {
 			filePath: "src/routes/_app/settings/notifications.tsx",
 			children: void 0,
-			preloads: ["/assets/notifications-BcDlZ1qd.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/notifications-U_QfGWqA.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/settings/removed-apps": {
 			filePath: "src/routes/_app/settings/removed-apps.tsx",
 			children: void 0,
-			preloads: ["/assets/removed-apps-CNZM0kTa.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/removed-apps-FPryP3Bn.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/settings/updates": {
 			filePath: "src/routes/_app/settings/updates.tsx",
 			children: void 0,
-			preloads: ["/assets/updates-BC_pi2gm.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/updates-B8HsHyIL.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/settings/users": {
 			filePath: "src/routes/_app/settings/users.tsx",
 			children: void 0,
-			preloads: ["/assets/users-yQk4rH9F.js", "/assets/settings-pages-B8KOtadB.js"]
+			preloads: ["/assets/users-B0UEARTe.js", "/assets/settings-pages-QJOutQcj.js"]
 		},
 		"/_app/catalog/": {
 			filePath: "src/routes/_app/catalog/index.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/catalog-BbjfvzZ-.js",
-				"/assets/job-started-BydGpgup.js",
+				"/assets/catalog-Cayj1dau.js",
+				"/assets/job-started-DVO3SJqp.js",
 				"/assets/ChartLine.es-B7CtLHYA.js",
 				"/assets/CaretLeft.es-CBc2lQV3.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/EyeSlash.es-Bw4_v-h9.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
 				"/assets/Plus.es-BX4ElIRL.js",
-				"/assets/docs-link-D3C5kzgZ.js",
+				"/assets/docs-link-D3fCm43-.js",
 				"/assets/ShieldCheck.es-B_yh70Mf.js",
 				"/assets/sandbox-first-1-NnbQe5.js",
 				"/assets/input-group-fjr4r5ax0x78ppax-DxzpTj3e.js",
@@ -20646,7 +20647,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/popularity-BuOf--FF.js",
 				"/assets/format-ClX3Gheg.js",
 				"/assets/source-build-input-CtHeAVRU.js",
-				"/assets/use-optimistic-dismiss-DvBpDt0p.js",
+				"/assets/use-optimistic-dismiss-DtIb6-4P.js",
 				"/assets/tokens-BzphahY9.js"
 			]
 		},
@@ -20654,7 +20655,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/jobs/index.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/jobs-Dkc6peqK.js",
+				"/assets/jobs-p--y7YST.js",
 				"/assets/responsive-table-CX1AfI2O.js",
 				"/assets/page-header-Ch80HcZf.js",
 				"/assets/format-ClX3Gheg.js",
@@ -20666,22 +20667,22 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/catalog/source.$buildId.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/source._buildId-CbtZWWqM.js",
+				"/assets/source._buildId-CyLuHNCa.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
-				"/assets/job-started-BydGpgup.js",
+				"/assets/job-started-DVO3SJqp.js",
 				"/assets/ChartLine.es-B7CtLHYA.js",
-				"/assets/cron-triggers-field-BkKNNAwq.js",
+				"/assets/cron-triggers-field-C1UOkvSg.js",
 				"/assets/focus-after-dialog-PDAIbloW.js",
 				"/assets/origin-badge-BEJAe_fX.js",
-				"/assets/install-form-zvjokPx_.js",
+				"/assets/install-form-CvkQSS2C.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
 				"/assets/Globe.es-BvR9bl_4.js",
 				"/assets/Key.es-DTwA2yWt.js",
 				"/assets/Trash.es-DPiMwAX3.js",
 				"/assets/wildcard-domain-input-DLO9cp5A.js",
-				"/assets/docs-link-D3C5kzgZ.js",
+				"/assets/docs-link-D3fCm43-.js",
 				"/assets/sandbox-first-1-NnbQe5.js",
 				"/assets/responsive-table-CX1AfI2O.js",
 				"/assets/source-build-fields-CKjHlQ6k.js",
@@ -20691,7 +20692,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/confirm-dialog-D3m9wK34.js",
 				"/assets/section-vzNxDtx7.js",
 				"/assets/format-ClX3Gheg.js",
-				"/assets/update-banner-Btk47uLs.js",
+				"/assets/update-banner-D2Eyeifb.js",
 				"/assets/install-again-Qe2YMTyq.js",
 				"/assets/description-list-CQ5EvSnJ.js"
 			]
@@ -27668,11 +27669,16 @@ function createContainers(http) {
 		* applications, filtered by name on the server. On an account without
 		* Workers Paid Cloudflare answers 401 (code 1000, "…requires the Workers
 		* Paid plan…"); a token without a Containers permission gets 403 (code
-		* 10000) first, whatever the plan.
+		* 10000) first, whatever the plan. The list comes whole: wrangler's
+		* client sends no page parameters for it (only the dashboard's own
+		* `/containers/dash/applications` pages). An answer without the list
+		* throws rather than read as "no applications": a caller would create
+		* one that exists, or leave one behind.
 		*/
 		async listApplications(opts = {}) {
 			const result = await http.result("GET", apps(), { query: { name: opts.name } });
-			return Array.isArray(result) ? result : [];
+			if (!Array.isArray(result)) throw Object.assign(/* @__PURE__ */ new Error("Cloudflare's answer for the container applications holds no list"), { name: UNREADABLE_CONTAINER_APPLICATIONS });
+			return result;
 		},
 		/** `GET /containers/applications/{id}`: one application, with its `health`. */
 		getApplication(id) {
@@ -27724,9 +27730,10 @@ function createContainers(http) {
 		}
 	};
 }
-var enc$17;
+var enc$17, UNREADABLE_CONTAINER_APPLICATIONS;
 var init_containers$1 = __esmMin(() => {
 	enc$17 = encodeURIComponent;
+	UNREADABLE_CONTAINER_APPLICATIONS = "UnreadableContainerApplications";
 });
 //#endregion
 //#region ../../packages/cf-api/src/namespaces/email-routing.ts
@@ -28142,10 +28149,35 @@ function createWorkers(http) {
 		* `GET /workers/durable_objects/namespaces` (paginated): every Durable
 		* Object namespace of the account, with the Worker (`script`) and `class`
 		* that implement it. Wrangler 4.136.2 reads it for the namespace of a
-		* container class the Worker does not bind.
+		* container class the Worker does not bind. The list reports
+		* `total_count` rather than `total_pages`, so it is read page by page
+		* while the total says more, or (without a total) until a page shorter
+		* than its `per_page` (Cloudflare caps it at 1,000). An answer without
+		* the list throws rather than read as "no namespaces": callers decide
+		* what is left behind from it.
 		*/
-		listDurableObjectNamespaces() {
-			return http.list("GET", http.acct("/workers/durable_objects/namespaces"), { perPage: 1e3 });
+		async listDurableObjectNamespaces() {
+			const all = [];
+			for (let page = 1; page <= 1e3; page++) {
+				const envelope = await http.send("GET", http.acct("/workers/durable_objects/namespaces"), { query: {
+					page,
+					per_page: NAMESPACE_PAGE_SIZE
+				} });
+				if (!Array.isArray(envelope.result)) throw Object.assign(/* @__PURE__ */ new Error("the Durable Object namespaces answer holds no list"), { name: "UnreadableDurableObjectNamespaces" });
+				const rows = envelope.result;
+				all.push(...rows);
+				if (rows.length === 0) break;
+				const info = envelope.result_info;
+				if (!(info?.total_count !== void 0 ? all.length < info.total_count : rows.length >= (info?.per_page ?? NAMESPACE_PAGE_SIZE))) break;
+			}
+			return all;
+		},
+		/**
+		* `GET /workers/durable_objects/namespaces/{id}`: one namespace. One that
+		* does not exist (its Worker or class was deleted) answers 404, code 10066.
+		*/
+		getDurableObjectNamespace(id) {
+			return http.result("GET", http.acct(`/workers/durable_objects/namespaces/${enc$14(id)}`));
 		},
 		/** `GET /workers/subdomain` — the account's workers.dev subdomain. */
 		getAccountSubdomain() {
@@ -28153,10 +28185,11 @@ function createWorkers(http) {
 		}
 	};
 }
-var enc$14;
+var enc$14, NAMESPACE_PAGE_SIZE;
 var init_workers$1 = __esmMin(() => {
 	init_modules();
 	enc$14 = encodeURIComponent;
+	NAMESPACE_PAGE_SIZE = 1e3;
 });
 //#endregion
 //#region ../../packages/cf-api/src/namespaces/zones.ts
@@ -28672,9 +28705,24 @@ function createD1(http) {
 		createDatabase(name) {
 			return http.result("POST", http.acct("/d1/database"), { json: { name } });
 		},
-		/** `GET /d1/database` (paginated). */
-		listDatabases() {
-			return http.list("GET", http.acct("/d1/database"));
+		/**
+		* `GET /d1/database?page=&per_page=`: every database in the account. The
+		* list reports `total_count` rather than `total_pages`, so it is read page
+		* by page until a short page or the total is reached.
+		*/
+		async listDatabases() {
+			const all = [];
+			for (let page = 1; page <= 1e3; page++) {
+				const envelope = await http.send("GET", http.acct("/d1/database"), { query: {
+					page,
+					per_page: LIST_PAGE_SIZE$2
+				} });
+				const rows = Array.isArray(envelope.result) ? envelope.result : [];
+				all.push(...rows);
+				const total = envelope.result_info?.total_count;
+				if (rows.length < LIST_PAGE_SIZE$2 || total !== void 0 && all.length >= total) break;
+			}
+			return all;
 		},
 		/** `GET /d1/database/{uuid}`. */
 		getDatabase(databaseId) {
@@ -28712,9 +28760,10 @@ function createD1(http) {
 	};
 	return api;
 }
-var enc$10;
+var enc$10, LIST_PAGE_SIZE$2;
 var init_d1$2 = __esmMin(() => {
 	enc$10 = encodeURIComponent;
+	LIST_PAGE_SIZE$2 = 1e3;
 });
 //#endregion
 //#region ../../packages/cf-api/src/namespaces/hyperdrive.ts
@@ -30636,6 +30685,7 @@ var init_src$1 = __esmMin(() => {
 	init_http();
 	init_modules();
 	init_access$5();
+	init_containers$1();
 	init_custom_hostnames();
 	init_email_routing$4();
 	init_r2();
@@ -36905,6 +36955,11 @@ var init_settings$1 = __esmMin(() => {
 		*/
 		managerPendingFailedAt: "manager_pending_failed_at",
 		managerPendingFailure: "manager_pending_failure",
+		/**
+		* How many moves to the pending address Cloudflare never started (their
+		* Workflow instance never ran) were started again by themselves.
+		*/
+		managerPendingLostStarts: "manager_pending_lost_starts",
 		/**
 		* UTC day (`YYYY-MM-DD`) the cron last finished looking for Workflows of
 		* installed apps that do not exist in Cloudflare (installs/workflow-repair.server.ts).
@@ -46433,7 +46488,431 @@ function runningVersion(env, build = BUILD_VERSION) {
 }
 var BUILD_VERSION;
 var init_build_version = __esmMin(() => {
-	BUILD_VERSION = "0.5.0";
+	BUILD_VERSION = "0.5.1";
+});
+//#endregion
+//#region src/jobs/install/health.ts
+function isEdge1042(probe) {
+	return probe.kind === "response" && probe.status === 404 && probe.bodyStart.trimStart().startsWith("error code: 1042");
+}
+/**
+* A page Cloudflare serves in the Worker's place (`error code: 1042`, `1101`,
+* ...): the edge answered, not the app.
+*/
+function isEdgeErrorPage(probe) {
+	return probe.kind === "response" && /^error code: \d+/.test(probe.bodyStart.trimStart());
+}
+/**
+* What Cloudflare answers on a hostname it has not finished attaching to a
+* Worker: no TLS connection while the certificate is issued, HTTP 530 while
+* the record and the route are made, or one of the error pages in
+* {@link NOT_ATTACHED_CODES}. Seen for a few minutes after a Workers custom
+* domain is added.
+*/
+function isHostnameNotAttachedYet(probe) {
+	if (probe.kind === "error") return true;
+	if (probe.status === 530) return true;
+	const code = /^error code: (\d+)/.exec(probe.bodyStart.trimStart())?.[1];
+	return code !== void 0 && NOT_ATTACHED_CODES$1.has(code);
+}
+/**
+* Cloudflare Access answering in the Worker's place: a redirect to the
+* team's sign-in page, `https://<team>.cloudflareaccess.com/cdn-cgi/access/login/<host>?...`.
+* A request without an Access session to a protected workers.dev host, the
+* Worker's own URL and its version preview URLs alike, was seen to get this
+* 302 from the edge. Other answers Access may give (a 401 or 403 page) are
+* not recognised: none has been seen for a plain GET.
+*/
+function isAccessChallenge(probe) {
+	if (probe.kind !== "response" || probe.status < 300 || probe.status > 399) return false;
+	if (probe.location === void 0) return false;
+	let target;
+	try {
+		target = new URL(probe.location);
+	} catch {
+		return false;
+	}
+	return target.protocol === "https:" && target.port === "" && isAccessTeamDomain(target.hostname) && target.pathname.startsWith("/cdn-cgi/access/");
+}
+/** Under `any-response`, whether this answer counts as the app serving. */
+function anyResponsePass(probe, mode) {
+	return mode === "any-response" && probe.kind === "response" && !isEdgeErrorPage(probe);
+}
+function describe$2(probe) {
+	if (probe.kind === "error") return `connection failed (${probe.message})`;
+	if (isEdge1042(probe)) return "404 error code: 1042 (route not live yet)";
+	if (isAccessChallenge(probe)) return ACCESS_CHALLENGE_DETAIL;
+	return `HTTP ${probe.status}`;
+}
+/**
+* `attempt` is 1-based; `elapsedMs` is the time since the first probe. Retries
+* (while attempts remain) on 1042, connection errors, and 5xx within the grace
+* period; then any non-5xx answer is healthy. Cloudflare Access's sign-in
+* redirect is `blocked` at once: Access keeps answering until someone changes
+* its policy, so waiting would not reach the app.
+*/
+function classifyHealthProbe(probe, attempt, elapsedMs, maxAttempts = 10, mode = DEFAULT_HEALTH_MODE) {
+	const last = attempt >= maxAttempts;
+	if (probe.kind === "error" || isEdge1042(probe)) return last ? {
+		verdict: "unhealthy",
+		reason: `${describe$2(probe)} after ${attempt} attempts`
+	} : {
+		verdict: "retry",
+		reason: describe$2(probe)
+	};
+	if (isAccessChallenge(probe)) return {
+		verdict: "blocked",
+		reason: describe$2(probe)
+	};
+	if (anyResponsePass(probe, mode)) return {
+		verdict: "healthy",
+		status: probe.status
+	};
+	if (probe.status >= 500) return !last && elapsedMs < 2e4 ? {
+		verdict: "retry",
+		reason: describe$2(probe)
+	} : {
+		verdict: "unhealthy",
+		reason: `the Worker answered ${describe$2(probe)}`
+	};
+	return {
+		verdict: "healthy",
+		status: probe.status
+	};
+}
+/** The wait in seconds after the live check's `attempt`th probe (1-based). */
+function liveHealthDelaySeconds(attempt) {
+	const i = Math.min(Math.max(attempt, 1), LIVE_HEALTH_BACKOFF_SECONDS.length) - 1;
+	return LIVE_HEALTH_BACKOFF_SECONDS[i] ?? 10;
+}
+/** Scheduled waits before the `attempt`th probe, in milliseconds (0 for the first). */
+function liveHealthScheduledMs(attempt) {
+	let total = 0;
+	for (let a = 1; a < attempt; a++) total += liveHealthDelaySeconds(a) * 1e3;
+	return total;
+}
+function classifyLiveProbe(probe, mode = DEFAULT_HEALTH_MODE, routeWasLive = false, accessRemoved = false) {
+	if (probe.kind === "error" || isEdge1042(probe)) return "retry";
+	if (isAccessChallenge(probe)) return accessRemoved ? "retry" : "blocked";
+	if (probe.status === 404) return routeWasLive && !isEdgeErrorPage(probe) ? "pass" : "soft-404";
+	if (anyResponsePass(probe, mode)) return "pass";
+	if (probe.status >= 500) return "retry";
+	return "pass";
+}
+/**
+* The health status one answer records when no more probes follow: any
+* non-5xx answer other than the 1042 page means the app serves (`verified`),
+* a 5xx means it serves errors (`unhealthy`), and no answer, the 1042 page or
+* Cloudflare Access's sign-in redirect means it could not be reached
+* (`unverified`).
+*/
+function settleHealthProbe(probe, mode = DEFAULT_HEALTH_MODE) {
+	if (probe.kind === "error" || isEdge1042(probe)) return {
+		status: "unverified",
+		detail: describe$2(probe)
+	};
+	if (isAccessChallenge(probe)) return {
+		status: "unverified",
+		detail: describe$2(probe),
+		access: true
+	};
+	if (anyResponsePass(probe, mode)) return {
+		status: "verified",
+		detail: describe$2(probe)
+	};
+	if (probe.status >= 500) return {
+		status: "unhealthy",
+		detail: describe$2(probe)
+	};
+	return {
+		status: "verified",
+		detail: describe$2(probe)
+	};
+}
+/**
+* The install columns a settled check writes. `health_access` is written
+* every time, so a check that reaches the app clears an earlier Access answer.
+*/
+function healthColumns(settled, checkedAt) {
+	return {
+		health_status: settled.status,
+		health_access: settled.access === true,
+		health_checked_at: checkedAt
+	};
+}
+/**
+* Whether an install's recorded health is Cloudflare Access answering in the
+* app's place. Only with `unverified`: a manager from before `health_access`
+* rewrites the status and leaves the flag as it was.
+*/
+function healthBehindAccess(status, access) {
+	return status === "unverified" && access === true;
+}
+/** One line for a job's final log: "verified (HTTP 200)", "not verified yet (...)". */
+function healthLabel(s) {
+	return `${{
+		verified: "verified",
+		unverified: "not verified yet",
+		unhealthy: "unhealthy"
+	}[s.status]} (${s.detail})`;
+}
+/**
+* The live check's next move after its `attempt`th probe (1-based), taken
+* `elapsedMs` after the first. A passing answer, or Cloudflare Access's
+* sign-in redirect (as `unverified`; unless `accessRemoved`, see
+* `classifyLiveProbe`), settles at once; otherwise it
+* waits the next backoff delay unless that would pass the window, in which
+* case the last answer settles the check. `elapsedMs` never counts less than
+* the waits already scheduled, so the window also ends when the clock does
+* not move (the engine's sleeps make real time at least that long anyway).
+*/
+function decideLiveHealth(probe, attempt, elapsedMs, windowMs = LIVE_HEALTH_WINDOW_MS, mode = DEFAULT_HEALTH_MODE, routeWasLive = false, accessRemoved = false) {
+	const kind = classifyLiveProbe(probe, mode, routeWasLive, accessRemoved);
+	if (kind === "pass" || kind === "blocked") return {
+		done: true,
+		...settleHealthProbe(probe, mode)
+	};
+	const delaySeconds = liveHealthDelaySeconds(attempt);
+	if (Math.max(elapsedMs, liveHealthScheduledMs(attempt)) + delaySeconds * 1e3 > windowMs) return {
+		done: true,
+		...settleHealthProbe(probe, mode)
+	};
+	return {
+		done: false,
+		reason: describe$2(probe),
+		delaySeconds
+	};
+}
+/**
+* The path health checks probe for an install and how they read the answer,
+* from its recorded manifest; `/` and the default mode when unknown.
+*/
+function healthCheckOfManifest(manifestJson) {
+	const fallback = {
+		path: "/",
+		mode: DEFAULT_HEALTH_MODE
+	};
+	if (manifestJson === null) return fallback;
+	try {
+		const json = JSON.parse(manifestJson);
+		const parsed = artifactManifestSchema.safeParse(json);
+		if (!parsed.success) {
+			const catalog = catalogManifestSchema.safeParse(json);
+			if (!catalog.success || catalog.data.install.tier !== "self-deploying") return fallback;
+			const { install } = catalog.data;
+			return {
+				path: install.health.path,
+				mode: install.health.mode
+			};
+		}
+		const { install } = parsed.data.catalog;
+		return {
+			path: install.health.path,
+			mode: install.health.mode
+		};
+	} catch {
+		return fallback;
+	}
+}
+/**
+* The version rule of an update's check of the new version: when the app
+* answers JSON with a string `version` (as a health endpoint such as
+* `/api/health` does), it must equal the version being installed; any other
+* answer says nothing about the version, and the usual non-5xx rule decides.
+* Returns why the answer is wrong, or null.
+*/
+function versionMismatch(probe, expected) {
+	if (probe.kind !== "response" || probe.body === void 0) return null;
+	let reported;
+	try {
+		reported = JSON.parse(probe.body)?.version;
+	} catch {
+		return null;
+	}
+	if (typeof reported !== "string" || reported === expected) return null;
+	return `the app reports version ${reported}, not ${expected}`;
+}
+/**
+* Whether `probe` is Cloudflare Access's sign-in for `url`'s own host: an
+* {@link isAccessChallenge} whose login path names that host
+* (`/cdn-cgi/access/login/<host>`). Only then is Access known to be in front
+* of that host right now, and so to strip a service token's headers before
+* the Worker sees them.
+*/
+function isAccessChallengeFor(probe, url) {
+	if (!isAccessChallenge(probe) || probe.kind !== "response" || probe.location === void 0) return false;
+	let host;
+	let path;
+	try {
+		host = new URL(url).hostname.toLowerCase();
+		path = new URL(probe.location).pathname;
+	} catch {
+		return false;
+	}
+	return path === `/cdn-cgi/access/login/${host}` || path.startsWith(`/cdn-cgi/access/login/${host}/`);
+}
+/**
+* `lookup`, run at most once: the first call's answer serves every later
+* call. A phase that probes an address several times looks up the
+* install's service token for it once, not once per probe.
+*/
+function lookupOnce(lookup) {
+	let held;
+	return () => {
+		held ??= lookup();
+		return held;
+	};
+}
+/**
+* A health check of a URL that may be behind Cloudflare Access: first
+* without credentials; only when that answer is Access's sign-in for the
+* same host ({@link isAccessChallengeFor}) are `credentials` asked for, and
+* sent in one more probe of the same URL. So a token never reaches a Worker
+* that answers for itself (Access is not in front of it), whatever Access
+* settings say, and no token is even looked up while none is needed.
+*/
+async function probeHealthThroughAccess(fetchImpl, url, credentials, options = {}) {
+	return (await probeThroughAccess(fetchImpl, url, credentials, options)).probe;
+}
+/**
+* {@link probeHealthThroughAccess}, also saying whether Access let the
+* token through (`tokenAccepted`: a probe with it got anything but Access's
+* sign-in). With `direct`, the probe carries the token at once, without the
+* probe that asks Access first: for the later attempts of one health check
+* whose earlier attempt saw Access's sign-in for this very URL and then the
+* token let through, so each attempt costs one request instead of two. A
+* direct probe that meets the sign-in again reports `tokenAccepted: false`,
+* and the next attempt asks Access first again.
+*/
+async function probeThroughAccess(fetchImpl, url, credentials, options = {}, direct = false) {
+	if (direct && credentials !== void 0) {
+		const headers = await credentials();
+		if (headers !== void 0) {
+			const probe = await probeHealth$1(fetchImpl, url, {
+				...options,
+				headers
+			});
+			return {
+				probe,
+				tokenAccepted: !isAccessChallenge(probe)
+			};
+		}
+	}
+	const first = await probeHealth$1(fetchImpl, url, options);
+	if (credentials === void 0 || !isAccessChallengeFor(first, url)) return {
+		probe: first,
+		tokenAccepted: false
+	};
+	const headers = await credentials();
+	if (headers === void 0) return {
+		probe: first,
+		tokenAccepted: false
+	};
+	const probe = await probeHealth$1(fetchImpl, url, {
+		...options,
+		headers
+	});
+	return {
+		probe,
+		tokenAccepted: !isAccessChallenge(probe)
+	};
+}
+/**
+* GETs `url` once; never throws. Reads at most the start of the body.
+* Redirects are never followed (`redirect: "manual"`), so `headers` only
+* ever reach `url`'s own host.
+*/
+async function probeHealth$1(fetchImpl, url, options = {}) {
+	try {
+		const response = await fetchImpl(url, {
+			redirect: "manual",
+			signal: AbortSignal.timeout(options.timeoutMs ?? 1e4),
+			headers: {
+				...options.headers,
+				"user-agent": "Appflare health check"
+			}
+		});
+		const text = await response.text();
+		const location = response.headers.get("location");
+		return {
+			kind: "response",
+			status: response.status,
+			bodyStart: text.slice(0, 200),
+			body: text.slice(0, HEALTH_BODY_LIMIT),
+			...location === null ? {} : { location }
+		};
+	} catch (error) {
+		return {
+			kind: "error",
+			message: error instanceof Error ? error.message : String(error)
+		};
+	}
+}
+var HEALTH_RETRY_DELAY, NOT_ATTACHED_CODES$1, ACCESS_CHALLENGE_DETAIL, LIVE_HEALTH_WINDOW_MS, LIVE_HEALTH_BACKOFF_SECONDS, HEALTH_BODY_LIMIT;
+var init_health$1 = __esmMin(() => {
+	init_src$1();
+	init_src();
+	HEALTH_RETRY_DELAY = "2 seconds";
+	NOT_ATTACHED_CODES$1 = /* @__PURE__ */ new Set([
+		"1001",
+		"1016",
+		"1018",
+		"522"
+	]);
+	ACCESS_CHALLENGE_DETAIL = "Cloudflare Access asked for a sign-in";
+	LIVE_HEALTH_WINDOW_MS = 9e4;
+	LIVE_HEALTH_BACKOFF_SECONDS = [
+		2,
+		3,
+		5,
+		8,
+		10
+	];
+	HEALTH_BODY_LIMIT = 4096;
+});
+//#endregion
+//#region src/domains/address-answer.ts
+function addressAnswerOf(last) {
+	if (last.startsWith("no connection")) return "address_no_connection";
+	if (last === "Cloudflare Access asked for a sign-in") return "address_access_sign_in";
+	if (last === "HTTP 200 from something that is not Appflare") return "address_not_appflare";
+	if (last.startsWith("another Appflare")) return "address_other_appflare";
+	if (/^Appflare \S+, not \S+$/.test(last)) return "address_other_version";
+	const http = /^HTTP (\d{3})(?:, error code (\d+))?$/.exec(last);
+	if (http === null) return "address_other";
+	const status = Number(http[1]);
+	if (status === 525 || status === 526) return "address_certificate";
+	if (status === 530 || http[2] !== void 0 && NOT_ATTACHED_CODES.has(http[2])) return "address_not_attached";
+	if (status >= 300 && status < 400) return "address_redirect";
+	return "address_http_error";
+}
+/** Whether the answer says the certificate or the address is still on its way, so waiting longer may help. */
+function answerStillComing(last) {
+	const answer = addressAnswerOf(last);
+	return answer === "address_no_connection" || answer === "address_certificate" || answer === "address_not_attached";
+}
+var ADDRESS_ANSWERS, NOT_ATTACHED_CODES;
+var init_address_answer = __esmMin(() => {
+	init_health$1();
+	ADDRESS_ANSWERS = [
+		"address_no_connection",
+		"address_certificate",
+		"address_not_attached",
+		"address_access_sign_in",
+		"address_redirect",
+		"address_http_error",
+		"address_not_appflare",
+		"address_other_appflare",
+		"address_other_version",
+		"address_other"
+	];
+	NOT_ATTACHED_CODES = /* @__PURE__ */ new Set([
+		"1001",
+		"1016",
+		"1018",
+		"1042",
+		"522"
+	]);
 });
 //#endregion
 //#region src/telemetry/redact.ts
@@ -46523,27 +47002,63 @@ var init_redact = __esmMin(() => {
 });
 //#endregion
 //#region src/telemetry/classify.ts
+/** The step a step run before or again belongs to ({@link AROUND_STEP}); else the step itself. */
+function failedStepName(step) {
+	const around = AROUND_STEP.exec(step);
+	return around === null ? step : around[1] ?? around[2] ?? step;
+}
 /** The phase a step name belongs to; `other` for anything unrecognised. */
 function failedPhase(step) {
-	for (const [pattern, phase] of PHASE_PATTERNS) if (pattern.test(step)) return phase;
+	const name = failedStepName(step);
+	for (const [pattern, phase] of PHASE_PATTERNS) if (pattern.test(name)) return phase;
 	return "other";
 }
 function categoryFromMessage(message, cfStatus, cfCode) {
 	if (/too many subrequests|subrequests per Worker invocation/i.test(message)) return "subrequest_limit";
-	if (cfCode !== null && PLAN_LIMIT_CODES.has(cfCode) || /cron triggers per account|needs Workers Paid|script (is )?too large|exceeds? .*size limit/i.test(message)) return "plan_limit";
-	if (/already exists in this account/i.test(message)) return "name_conflict";
+	if (cfCode !== null && PLAN_LIMIT_CODES.has(cfCode) || /cron triggers per account|needs? (the )?Workers Paid\b|script (is )?too large|exceeds? .*size limit|Workers (Free|Paid) allows [\d,]+ (\w+ )?per (account|job)|limit of [\d,]+ [A-Za-z0-9 ]+ per account|but Appflare uploads at most|subrequests to read its \d+ Worker modules|but Cloudflare allows \d+ on an index|would pass Cloudflare's limit of \d+/i.test(message)) return "plan_limit";
+	if (/already exists in this account|already uses the Worker name "|is already installed as "|only works as the Worker "|is not an Appflare sandbox Worker|already serves (another Worker|the Worker ")|is already a custom domain of this app|^the install was claimed as "|serves the app from "[^"]+", not "/i.test(message)) return "name_conflict";
+	if (/ is gone from the account\b/.test(message)) return "preflight";
 	if (/^The Cloudflare Access application ".*" already covers /.test(message)) return "access_conflict";
-	if (/^The Cloudflare token cannot (manage|read) /.test(message)) return "cloudflare_permission";
+	if (/^The Cloudflare token cannot (manage|read) |^Cloudflare did not let Appflare\b[^.]*\bCloudflare sign-in\b|^Cloudflare refused the (Pipelines|R2 Data Catalog|Hyperdrive) call\b|^Cloudflare could not create the sink of |^Cloudflare refused to attach \S+: the token needs |[Tt]he Cloudflare token (lacks |cannot see that (zone|domain))|or the token lacks |^Appflare's API token (lacks|cannot use) /.test(message)) return "cloudflare_permission";
 	if (/^This Cloudflare account has no Zero Trust organization|^This account has no workers\.dev subdomain|^The Zero Trust organization's team domain /.test(message)) return "preflight";
-	if (/signature|digest [0-9a-f]+ does not match|sha256 [0-9a-f]+ does not match|not a valid artifact manifest|^the artifact is (for|version)|got \d+ bytes, expected/i.test(message)) return "artifact_integrity";
-	if (/^GET \S+ (-> \d{3}|failed)/.test(message)) return "artifact_fetch";
+	if (/signature|digest [0-9a-f]+ does not match|sha256 [0-9a-f]+ does not match|not a valid artifact manifest|^the artifact is (for|version|format \d+|"[^"]*", not)|got \d+ bytes, expected|manifest\.json (is not valid JSON|has no keyId|is signed with|changed since)|^artifact is unsigned|no trusted signing key matches keyId|is not valid base64|^the (catalog manifest|built manifest\.json|build is (for|version|from|stored)|build's (zip|manifest\.json))\b|does not carry (a sandbox tier|the catalog manifest)|^the release (declares|has no)\b|not a sandbox Worker release|^the recorded artifact manifest (does not match|changed)|^This catalog's index is not signed/i.test(message)) return "artifact_integrity";
+	if (/^GET \S+ (-> \d{3}|failed)|^GitHub (did not answer with|has no sandbox Worker release)|^the release \S+ (is not published|has no |has unusable)|^GET \S+: (more than \d+ redirects|redirected to a URL that is not HTTPS)/.test(message)) return "artifact_fetch";
+	if (WORKFLOW_LIMIT.test(message)) return "workflow_limit";
 	if (/terminated|cancell?ed/i.test(message)) return "cancelled";
 	if (/timed? ?out/i.test(message)) return "timeout";
+	for (const [pattern, category] of MESSAGE_CATEGORIES) if (pattern.test(message)) return category;
 	if (cfStatus === 401 || cfStatus === 403) return "cloudflare_permission";
 	if (cfStatus === 429) return "cloudflare_rate_limited";
 	if (cfStatus !== null && cfStatus >= 500) return "cloudflare_unavailable";
 	if (cfStatus !== null && cfStatus >= 400) return "cloudflare_rejected";
 	return null;
+}
+/**
+* Last, when neither the message nor the phase says more: the manager's own
+* database refusing (an app's D1 migration is `d1_migration` by its phase
+* before this), and a job whose Workflow instance ended without recording
+* the end of the job, or never started (jobs/reconcile.server.ts).
+*/
+function fallbackCategory(text, message) {
+	if (/\bD1_[A-Z_]+\b|\bSQLITE_[A-Z_]+\b/.test(message)) return "manager_database";
+	if (/^the job's Workflow instance (failed|no longer exists)/.test(text)) return "job_stopped";
+	if (/^Cloudflare never started the job's Workflow instance/.test(text)) return "job_stopped";
+	return null;
+}
+/**
+* Which preflight check refused: a count's by its step when it refused for
+* the limit (not when its read failed), else from its message, else
+* Cloudflare's status, else `preflight_other`.
+*/
+function preflightReason(step, message, cfStatus, errorCategory) {
+	if (errorCategory === "plan_limit") {
+		for (const [pattern, reason] of LIMIT_STEP_REASONS) if (pattern.test(step)) return reason;
+	}
+	for (const [pattern, reason] of PREFLIGHT_REASON_PATTERNS) if (pattern.test(message)) return reason;
+	if (cfStatus === 401 || cfStatus === 403) return "token_permission_missing";
+	if (cfStatus !== null && (cfStatus === 429 || cfStatus >= 500)) return "cloudflare_unavailable";
+	if (cfStatus !== null && cfStatus >= 400) return "cloudflare_rejected";
+	return "preflight_other";
 }
 /**
 * Splits a failed job's error text into the step it failed in and the
@@ -46641,25 +47156,73 @@ function cloudflareMessage(detail, names) {
 */
 function classifyJobError(error, names = NO_ACCOUNT_NAMES) {
 	const text = error ?? "";
+	const never = NEVER_ANSWERED.exec(text);
+	if (never !== null) return {
+		errorCategory: "address_not_serving",
+		failedPhase: "address",
+		failureReason: addressAnswerOf(never[1] ?? ""),
+		cfStatus: null,
+		cfCode: null,
+		cfMessage: null
+	};
 	const { step, message } = splitJobError(text);
 	const cf = CLOUDFLARE_FAILURE.exec(text);
 	const cfStatus = cf?.[1] === void 0 ? null : Number(cf[1]);
 	const cfCode = cf?.[2] === void 0 ? null : Number(cf[2]);
 	const phase = failedPhase(step);
-	const errorCategory = categoryFromMessage(message, cfStatus, cfCode) ?? CATEGORY_BY_PHASE[phase] ?? "unknown";
+	const errorCategory = categoryFromMessage(message, cfStatus, cfCode) ?? CATEGORY_BY_PHASE[phase] ?? fallbackCategory(text, message) ?? "unknown";
 	return {
 		errorCategory,
 		failedPhase: phase,
+		failureReason: phase === "preflight" || errorCategory === "preflight" ? preflightReason(failedStepName(step), message, cfStatus, errorCategory) : null,
 		cfStatus,
 		cfCode,
 		cfMessage: cf !== null && names !== null && errorCategory.startsWith("cloudflare_") ? cloudflareMessage(cloudflareDetail(text, cf), names) : null
 	};
 }
-var PHASE_PATTERNS, CLOUDFLARE_FAILURE, PLAN_LIMIT_CODES, CATEGORY_BY_PHASE, QUOTED, HOSTNAME_SHAPED, PUBLIC_DOTTED, IPV4, IPV6, WORD, PUBLIC_WORD;
+var PREFLIGHT_REASONS, PHASE_PATTERNS, AROUND_STEP, CLOUDFLARE_FAILURE, PLAN_LIMIT_CODES, MESSAGE_CATEGORIES, WORKFLOW_LIMIT, PREFLIGHT_REASON_PATTERNS, LIMIT_STEP_REASONS, NEVER_ANSWERED, CATEGORY_BY_PHASE, QUOTED, HOSTNAME_SHAPED, PUBLIC_DOTTED, IPV4, IPV6, WORD, PUBLIC_WORD;
 var init_classify = __esmMin(() => {
+	init_address_answer();
 	init_redact();
+	PREFLIGHT_REASONS = [
+		"plan_paid_required",
+		"cost_unconfirmed",
+		"requirements_unconfirmed",
+		"token_permission_missing",
+		"connection_needed",
+		"account_unknown",
+		"account_limit",
+		"cron_limit",
+		"job_too_big",
+		"name_taken",
+		"r2_not_enabled",
+		"zero_trust_missing",
+		"workers_dev_missing",
+		"email_zone_unusable",
+		"sandbox_required",
+		"release_mismatch",
+		"manifest_invalid",
+		"artifact_unavailable",
+		"catalog_removed",
+		"app_unsupported",
+		"input_missing",
+		"install_state",
+		"deployment_in_progress",
+		"deleted_outside",
+		"changed_outside",
+		"cloudflare_unavailable",
+		"cloudflare_rejected",
+		"preflight_other"
+	];
+	[...PREFLIGHT_REASONS, ...ADDRESS_ANSWERS];
 	PHASE_PATTERNS = [
 		[/Cloudflare Access|^keep Worker \S+ unreachable$|^Worker \S+ may be reachable$|^public paths back /, "access"],
+		[/^read Worker \S+$|^read what Worker \S+ serves$|^read the app's Durable Objects$|^check the app's Workers$/, "preflight"],
+		[/^(Waiting for the certificate and the new address|Switching the address|Detaching the old domain)( \(|$)/, "address"],
+		[/^(undo: read what Worker \S+ serves$|(undo: )?(upload the stand-ins? of Workers? |find the app's queues$|(pause|resume) delivery of |list running instances of Workflow |(pause|resume) instances of Workflow |serve the stand-in of Worker |serve the app's version of Worker |(stop|allow) container instances of ))/, "pause"],
+		[/^remove (external|wildcard) domain |^remove gateway binding /, "domains"],
+		[/^(remove|forget) email route |^restore catch-all /, "email_routing"],
+		[/^skip Worker /, "delete"],
 		[/^D1 .*: (apply |seed$)|migration/i, "d1_migrations"],
 		[/^canary (check|wait)|^skip canary$|version previews/i, "canary"],
 		[/^health check|^skip health check$/i, "health"],
@@ -46675,12 +47238,60 @@ var init_classify = __esmMin(() => {
 		[/^promote version$|^mark promotion$|^record promotion$|^deploy (Worker script|snapshot version)$/i, "promote"],
 		[/^upload Worker|^read current bindings$|^record (new|Worker) version$/i, "upload"],
 		[/^(delete|empty) |^remove consumer|resources deleted$/i, "delete"],
-		[/^(start|preflight checks|plan update|catalog keys|verify .*|load .* manifest|check (Worker names?|release shape|R2 is enabled|cron trigger limit|Workflow .*)|read current deployment)$/i, "preflight"],
+		[/^(start|preflight checks|plan update|plan settings change|plan Email Routing again|catalog keys|verify .*|load .* manifest|check (Worker names?|release shape|R2 is enabled|[A-Za-z0-9 ]+ limit|Workflow .*|Email Routing|Pipelines.*|access to the Cloudflare account|account)|read current deployment( \(Worker ".*"\))?)$/i, "preflight"],
 		[/^(create|check) |consumer|rate limit namespaces|Durable Object classes|the app's resources/i, "resources"],
 		[/^record |^finish$/i, "record"]
 	];
+	AROUND_STEP = /^wait for a fresh invocation before (.+?)(?: again)?$|^(.+) \(again\)$/;
 	CLOUDFLARE_FAILURE = /Cloudflare API request failed: \S+ \S+ -> (\d{3})(?:: \[(\d+)\] ?([\s\S]*))?/;
-	PLAN_LIMIT_CODES = /* @__PURE__ */ new Set([10072, 10027]);
+	PLAN_LIMIT_CODES = /* @__PURE__ */ new Set([
+		10072,
+		10027,
+		7406
+	]);
+	MESSAGE_CATEGORIES = [
+		[/already being changed\. Try again in a minute\./, "busy"],
+		[/^the Cloudflare API token is not configured|^Cloudflare no longer accepts Appflare's connection|cannot read its saved connection to Cloudflare|still redeploying itself with its new Cloudflare connection|could not renew its access to Cloudflare|renewing its access to Cloudflare in another request|^Cloudflare refused to renew Appflare's access/, "connection"],
+		[/^R2 is not enabled on this|is not active on Cloudflare yet|does not use Cloudflare DNS|belongs to another Cloudflare account|receives its mail elsewhere/, "account_setup"],
+		[/a gradual deployment is in progress|was uploaded after this job's version|serves a stand-in of an earlier pause|is gone at Cloudflare|has since been deleted|has no deployment, so there is nothing to pause|lacks Durable Object migrations up to/, "external_change"],
+		[/Appflare is not connected to (it|one|a sandbox Worker|the sandbox Worker)|^the sandbox Worker \S+ (cannot |speaks protocol )|^the sandbox Worker answered \S+ with an unexpected shape|^sandbox builds (could not be turned on|are on now|are still being turned on)|^the job \S+ that turns sandbox builds on|^the sandbox Worker is busy with|^Sandbox builds are in use by|has no SELF binding|^the SANDBOX binding went away/, "sandbox_unavailable"],
+		[/^Cloudflare (did not (report|return|answer with)|asked for an asset|serves no preview)/, "cloudflare_unexpected"],
+		[/^Cloudflare could not set up Hyperdrive for |^the connection string for \S+ is not usable|^no connection string was given for/, "database_connection"],
+		[/^one run deletes at most \d+|is still listed after it was deleted|cannot be deleted through the Cloudflare API because its key/, "delete_incomplete"],
+		[/^the install (no longer exists|is \w+, not |is not uninstalled|was not deployed by|never got as far|is being removed)|^only an installed app can be|^the app is (not|already) paused|^another pause of the app|^the app's pause closed|^the snapshot does not belong|^a catalog install cannot be replaced|^the job \S+ that removes the failed install|^what the install that did not finish left|^the install that did not finish is still being removed/, "install_state"],
+		[/^[Nn]o value was provided for |^this app receives email; choose a zone|takes no zone/, "input_missing"],
+		[/^no (version of|queue resource is known|API token was given)|^(service|workflow|rate limit) binding \S+ (does not point|has props|has no)|^binding \S+ (names a Worker|\(.*\) has no created resource)|^an upload without modules|^the Worker serves static assets only|still has .* to apply after \d+ calls|^this Worker has no D1 binding|has no Durable Object namespace for|^no namespace for |^the stream of \S+ is created with|is not a function$|has no callback$|ran \d+ of \d+ seed statements/, "internal"]
+	];
+	WORKFLOW_LIMIT = /exceeds max length \(\d+ chars\)|The limit of \d+ steps has been reached|output is too large\. Maximum allowed size|exceeded the \d+\s?[GM]iB storage limit|is not serialisable/;
+	PREFLIGHT_REASON_PATTERNS = [
+		[/needs Workers Paid; confirm|^Sandbox builds need Workers Paid|runs on a schedule, which needs the Workers Paid plan/, "plan_paid_required"],
+		[/on Workers Paid; confirm (the build's|its) cost/, "cost_unconfirmed"],
+		[/; confirm the account meets these requirements/, "requirements_unconfirmed"],
+		[/^the API token is (?!active)|^Cloudflare refused the Pipelines call|[Tt]he Cloudflare token (lacks|cannot (manage|read))|^Appflare's API token (lacks|cannot use)|^Cloudflare did not let Appflare/, "token_permission_missing"],
+		[/^the Cloudflare API token is not configured|^Cloudflare no longer accepts Appflare's connection|cannot read its saved connection to Cloudflare|still redeploying itself with its new Cloudflare connection|could not renew its access to Cloudflare|renewing its access to Cloudflare in another request|^Cloudflare refused to renew Appflare's access/, "connection_needed"],
+		[/^the Cloudflare account is not known yet|^Appflare does not know its (own Worker|Cloudflare account and Worker) yet/, "account_unknown"],
+		[/needs .{1,40} cron triggers? and the account's other Workers already use|cron triggers per account/, "cron_limit"],
+		[/allows [\d,]+ (Workers )?per account/, "account_limit"],
+		[/one job for them would (run|make) an estimated|but Appflare uploads at most|subrequests to read its \d+ Worker modules/, "job_too_big"],
+		[/already exists in this account|already uses the Worker name "|is already installed as "|only works as the Worker "|^the install was claimed as "|serves the app from "[^"]+", not "/, "name_taken"],
+		[/^R2 is not enabled on this/, "r2_not_enabled"],
+		[/^This Cloudflare account has no Zero Trust organization|^The Zero Trust organization's team domain /, "zero_trust_missing"],
+		[/^This account has no workers\.dev subdomain/, "workers_dev_missing"],
+		[/is not active on Cloudflare yet|does not use Cloudflare DNS|belongs to another Cloudflare account|receives its mail elsewhere|routing rules; \d+ more would pass/, "email_zone_unusable"],
+		[/Appflare is not connected to (it|one|a sandbox Worker|the sandbox Worker)|^the sandbox Worker \S+ (cannot |speaks protocol )|^sandbox builds (could not be turned on|are still being turned on)|^Sandbox builds are in use by/, "sandbox_required"],
+		[/is not the catalog's current version|^version \S+ is already installed|is older than the installed version|^Appflare \S+ is running, not |^the catalog now lists |^the artifact is format \d+/, "release_mismatch"],
+		[/^the catalog "[^"]+" this app comes from was removed/, "catalog_removed"],
+		[/signature|digest [0-9a-f]+ does not match|sha256 [0-9a-f]+ does not match|not a valid artifact manifest|manifest\.json (is not valid JSON|has no keyId|is signed with|changed since)|^artifact is unsigned|no trusted signing key matches keyId|is not valid base64|^the artifact is (for|version|"[^"]*", not)|^the (catalog manifest|release (declares|has no))\b|not a sandbox Worker release|^the recorded artifact manifest (does not match|changed)|^This catalog's index is not signed/i, "manifest_invalid"],
+		[/^GET \S+ (-> \d{3}|failed)|^GitHub (did not answer with|has no sandbox Worker release)/, "artifact_unavailable"],
+		[/cannot install \S+ tier apps yet|which Appflare cannot install yet|self-contained apps only|defines no Workflow of that name|would share its name with a binding's resource|cannot be reshaped in place|Cloudflare cannot change a stream|does not replace a resource on update|an update cannot create|no longer declares the Durable Object|must (be protected|run behind) .*Cloudflare Access|^the artifact has no primary Worker/, "app_unsupported"],
+		[/ is required\.|: The connection string |^This is not a connection string|is not a database connection of this app|^[Nn]o value was provided for |started without its connection string|deploys with its own Cloudflare token; enter it|characters; choose a shorter Worker name|starts with a letter\.$|choose a zone for it/, "input_missing"],
+		[/^the install (no longer exists|is \w+, not |is not uninstalled|was not deployed by|never got as far|is being removed)|^only an installed app can be|^the app is (not|already) paused|^another pause of the app|^the app's pause closed|^the snapshot does not belong|^a catalog install cannot be replaced/, "install_state"],
+		[/a gradual deployment is in progress/, "deployment_in_progress"],
+		[/ is gone from the account\b| is gone at Cloudflare|has since been deleted/, "deleted_outside"],
+		[/was uploaded after this job's version|serves a stand-in of an earlier pause|has no deployment, so there is nothing to pause|lacks Durable Object migrations up to/, "changed_outside"]
+	];
+	LIMIT_STEP_REASONS = [[/^check cron trigger limit$/, "cron_limit"], [/^check [A-Za-z0-9 ]+ limit$/, "account_limit"]];
+	NEVER_ANSWERED = /^\S+ never answered as this Appflare within \d+ minutes \(last answer: ([\s\S]*?)\), so Appflare stays at its current address\./;
 	CATEGORY_BY_PHASE = {
 		d1_migrations: "d1_migration",
 		canary: "canary",
@@ -46929,6 +47540,7 @@ async function jobEvents(rows, window, base, installId, officialCatalog, catalog
 					duration_s: row.startedAt === null ? null : Math.max(0, Math.round((row.finishedAt - row.startedAt) / 1e3)),
 					error_category: failure?.errorCategory ?? null,
 					failed_phase: failure?.failedPhase ?? null,
+					failure_reason: failure?.failureReason ?? null,
 					cf_status: failure?.cfStatus ?? null,
 					cf_code: failure?.cfCode ?? null,
 					cf_message: failure?.cfMessage ?? null
@@ -139394,6 +140006,46 @@ var init_step_log = __esmMin(() => {
 	};
 });
 //#endregion
+//#region src/jobs/step-names.ts
+/** FNV-1a over the name's UTF-16 code units, as 8 hex digits. */
+function nameHash(name) {
+	let hash = 2166136261;
+	for (let i = 0; i < name.length; i++) {
+		hash ^= name.charCodeAt(i);
+		hash = Math.imul(hash, 16777619);
+	}
+	return (hash >>> 0).toString(16).padStart(8, "0");
+}
+function isHighSurrogate(code) {
+	return code >= 55296 && code <= 56319;
+}
+/** `name`, or for one longer than the engine takes, its start and a hash of all of it. */
+function boundedStepName(name) {
+	if (name.length <= 256) return name;
+	const suffix = ` … ${nameHash(name)}`;
+	let cut = 256 - suffix.length;
+	if (isHighSurrogate(name.charCodeAt(cut - 1))) cut -= 1;
+	return `${name.slice(0, cut).trimEnd()}${suffix}`;
+}
+/**
+* `step` with every step and sleep name bounded ({@link boundedStepName}).
+* Calls `do` and `sleep` as methods of `step` (never through `.call` or
+* `.bind`, which an RPC stub would read as remote properties).
+*/
+function withBoundedStepNames(step) {
+	function run(name, configOrCallback, callback) {
+		const bounded = boundedStepName(name);
+		if (typeof configOrCallback === "function") return step.do(bounded, configOrCallback);
+		if (callback === void 0) throw new TypeError(`step ${bounded} has no callback`);
+		return step.do(bounded, configOrCallback, callback);
+	}
+	return {
+		do: run,
+		sleep: (name, duration) => step.sleep(boundedStepName(name), duration)
+	};
+}
+var init_step_names = __esmMin(() => {});
+//#endregion
 //#region src/catalog/release-fetch.ts
 /** Whether `GITHUB_TOKEN` may accompany a request to `url`. */
 function mayCarryGithubToken(url) {
@@ -139908,386 +140560,6 @@ var init_result = __esmMin(() => {
 			this.cause = cause;
 		}
 	};
-});
-//#endregion
-//#region src/jobs/install/health.ts
-function isEdge1042(probe) {
-	return probe.kind === "response" && probe.status === 404 && probe.bodyStart.trimStart().startsWith("error code: 1042");
-}
-/**
-* A page Cloudflare serves in the Worker's place (`error code: 1042`, `1101`,
-* ...): the edge answered, not the app.
-*/
-function isEdgeErrorPage(probe) {
-	return probe.kind === "response" && /^error code: \d+/.test(probe.bodyStart.trimStart());
-}
-/**
-* What Cloudflare answers on a hostname it has not finished attaching to a
-* Worker: no TLS connection while the certificate is issued, HTTP 530 while
-* the record and the route are made, or one of the error pages in
-* {@link NOT_ATTACHED_CODES}. Seen for a few minutes after a Workers custom
-* domain is added.
-*/
-function isHostnameNotAttachedYet(probe) {
-	if (probe.kind === "error") return true;
-	if (probe.status === 530) return true;
-	const code = /^error code: (\d+)/.exec(probe.bodyStart.trimStart())?.[1];
-	return code !== void 0 && NOT_ATTACHED_CODES.has(code);
-}
-/**
-* Cloudflare Access answering in the Worker's place: a redirect to the
-* team's sign-in page, `https://<team>.cloudflareaccess.com/cdn-cgi/access/login/<host>?...`.
-* A request without an Access session to a protected workers.dev host, the
-* Worker's own URL and its version preview URLs alike, was seen to get this
-* 302 from the edge. Other answers Access may give (a 401 or 403 page) are
-* not recognised: none has been seen for a plain GET.
-*/
-function isAccessChallenge(probe) {
-	if (probe.kind !== "response" || probe.status < 300 || probe.status > 399) return false;
-	if (probe.location === void 0) return false;
-	let target;
-	try {
-		target = new URL(probe.location);
-	} catch {
-		return false;
-	}
-	return target.protocol === "https:" && target.port === "" && isAccessTeamDomain(target.hostname) && target.pathname.startsWith("/cdn-cgi/access/");
-}
-/** Under `any-response`, whether this answer counts as the app serving. */
-function anyResponsePass(probe, mode) {
-	return mode === "any-response" && probe.kind === "response" && !isEdgeErrorPage(probe);
-}
-function describe$2(probe) {
-	if (probe.kind === "error") return `connection failed (${probe.message})`;
-	if (isEdge1042(probe)) return "404 error code: 1042 (route not live yet)";
-	if (isAccessChallenge(probe)) return ACCESS_CHALLENGE_DETAIL;
-	return `HTTP ${probe.status}`;
-}
-/**
-* `attempt` is 1-based; `elapsedMs` is the time since the first probe. Retries
-* (while attempts remain) on 1042, connection errors, and 5xx within the grace
-* period; then any non-5xx answer is healthy. Cloudflare Access's sign-in
-* redirect is `blocked` at once: Access keeps answering until someone changes
-* its policy, so waiting would not reach the app.
-*/
-function classifyHealthProbe(probe, attempt, elapsedMs, maxAttempts = 10, mode = DEFAULT_HEALTH_MODE) {
-	const last = attempt >= maxAttempts;
-	if (probe.kind === "error" || isEdge1042(probe)) return last ? {
-		verdict: "unhealthy",
-		reason: `${describe$2(probe)} after ${attempt} attempts`
-	} : {
-		verdict: "retry",
-		reason: describe$2(probe)
-	};
-	if (isAccessChallenge(probe)) return {
-		verdict: "blocked",
-		reason: describe$2(probe)
-	};
-	if (anyResponsePass(probe, mode)) return {
-		verdict: "healthy",
-		status: probe.status
-	};
-	if (probe.status >= 500) return !last && elapsedMs < 2e4 ? {
-		verdict: "retry",
-		reason: describe$2(probe)
-	} : {
-		verdict: "unhealthy",
-		reason: `the Worker answered ${describe$2(probe)}`
-	};
-	return {
-		verdict: "healthy",
-		status: probe.status
-	};
-}
-/** The wait in seconds after the live check's `attempt`th probe (1-based). */
-function liveHealthDelaySeconds(attempt) {
-	const i = Math.min(Math.max(attempt, 1), LIVE_HEALTH_BACKOFF_SECONDS.length) - 1;
-	return LIVE_HEALTH_BACKOFF_SECONDS[i] ?? 10;
-}
-/** Scheduled waits before the `attempt`th probe, in milliseconds (0 for the first). */
-function liveHealthScheduledMs(attempt) {
-	let total = 0;
-	for (let a = 1; a < attempt; a++) total += liveHealthDelaySeconds(a) * 1e3;
-	return total;
-}
-function classifyLiveProbe(probe, mode = DEFAULT_HEALTH_MODE, routeWasLive = false, accessRemoved = false) {
-	if (probe.kind === "error" || isEdge1042(probe)) return "retry";
-	if (isAccessChallenge(probe)) return accessRemoved ? "retry" : "blocked";
-	if (probe.status === 404) return routeWasLive && !isEdgeErrorPage(probe) ? "pass" : "soft-404";
-	if (anyResponsePass(probe, mode)) return "pass";
-	if (probe.status >= 500) return "retry";
-	return "pass";
-}
-/**
-* The health status one answer records when no more probes follow: any
-* non-5xx answer other than the 1042 page means the app serves (`verified`),
-* a 5xx means it serves errors (`unhealthy`), and no answer, the 1042 page or
-* Cloudflare Access's sign-in redirect means it could not be reached
-* (`unverified`).
-*/
-function settleHealthProbe(probe, mode = DEFAULT_HEALTH_MODE) {
-	if (probe.kind === "error" || isEdge1042(probe)) return {
-		status: "unverified",
-		detail: describe$2(probe)
-	};
-	if (isAccessChallenge(probe)) return {
-		status: "unverified",
-		detail: describe$2(probe),
-		access: true
-	};
-	if (anyResponsePass(probe, mode)) return {
-		status: "verified",
-		detail: describe$2(probe)
-	};
-	if (probe.status >= 500) return {
-		status: "unhealthy",
-		detail: describe$2(probe)
-	};
-	return {
-		status: "verified",
-		detail: describe$2(probe)
-	};
-}
-/**
-* The install columns a settled check writes. `health_access` is written
-* every time, so a check that reaches the app clears an earlier Access answer.
-*/
-function healthColumns(settled, checkedAt) {
-	return {
-		health_status: settled.status,
-		health_access: settled.access === true,
-		health_checked_at: checkedAt
-	};
-}
-/**
-* Whether an install's recorded health is Cloudflare Access answering in the
-* app's place. Only with `unverified`: a manager from before `health_access`
-* rewrites the status and leaves the flag as it was.
-*/
-function healthBehindAccess(status, access) {
-	return status === "unverified" && access === true;
-}
-/** One line for a job's final log: "verified (HTTP 200)", "not verified yet (...)". */
-function healthLabel(s) {
-	return `${{
-		verified: "verified",
-		unverified: "not verified yet",
-		unhealthy: "unhealthy"
-	}[s.status]} (${s.detail})`;
-}
-/**
-* The live check's next move after its `attempt`th probe (1-based), taken
-* `elapsedMs` after the first. A passing answer, or Cloudflare Access's
-* sign-in redirect (as `unverified`; unless `accessRemoved`, see
-* `classifyLiveProbe`), settles at once; otherwise it
-* waits the next backoff delay unless that would pass the window, in which
-* case the last answer settles the check. `elapsedMs` never counts less than
-* the waits already scheduled, so the window also ends when the clock does
-* not move (the engine's sleeps make real time at least that long anyway).
-*/
-function decideLiveHealth(probe, attempt, elapsedMs, windowMs = LIVE_HEALTH_WINDOW_MS, mode = DEFAULT_HEALTH_MODE, routeWasLive = false, accessRemoved = false) {
-	const kind = classifyLiveProbe(probe, mode, routeWasLive, accessRemoved);
-	if (kind === "pass" || kind === "blocked") return {
-		done: true,
-		...settleHealthProbe(probe, mode)
-	};
-	const delaySeconds = liveHealthDelaySeconds(attempt);
-	if (Math.max(elapsedMs, liveHealthScheduledMs(attempt)) + delaySeconds * 1e3 > windowMs) return {
-		done: true,
-		...settleHealthProbe(probe, mode)
-	};
-	return {
-		done: false,
-		reason: describe$2(probe),
-		delaySeconds
-	};
-}
-/**
-* The path health checks probe for an install and how they read the answer,
-* from its recorded manifest; `/` and the default mode when unknown.
-*/
-function healthCheckOfManifest(manifestJson) {
-	const fallback = {
-		path: "/",
-		mode: DEFAULT_HEALTH_MODE
-	};
-	if (manifestJson === null) return fallback;
-	try {
-		const json = JSON.parse(manifestJson);
-		const parsed = artifactManifestSchema.safeParse(json);
-		if (!parsed.success) {
-			const catalog = catalogManifestSchema.safeParse(json);
-			if (!catalog.success || catalog.data.install.tier !== "self-deploying") return fallback;
-			const { install } = catalog.data;
-			return {
-				path: install.health.path,
-				mode: install.health.mode
-			};
-		}
-		const { install } = parsed.data.catalog;
-		return {
-			path: install.health.path,
-			mode: install.health.mode
-		};
-	} catch {
-		return fallback;
-	}
-}
-/**
-* The version rule of an update's check of the new version: when the app
-* answers JSON with a string `version` (as a health endpoint such as
-* `/api/health` does), it must equal the version being installed; any other
-* answer says nothing about the version, and the usual non-5xx rule decides.
-* Returns why the answer is wrong, or null.
-*/
-function versionMismatch(probe, expected) {
-	if (probe.kind !== "response" || probe.body === void 0) return null;
-	let reported;
-	try {
-		reported = JSON.parse(probe.body)?.version;
-	} catch {
-		return null;
-	}
-	if (typeof reported !== "string" || reported === expected) return null;
-	return `the app reports version ${reported}, not ${expected}`;
-}
-/**
-* Whether `probe` is Cloudflare Access's sign-in for `url`'s own host: an
-* {@link isAccessChallenge} whose login path names that host
-* (`/cdn-cgi/access/login/<host>`). Only then is Access known to be in front
-* of that host right now, and so to strip a service token's headers before
-* the Worker sees them.
-*/
-function isAccessChallengeFor(probe, url) {
-	if (!isAccessChallenge(probe) || probe.kind !== "response" || probe.location === void 0) return false;
-	let host;
-	let path;
-	try {
-		host = new URL(url).hostname.toLowerCase();
-		path = new URL(probe.location).pathname;
-	} catch {
-		return false;
-	}
-	return path === `/cdn-cgi/access/login/${host}` || path.startsWith(`/cdn-cgi/access/login/${host}/`);
-}
-/**
-* `lookup`, run at most once: the first call's answer serves every later
-* call. A phase that probes an address several times looks up the
-* install's service token for it once, not once per probe.
-*/
-function lookupOnce(lookup) {
-	let held;
-	return () => {
-		held ??= lookup();
-		return held;
-	};
-}
-/**
-* A health check of a URL that may be behind Cloudflare Access: first
-* without credentials; only when that answer is Access's sign-in for the
-* same host ({@link isAccessChallengeFor}) are `credentials` asked for, and
-* sent in one more probe of the same URL. So a token never reaches a Worker
-* that answers for itself (Access is not in front of it), whatever Access
-* settings say, and no token is even looked up while none is needed.
-*/
-async function probeHealthThroughAccess(fetchImpl, url, credentials, options = {}) {
-	return (await probeThroughAccess(fetchImpl, url, credentials, options)).probe;
-}
-/**
-* {@link probeHealthThroughAccess}, also saying whether Access let the
-* token through (`tokenAccepted`: a probe with it got anything but Access's
-* sign-in). With `direct`, the probe carries the token at once, without the
-* probe that asks Access first: for the later attempts of one health check
-* whose earlier attempt saw Access's sign-in for this very URL and then the
-* token let through, so each attempt costs one request instead of two. A
-* direct probe that meets the sign-in again reports `tokenAccepted: false`,
-* and the next attempt asks Access first again.
-*/
-async function probeThroughAccess(fetchImpl, url, credentials, options = {}, direct = false) {
-	if (direct && credentials !== void 0) {
-		const headers = await credentials();
-		if (headers !== void 0) {
-			const probe = await probeHealth$1(fetchImpl, url, {
-				...options,
-				headers
-			});
-			return {
-				probe,
-				tokenAccepted: !isAccessChallenge(probe)
-			};
-		}
-	}
-	const first = await probeHealth$1(fetchImpl, url, options);
-	if (credentials === void 0 || !isAccessChallengeFor(first, url)) return {
-		probe: first,
-		tokenAccepted: false
-	};
-	const headers = await credentials();
-	if (headers === void 0) return {
-		probe: first,
-		tokenAccepted: false
-	};
-	const probe = await probeHealth$1(fetchImpl, url, {
-		...options,
-		headers
-	});
-	return {
-		probe,
-		tokenAccepted: !isAccessChallenge(probe)
-	};
-}
-/**
-* GETs `url` once; never throws. Reads at most the start of the body.
-* Redirects are never followed (`redirect: "manual"`), so `headers` only
-* ever reach `url`'s own host.
-*/
-async function probeHealth$1(fetchImpl, url, options = {}) {
-	try {
-		const response = await fetchImpl(url, {
-			redirect: "manual",
-			signal: AbortSignal.timeout(options.timeoutMs ?? 1e4),
-			headers: {
-				...options.headers,
-				"user-agent": "Appflare health check"
-			}
-		});
-		const text = await response.text();
-		const location = response.headers.get("location");
-		return {
-			kind: "response",
-			status: response.status,
-			bodyStart: text.slice(0, 200),
-			body: text.slice(0, HEALTH_BODY_LIMIT),
-			...location === null ? {} : { location }
-		};
-	} catch (error) {
-		return {
-			kind: "error",
-			message: error instanceof Error ? error.message : String(error)
-		};
-	}
-}
-var HEALTH_RETRY_DELAY, NOT_ATTACHED_CODES, ACCESS_CHALLENGE_DETAIL, LIVE_HEALTH_WINDOW_MS, LIVE_HEALTH_BACKOFF_SECONDS, HEALTH_BODY_LIMIT;
-var init_health$1 = __esmMin(() => {
-	init_src$1();
-	init_src();
-	HEALTH_RETRY_DELAY = "2 seconds";
-	NOT_ATTACHED_CODES = /* @__PURE__ */ new Set([
-		"1001",
-		"1016",
-		"1018",
-		"522"
-	]);
-	ACCESS_CHALLENGE_DETAIL = "Cloudflare Access asked for a sign-in";
-	LIVE_HEALTH_WINDOW_MS = 9e4;
-	LIVE_HEALTH_BACKOFF_SECONDS = [
-		2,
-		3,
-		5,
-		8,
-		10
-	];
-	HEALTH_BODY_LIMIT = 4096;
 });
 //#endregion
 //#region src/danger/removal-flag.ts
@@ -140868,6 +141140,11 @@ var init_record = __esmMin(() => {
 });
 //#endregion
 //#region src/jobs/reconcile.server.ts
+/** Whether the job recorded its start; read from D1 when `row` was read without it. */
+async function recordedStart(db, row) {
+	if (row.started_at !== void 0) return row.started_at !== null;
+	return (await db.prepare("SELECT started_at FROM jobs WHERE id = ?1").bind(row.id).first())?.started_at != null;
+}
 /** Whether `row` is such a job whose start died before creating its instance. */
 function isStrandedEnable(row, at) {
 	if (!CLAIMED_FIRST.has(row.kind) || row.status !== "queued") return false;
@@ -140983,7 +141260,7 @@ async function reconcileJob(db, workflows, row, now) {
 		if (row.kind === "self_update") await appendSelfUpdateHistory(db, row.id, at);
 		log.warn("The Workflow instance completed without recording the end of the job.");
 	} else if (DEAD.has(status)) {
-		const error = status === "unknown" ? "the job's Workflow instance no longer exists" : `the job's Workflow instance ${status === "errored" ? "failed" : "was terminated"}${message ? `: ${message}` : ""}`;
+		const error = status === "unknown" ? await recordedStart(db, row) ? INSTANCE_GONE : INSTANCE_NEVER_STARTED : `the job's Workflow instance ${status === "errored" ? "failed" : "was terminated"}${message ? `: ${message}` : ""}`;
 		if ((await orm.update(jobs).set({
 			status: "failed",
 			error,
@@ -140994,12 +141271,16 @@ async function reconcileJob(db, workflows, row, now) {
 			updated_at: at
 		}).where(and(eq(installs.id, row.install_id), eq(installs.status, "installing")));
 		await settleUpdating(orm, row, at);
+		if (error === "Cloudflare never started the job's Workflow instance") console.warn("a job's Workflow instance was never started", {
+			jobId: row.id,
+			kind: row.kind
+		});
 		log.error(`Stopped: ${error}.`);
 	} else return false;
 	await log.flush(db, row.id);
 	return true;
 }
-var DEAD, STRANDED_ENABLE_MS, CLAIMED_FIRST, REQUEST_ENDED, UPDATING_KINDS;
+var DEAD, INSTANCE_GONE, INSTANCE_NEVER_STARTED, STRANDED_ENABLE_MS, CLAIMED_FIRST, REQUEST_ENDED, UPDATING_KINDS;
 var init_reconcile_server = __esmMin(() => {
 	init_drizzle_orm();
 	init_browser();
@@ -141013,6 +141294,8 @@ var init_reconcile_server = __esmMin(() => {
 		"terminated",
 		"unknown"
 	]);
+	INSTANCE_GONE = "the job's Workflow instance no longer exists";
+	INSTANCE_NEVER_STARTED = "Cloudflare never started the job's Workflow instance";
 	STRANDED_ENABLE_MS = 3e5;
 	CLAIMED_FIRST = /* @__PURE__ */ new Set(["sandbox_enable", "move_address"]);
 	REQUEST_ENDED = {
@@ -141462,7 +141745,9 @@ function rolloutSteps(maxInstances) {
 /**
 * Compares an existing application (and its active rollout, if any) with
 * what the release needs. An application bound to another namespace is not
-* Appflare's to change (wrangler refuses it the same way).
+* Appflare's to change (wrangler refuses it the same way); the job replaces
+* it only once Cloudflare says that namespace no longer exists
+* (`orphanedNamespace`).
 */
 function containerChange(container, version, namespaceId, logs, existing, activeRollout = null) {
 	if (existing === null) return {
@@ -141472,6 +141757,7 @@ function containerChange(container, version, namespaceId, logs, existing, active
 	const boundTo = existing.durable_objects?.namespace_id;
 	if (boundTo !== void 0 && boundTo !== namespaceId) return {
 		kind: "conflict",
+		boundTo,
 		message: `the container application ${container.name} backs another Durable Object namespace (${boundTo}), not the sandbox Worker's ${container.class_name} (${namespaceId}); delete it in the Cloudflare dashboard (Workers > Containers), then try again`
 	};
 	const target = containerConfiguration(container, version);
@@ -141502,6 +141788,18 @@ function containerChange(container, version, namespaceId, logs, existing, active
 		modify: { max_instances: container.max_instances }
 	};
 	return { kind: "none" };
+}
+async function readNamespaceState(api, namespaceId) {
+	try {
+		await api.workers.getDurableObjectNamespace(namespaceId);
+		return { state: "exists" };
+	} catch (error) {
+		if (error instanceof CloudflareApiError && error.status === 404 && error.errors.some((e) => e.code === 10066)) return { state: "gone" };
+		return {
+			state: "unknown",
+			answer: error instanceof Error ? error.message : String(error)
+		};
+	}
 }
 /**
 * Whether an application is ready for builds: with a rollout, the rollout
@@ -141541,6 +141839,7 @@ function containerProgress(wait, app, rollout) {
 }
 var INSTANCE_SIZES$1;
 var init_deploy_plan = __esmMin(() => {
+	init_src$1();
 	init_src();
 	INSTANCE_SIZES$1 = {
 		"standard-1": {
@@ -142590,16 +142889,20 @@ var init_cron_triggers$1 = __esmMin(() => {
 //#region src/jobs/install/cron-limit.ts
 /**
 * Counts the cron triggers of the account's Workers other than `exclude`:
-* one list call, then one schedule read per Worker that exports a
-* `scheduled` handler (every Worker when the list does not say), at most
-* `maxWorkers` of them. A Worker deleted between the two calls counts 0.
+* one list call, then one schedule read per Worker, at most `maxWorkers` of
+* them: first each Worker that exports a `scheduled` handler (every Worker
+* when the list does not say), then the others as far as the reads go. A
+* Worker deleted between the two calls counts 0.
 */
 async function countAccountCronTriggers(api, opts) {
-	const candidates = (await api.workers.listScripts()).filter((s) => s.id !== opts.exclude && (s.handlers === void 0 || s.handlers.includes("scheduled")));
-	if (candidates.length > opts.maxWorkers) return {
+	const scripts = (await api.workers.listScripts()).filter((s) => s.id !== opts.exclude);
+	const scheduled = scripts.filter((s) => s.handlers === void 0 || s.handlers.includes("scheduled"));
+	if (scheduled.length > opts.maxWorkers) return {
 		kind: "skipped",
-		reason: `the account has ${candidates.length} Workers with scheduled handlers, more than the ${opts.maxWorkers} this check reads`
+		reason: `the account has ${scheduled.length} Workers with scheduled handlers, more than the ${opts.maxWorkers} this check reads`
 	};
+	const rest = scripts.filter((s) => !scheduled.includes(s));
+	const candidates = [...scheduled, ...rest.slice(0, opts.maxWorkers - scheduled.length)];
 	const byWorker = [];
 	let total = 0;
 	for (const script of candidates) {
@@ -142620,7 +142923,8 @@ async function countAccountCronTriggers(api, opts) {
 		kind: "counted",
 		total,
 		byWorker,
-		read: candidates.length
+		read: candidates.length,
+		unread: scripts.length - candidates.length
 	};
 }
 /** "second-brain: 2, appflare: 1", naming at most five Workers. */
@@ -142686,7 +142990,7 @@ async function checkCronLimitPhase(steps, input) {
 			scan = settleUnit(await steps.units.api.countCronTriggers({
 				accountId: steps.accountId(),
 				exclude: input.workerName,
-				maxWorkers: steps.units.remote ? 20 : 5
+				maxWorkers: steps.units.remote ? 40 : 5
 			}), log);
 		} catch (error) {
 			log.warn(`Could not count the account's cron triggers (${errorMessage(error)}); going on, and Cloudflare checks the limit when the cron triggers are set.`);
@@ -142703,6 +143007,8 @@ async function checkCronLimitPhase(steps, input) {
 		});
 		if (refusal !== null) throw new JobError(refusal);
 		log.info(scan.total > 5 ? `The account's other Workers use ${cronTriggersPhrase(scan.total)}, more than Workers Free allows, so the account is not on the free limit.` : `The account's other Workers use ${cronTriggersPhrase(scan.total)}; with ${input.wanted} more that is ${scan.total + input.wanted} of the 5 Workers Free allows.`);
+		const unread = scan.unread ?? 0;
+		if (unread > 0 && scan.total <= 5) log.info(`${unread} Worker(s) without a scheduled handler were not read; Cloudflare checks the limit when the cron triggers are set.`);
 		return {};
 	});
 }
@@ -142729,7 +143035,7 @@ function runCronTriggerCount(env, deps, input) {
 			exclude: input.exclude,
 			maxWorkers: input.maxWorkers
 		});
-		if (scan.kind === "counted") log.info(`Read the cron triggers of ${scan.read} Worker(s) with a scheduled handler: ${scan.total} in use.`);
+		if (scan.kind === "counted") log.info(`Read the cron triggers of ${scan.read} Worker(s): ${scan.total} in use.`);
 		return scan;
 	});
 }
@@ -147817,16 +148123,39 @@ async function removeEmailRule(api, target) {
 * without a record of it, drop and off, as Cloudflare starts a zone), if it
 * is on and still delivers to `workerName` (or one of the app's Workers);
 * one changed since is left alone.
+*
+* A catch-all that delivers to a Worker deleted outside Appflare cannot be
+* read: Cloudflare answers 404, "Workers Script Info not found" (code 2016,
+* seen when an app's Worker had been deleted by hand). Which Worker it named
+* is then unknown: it may be one the admin pointed it at since. It is put
+* back as it was before the install only when `workersGone` confirms every
+* Worker of the app is gone from the account, so the catch-all can only have
+* been the app's; otherwise, or when Cloudflare refuses the change too, it is
+* `unreadable` and nothing is changed.
 */
 async function resetEmailCatchAll(api, target) {
-	const current = await api.emailRouting.getCatchAll(target.zoneId);
-	if (current.enabled === false || !deliversTo(current.actions, target.workerName)) return "not-ours";
 	const previous = target.previous ?? DEFAULT_CATCH_ALL;
-	await api.emailRouting.updateCatchAll(target.zoneId, {
+	const restore = () => api.emailRouting.updateCatchAll(target.zoneId, {
 		actions: previous.actions.length > 0 ? previous.actions : DEFAULT_CATCH_ALL.actions,
 		matchers: [{ type: "all" }],
 		enabled: previous.enabled
 	});
+	let current;
+	try {
+		current = await api.emailRouting.getCatchAll(target.zoneId);
+	} catch (error) {
+		if (!isGone$2(error)) throw error;
+		if (target.workersGone === void 0 || !await target.workersGone()) return "unreadable";
+		try {
+			await restore();
+			return "restored";
+		} catch (again) {
+			if (isGone$2(again)) return "unreadable";
+			throw again;
+		}
+	}
+	if (current.enabled === false || !deliversTo(current.actions, target.workerName)) return "not-ours";
+	await restore();
 	return "restored";
 }
 /**
@@ -147903,7 +148232,13 @@ async function releaseEmailRouting(api, zoneId) {
 	}
 	if (!settings.enabled) return { outcome: "already-off" };
 	const rules = regularRules(await api.emailRouting.listRules(zoneId));
-	const catchAll = catchAllInUse(await api.emailRouting.getCatchAll(zoneId));
+	let catchAll;
+	try {
+		catchAll = catchAllInUse(await api.emailRouting.getCatchAll(zoneId));
+	} catch (error) {
+		if (!isGone$2(error)) throw error;
+		catchAll = true;
+	}
 	if (rules.length > 0 || catchAll) return {
 		outcome: "in-use",
 		rules: rules.length,
@@ -148045,6 +148380,78 @@ var init_sandbox_settle$1 = __esmMin(() => {
 	});
 });
 //#endregion
+//#region src/jobs/units/upload-retry.ts
+function hasError(error, code, message) {
+	return error instanceof CloudflareApiError && error.errors.some((e) => e.code === code || message.test(e.message));
+}
+/** Whether Cloudflare refused an upload because its assets completion token was spent. */
+function isConsumedAssetsToken(error) {
+	return hasError(error, CONSUMED_ASSETS_TOKEN_CODE, /completion token has already been consumed/i);
+}
+/** Whether Cloudflare refused an upload because the Worker's startup went over its CPU time limit. */
+function isStartupCpuLimit(error) {
+	return error instanceof CloudflareApiError && error.errors.some((e) => e.code === 10021 && /startup exceeded CPU time limit/i.test(e.message));
+}
+/**
+* Sends an upload (`call`, given the metadata to send) and handles the two
+* refusals above: the startup refusal once, a spent token once before it
+* and once after it. `renewAssets` opens the new upload
+* session and returns its token, or null when it cannot (the caller sent no
+* asset files), which leaves Cloudflare's refusal as it is.
+*/
+async function uploadRetried(call, metadata, opts) {
+	let sent = metadata;
+	let renewed = false;
+	let startupRetried = false;
+	for (;;) try {
+		return await call(sent);
+	} catch (error) {
+		if (!renewed && sent.assets?.jwt !== void 0 && isConsumedAssetsToken(error)) {
+			renewed = true;
+			const jwt = await opts.renewAssets();
+			if (jwt === null) throw error;
+			sent = {
+				...sent,
+				assets: {
+					...sent.assets,
+					jwt
+				}
+			};
+			continue;
+		}
+		if (isStartupCpuLimit(error)) {
+			if (!startupRetried) {
+				startupRetried = true;
+				renewed = false;
+				opts.log.warn("Cloudflare refused the upload: the app's startup used more CPU time than Cloudflare allows. Startup time varies, so the upload is sent once more.");
+				await opts.pause(STARTUP_RETRY_PAUSE_MS);
+				continue;
+			}
+			throw new JobError(`the app's startup took too long for Cloudflare: it refused the upload twice because the Worker's startup used more CPU time than it allows (${errorMessage(error)}). How long a startup takes varies from one try to the next, so trying again often works`);
+		}
+		throw error;
+	}
+}
+/**
+* The `assetFiles` of an upload whose metadata carries `jwt`, the completion
+* token of an upload session for `files`; none without a token.
+*/
+function assetFilesOf(files, jwt) {
+	if (jwt === null || files.length === 0) return {};
+	return { assetFiles: files.map(({ route, hash, size }) => ({
+		route,
+		hash,
+		size
+	})) };
+}
+var CONSUMED_ASSETS_TOKEN_CODE, STARTUP_RETRY_PAUSE_MS;
+var init_upload_retry = __esmMin(() => {
+	init_src$1();
+	init_errors$1();
+	CONSUMED_ASSETS_TOKEN_CODE = 100312;
+	STARTUP_RETRY_PAUSE_MS = 3e3;
+});
+//#endregion
 //#region src/jobs/units/units.ts
 /**
 * A unit's input as it arrived, validated: a unit may be served by another
@@ -148127,7 +148534,7 @@ function createJobUnits(env, deps = {}) {
 			log.info(`Uploaded ${payload.length} asset file(s), ${bytes} bytes, read with ${reader.ranges} range request(s).`);
 			return { jwt };
 		})),
-		uploadWorker: (input) => parsed$1(workerUploadInputSchema, input, "uploadWorker", (upload) => runUnit(env, deps, upload.accountId, async ({ fetch, count, cf }) => {
+		uploadWorker: (input) => parsed$1(workerUploadInputSchema, input, "uploadWorker", (upload) => runUnit(env, deps, upload.accountId, async ({ log, fetch, count, cf }) => {
 			const api = cf();
 			const given = upload.modules.length === 0 ? assetsOnlyMetadata(upload.metadata) : upload.metadata;
 			const metadata = await carryObservability(api, upload.workerName, given);
@@ -148135,11 +148542,23 @@ function createJobUnits(env, deps = {}) {
 			const refs = upload.modules;
 			const contents = await reader.read(refs);
 			const modules = refs.map((module, i) => uploadModule(module, contents[i] ?? /* @__PURE__ */ new Uint8Array(0)));
+			const send = (call) => uploadRetried(call, metadata, {
+				renewAssets: async () => {
+					if (upload.assetFiles === void 0 || upload.assetFiles.length === 0) return null;
+					const session = await api.assets.createUploadSession(upload.workerName, buildAssetsManifest(upload.assetFiles));
+					const missing = session.buckets.reduce((n, b) => n + b.length, 0);
+					if (missing > 0) throw new JobError(`the assets upload this step used was completed by an earlier attempt, and Cloudflare now asks for ${missing} of its files again; try again to upload them anew`);
+					log.info("Cloudflare had already taken this upload's assets token (an earlier attempt went through); uploading again with a new one.");
+					return session.jwt;
+				},
+				pause: (ms) => (deps.sleep ?? ((t) => new Promise((r) => setTimeout(r, t))))(ms),
+				log
+			});
 			if (upload.target === "version") {
-				const result = await api.versions.uploadVersion(upload.workerName, {
-					metadata,
+				const result = await send((sent) => api.versions.uploadVersion(upload.workerName, {
+					metadata: sent,
 					modules
-				});
+				}));
 				return {
 					versionId: result.id ?? null,
 					scriptId: null,
@@ -148147,11 +148566,11 @@ function createJobUnits(env, deps = {}) {
 					modules: modules.length
 				};
 			}
-			const result = await api.workers.uploadScript(upload.workerName, {
-				metadata,
+			const result = await send((sent) => api.workers.uploadScript(upload.workerName, {
+				metadata: sent,
 				modules,
 				excludeScript: true
-			});
+			}));
 			return {
 				versionId: hyphenateUuid(result.deployment_id) ?? activeVersionId(await api.versions.listDeployments(upload.workerName)),
 				scriptId: result.id ?? upload.workerName,
@@ -148334,6 +148753,7 @@ var init_units$1 = __esmMin(() => {
 	init_email_routing$2();
 	init_result();
 	init_sandbox_settle$1();
+	init_upload_retry();
 	SELF_BINDING = "SELF";
 	JOB_UNITS_ENTRYPOINT = "JobUnits";
 	artifactHostSchema = discriminatedUnion("kind", [
@@ -148384,7 +148804,21 @@ var init_units$1 = __esmMin(() => {
 		* install, or an update with Durable Object migrations). `version`: `POST
 		* /workers/scripts/<name>/versions`, which serves no traffic yet.
 		*/
-		target: _enum(["script", "version"])
+		target: _enum(["script", "version"]),
+		/**
+		* The asset files the completion token in `metadata.assets` was made for
+		* (route, hash and size, as the upload session took them). Cloudflare
+		* takes a completion token once: when a retried step sends it again
+		* (an earlier attempt's upload went through, but its answer was lost),
+		* Cloudflare answers 400, code 100312, "Completion token has already been
+		* consumed", and the unit opens a new upload session with these files for
+		* a new token. Absent: no assets, or a caller that does not send them.
+		*/
+		assetFiles: array(object$1({
+			route: string$3().min(1),
+			hash: string$3().min(1),
+			size: number$1()
+		})).optional()
 	});
 	d1MigrationsInputSchema = object$1({
 		accountId: accountIdSchema,
@@ -148468,7 +148902,8 @@ var init_client$4 = __esmMin(() => {
 //#endregion
 //#region src/jobs/steps.ts
 function createJobSteps(ctx, jobId) {
-	const { step, env, deps } = ctx;
+	const { env, deps } = ctx;
+	const step = withBoundedStepNames(ctx.step);
 	const db = env.DB;
 	const now = deps.now ?? Date.now;
 	const budget = ctx.budget ?? new InvocationBudget();
@@ -148553,6 +148988,20 @@ function createJobSteps(ctx, jobId) {
 			accountId = id;
 		},
 		accountId: knownAccount,
+		async start(body, options = {}) {
+			const started = await steps.run("start", async (tools) => {
+				if ((await tools.orm.update(jobs).set({
+					status: "running",
+					started_at: new Date(now())
+				}).where(and(eq(jobs.id, jobId), inArray(jobs.status, ["queued", "running"]))).returning({ id: jobs.id })).length === 0) {
+					const [row] = await tools.orm.select({ id: jobs.id }).from(jobs).where(eq(jobs.id, jobId));
+					if (row !== void 0) tools.log.info(options.endedLine ?? "This job had already ended before Cloudflare started it, so it stops here and changes nothing.");
+					return { [ENDED_MARK]: true };
+				}
+				return body(tools);
+			});
+			return ENDED_MARK in started ? null : started;
+		},
 		async run(name, body, config = API_STEP) {
 			const unique = uniqueName(name);
 			if (budget.needsFresh()) await freshInvocation(unique);
@@ -148615,18 +149064,21 @@ function createJobSteps(ctx, jobId) {
 	}
 	return steps;
 }
-var API_STEP, OWN_LIMIT_NOTE, FRESH_INVOCATION_NOTE;
+var API_STEP, OWN_LIMIT_NOTE, FRESH_INVOCATION_NOTE, ENDED_MARK;
 var init_steps = __esmMin(() => {
 	init_src$1();
+	init_drizzle_orm();
 	init_probe_credentials_server();
 	init_api_base();
 	init_connection_server$1();
 	init_sign_in_words_server();
 	init_client$5();
+	init_schema$4();
 	init_errors$1();
 	init_budget();
 	init_invocation_budget();
 	init_step_log();
+	init_step_names();
 	init_client$4();
 	API_STEP = { retries: {
 		limit: 3,
@@ -148635,6 +149087,7 @@ var init_steps = __esmMin(() => {
 	} };
 	OWN_LIMIT_NOTE = "The job's own requests used up what this run of it may make.";
 	FRESH_INVOCATION_NOTE = "Waiting 5 minutes before the next step: on Workers Free, Cloudflare lets a job make 50 requests at a time, and this app's Workers need more. The job carries on by itself with a fresh allowance.";
+	ENDED_MARK = "jobAlreadyEnded";
 });
 //#endregion
 //#region src/jobs/reconfigure/plan.ts
@@ -149776,6 +150229,227 @@ var init_app_manifest_server = __esmMin(() => {
 	MANIFEST_TTL_SECONDS = 2592e3;
 });
 //#endregion
+//#region src/catalog/account-limits.ts
+/** How many of each limited kind `creates` (an app's resources to create) has; empty when none. */
+function limitedCreates(creates) {
+	const counts = {};
+	for (const { kind } of creates) if (LIMITED_KINDS.includes(kind)) {
+		const limited = kind;
+		counts[limited] = (counts[limited] ?? 0) + 1;
+	}
+	return counts;
+}
+/** Whether `counts` names any resource to create. */
+function hasLimited(counts) {
+	return LIMITED_KINDS.some((kind) => (counts[kind] ?? 0) > 0);
+}
+function listWords$3(words) {
+	if (words.length <= 1) return words.join("");
+	return `${words.slice(0, -1).join(", ")} and ${words.at(-1)}`;
+}
+/**
+* The "This account is on Workers Paid" confirmation offered, while
+* Appflare does not know the account's plan, for an app that does not need
+* Workers Paid itself but sets cron triggers or creates resources of a
+* limited kind: on Workers Paid the counts are skipped. Null when it does
+* neither.
+*/
+function workersPaidLimitsConfirmation(input) {
+	const kinds = LIMITED_KINDS.filter((kind) => (input.creates[kind] ?? 0) > 0);
+	if (kinds.length === 0) return input.cronTriggers > 0 ? WORKERS_PAID_CRON_CONFIRMATION : null;
+	const limits = [...input.cronTriggers > 0 ? [{
+		many: "cron triggers",
+		free: 5,
+		paid: PAID_PLAN_CRON_TRIGGERS
+	}] : [], ...kinds.map((kind) => ({
+		many: KIND_LIMITS[kind].many,
+		free: KIND_LIMITS[kind].free,
+		paid: KIND_LIMITS[kind].paidStated
+	}))];
+	const n = (count) => count.toLocaleString("en-US");
+	const paid = listWords$3(limits.map((l) => `${n(l.paid)} ${l.many}`));
+	const description = limits.length === 1 ? `Workers Paid allows ${paid} per account. Otherwise Appflare counts the ${limits[0]?.many} the account already has and stops before it changes anything if this would pass ${n(limits[0]?.free ?? 0)}.` : `Workers Paid allows ${paid} per account. Otherwise Appflare counts what the account already has and stops before it changes anything if this would pass Workers Free's limits (${limits.map((l) => `${n(l.free)} ${l.many}`).join(", ")}).`;
+	return {
+		label: WORKERS_PAID_CRON_CONFIRMATION.label,
+		description
+	};
+}
+var LIMITED_KINDS, KIND_LIMITS;
+var init_account_limits$2 = __esmMin(() => {
+	init_cron_triggers$1();
+	LIMITED_KINDS = [
+		"d1",
+		"hyperdrive",
+		"vectorize"
+	];
+	KIND_LIMITS = {
+		d1: {
+			one: "D1 database",
+			many: "D1 databases",
+			free: 10,
+			paid: null,
+			paidStated: 5e4
+		},
+		hyperdrive: {
+			one: "Hyperdrive configuration",
+			many: "Hyperdrive configurations",
+			free: 10,
+			paid: 25,
+			paidStated: 25
+		},
+		vectorize: {
+			one: "Vectorize index",
+			many: "Vectorize indexes",
+			free: 100,
+			paid: null,
+			paidStated: 5e4
+		}
+	};
+});
+//#endregion
+//#region src/jobs/install/account-limits.ts
+/**
+* Whether Workers Free's account limits apply to a job: unless the account
+* is known to be on Workers Paid (detected, or set in Settings). The admin's
+* "this account is on Workers Paid" for one job counts only while Appflare
+* does not know the plan; against a plan detected or set as free it does
+* not, so a tick in a form never skips the count that keeps an install from
+* stopping part way. `knownFree` is undefined in a step output recorded
+* before it existed, which keeps the earlier rule (the tick counts).
+*/
+function freeLimitsApply(plan) {
+	if (plan.paid) return false;
+	if (plan.knownFree === true) return true;
+	return !plan.paidConfirmed;
+}
+function phrase(kind, count) {
+	const limit = ACCOUNT_LIMITS[kind];
+	return `${count.toLocaleString("en-US")} ${count === 1 ? limit.one : limit.many}`;
+}
+/**
+* The limit the account's count is held to: Workers Free's while it
+* applies, unless the account already has more than Workers Free allows,
+* which only an account on Workers Paid can have (as the cron trigger count
+* reads it); then Workers Paid's. An account past Workers Paid's limit has
+* had it raised, and is not held to a limit at all. Null: no limit an
+* install could meet.
+*/
+function limitInForce(input) {
+	const limit = ACCOUNT_LIMITS[input.kind];
+	if (input.freeLimits && input.existing <= limit.free) return {
+		max: limit.free,
+		plan: "Workers Free"
+	};
+	if (limit.paid === null || input.existing > limit.paid) return null;
+	return {
+		max: limit.paid,
+		plan: "Workers Paid"
+	};
+}
+/** Why `wanted` more would not fit the account, or null when they fit. */
+function accountLimitRefusal(input) {
+	const limit = ACCOUNT_LIMITS[input.kind];
+	const inForce = limitInForce(input);
+	if (inForce === null) return null;
+	const { max, plan } = inForce;
+	const total = input.existing + input.wanted;
+	if (total <= max) return null;
+	const free = plan === "Workers Free";
+	const upgrade = free && limit.paidStated > limit.free ? `, or upgrade the account to Workers Paid (${limit.paidStated.toLocaleString("en-US")} per account)` : "";
+	const paidAlready = free ? ` ${PAID_ALREADY}` : "";
+	return `this app needs ${input.wanted === 1 ? `a new ${limit.one}` : `${input.wanted} new ${limit.many}`} and the account already has ${input.existing.toLocaleString("en-US")}; ${plan} allows ${max.toLocaleString("en-US")} per account, so this would make ${total.toLocaleString("en-US")}. ${limit.remove}${upgrade}.${paidAlready} Then try again.`;
+}
+async function countOf$1(api, kind) {
+	switch (kind) {
+		case "d1": return (await api.d1.listDatabases()).length;
+		case "hyperdrive": return (await api.hyperdrive.listConfigs()).length;
+		case "vectorize": return (await api.vectorize.listIndexes()).length;
+	}
+}
+/**
+* One step per kind the install creates: counts the account's resources of
+* that kind and stops the job when the new ones would not fit. Counting
+* that fails only warns: Cloudflare checks the limit itself when the
+* resource is created ({@link explainLimitRefusal}).
+*/
+async function checkAccountLimitsPhase(steps, input) {
+	for (const kind of Object.keys(ACCOUNT_LIMITS)) {
+		const wanted = input.wanted[kind] ?? 0;
+		const limit = ACCOUNT_LIMITS[kind];
+		const max = input.freeLimits ? limit.free : limit.paid;
+		if (wanted === 0 || max === null) continue;
+		await steps.run(limit.step, async ({ log, cf }) => {
+			let existing;
+			try {
+				existing = await countOf$1(cf(), kind);
+			} catch (error) {
+				log.warn(`Could not count the account's ${limit.many} (${errorMessage(error)}); going on, and Cloudflare checks its limit when they are created.`);
+				return {};
+			}
+			const refusal = accountLimitRefusal({
+				kind,
+				existing,
+				wanted,
+				freeLimits: input.freeLimits
+			});
+			if (refusal !== null) throw new JobError(refusal);
+			const inForce = limitInForce({
+				kind,
+				existing,
+				freeLimits: input.freeLimits
+			});
+			const past = limit.paid !== null && existing > limit.paid ? "Workers Paid" : "Workers Free";
+			log.info(inForce === null ? `The account has ${phrase(kind, existing)}, more than ${past} allows, so ${past === "Workers Free" ? "the account is not on Workers Free" : "its limit was raised"}.` : `The account has ${phrase(kind, existing)}; with ${wanted} more that is ${existing + wanted} of the ${inForce.max.toLocaleString("en-US")} ${inForce.plan} allows.`);
+			return {};
+		});
+	}
+}
+/**
+* Runs a create and turns Cloudflare's refusal at the account's limit into
+* a sentence that names the limit and what to do; anything else is passed
+* on as is. A `JobError`, so the step fails at once: a retry meets the same
+* limit.
+*/
+async function explainLimitRefusal(kind, call) {
+	try {
+		return await call();
+	} catch (error) {
+		if (!(error instanceof CloudflareApiError)) throw error;
+		const refusal = error.errors.find((e) => e.code === 7406 || /system limit reached/i.test(e.message));
+		if (refusal === void 0) throw error;
+		const limit = ACCOUNT_LIMITS[kind];
+		const stated = /\((\d[\d,]*)\)/.exec(refusal.message)?.[1];
+		const count = stated === void 0 ? null : Number(stated.replaceAll(",", ""));
+		const reached = count === null ? `this account has reached its limit of ${limit.many} per account` : `this account has reached its limit of ${count.toLocaleString("en-US")} ${limit.many} per account`;
+		const upgrade = count !== null && count <= limit.free && limit.paidStated > limit.free ? `, or upgrade the account to Workers Paid (${limit.paidStated.toLocaleString("en-US")} per account)` : "";
+		throw new JobError(`Cloudflare refused another ${limit.one}: ${reached} (${errorMessage(error)}). ${limit.remove}${upgrade}, then try again.`);
+	}
+}
+var ACCOUNT_LIMITS;
+var init_account_limits$1 = __esmMin(() => {
+	init_src$1();
+	init_account_limits$2();
+	init_errors$1();
+	init_cron_limit();
+	ACCOUNT_LIMITS = {
+		d1: {
+			...KIND_LIMITS.d1,
+			remove: "Delete D1 databases the account no longer uses (for example by uninstalling an app that has one without keeping its data)",
+			step: "check D1 database limit"
+		},
+		hyperdrive: {
+			...KIND_LIMITS.hyperdrive,
+			remove: "Delete Hyperdrive configurations the account no longer uses (for example by uninstalling an app that connects to a database)",
+			step: "check Hyperdrive configuration limit"
+		},
+		vectorize: {
+			...KIND_LIMITS.vectorize,
+			remove: "Delete Vectorize indexes the account no longer uses (for example by uninstalling an app that has one without keeping its data)",
+			step: "check Vectorize index limit"
+		}
+	};
+});
+//#endregion
 //#region src/jobs/install/asset-parts.ts
 /**
 * Worst-case subrequests of a part that reads `ranges` ranges and uploads
@@ -150233,7 +150907,7 @@ async function provisionResourcePhase(steps, installId, res, connections, reserv
 		}
 		let cfId;
 		try {
-			cfId = res.type === "hyperdrive" ? await createHyperdriveConfig(api, res, connections[res.binding]) : await explain(() => createResource(api, res));
+			cfId = res.type === "hyperdrive" ? await createHyperdriveConfig(api, res, connections[res.binding]) : await explain(() => res.kind === "d1" || res.kind === "vectorize" ? explainLimitRefusal(res.kind, () => createResource(api, res)) : createResource(api, res));
 		} catch (error) {
 			if (createRefused(error)) await releaseName(orm, rowId, new Date(steps.now()));
 			throw error;
@@ -150392,7 +151066,7 @@ async function createHyperdriveConfig(api, res, connection) {
 	const parsed = parseConnectionString(connection, res.protocol);
 	if (!parsed.ok) throw new JobError(`the connection string for ${res.binding} is not usable: ${parsed.problem}`);
 	try {
-		return await explainHyperdriveRefusal(() => createResource(api, res, parsed.origin));
+		return await explainHyperdriveRefusal(() => explainLimitRefusal("hyperdrive", () => createResource(api, res, parsed.origin)));
 	} catch (error) {
 		if (error instanceof CloudflareApiError && error.status < 500 && error.status !== 429) {
 			const said = error.errors.map((e) => e.message).join("; ") || `HTTP ${error.status}`;
@@ -150888,6 +151562,7 @@ var init_phases$2 = __esmMin(() => {
 	init_steps();
 	init_result();
 	init_plan$3();
+	init_account_limits$1();
 	init_artifact();
 	init_asset_parts();
 	init_cron_limit();
@@ -151182,6 +151857,670 @@ var init_queue_consumers$1 = __esmMin(() => {
 	init_bindings();
 	init_phases$2();
 	MAX_QUEUE_NAME_LENGTH = 63;
+});
+//#endregion
+//#region src/sandbox/progress.ts
+/**
+* The run a job waits on, from its recorded input: a build (`sandboxBuild:
+* true`, logged under the version), an installer run (`sandboxRun`, the run
+* id it is logged under), or a build from a repository (`sandboxRun` with
+* `runKind: "build"`, whose install may not exist yet: `buildInstallId`);
+* null for others.
+*/
+function sandboxBuildOfInput(inputJson) {
+	if (inputJson === null) return null;
+	try {
+		const input = JSON.parse(inputJson);
+		if (typeof input.sandboxRun === "string") return {
+			version: input.sandboxRun,
+			kind: input.runKind === "build" ? "build" : "installer",
+			...typeof input.buildInstallId === "string" ? { installId: input.buildInstallId } : {}
+		};
+		return input.sandboxBuild === true && typeof input.version === "string" ? {
+			version: input.version,
+			kind: "build"
+		} : null;
+	} catch {
+		return null;
+	}
+}
+/** The progress of a running build, or null (none, finished, or the sandbox Worker is unreachable). */
+async function readBuildProgress(binding, build) {
+	if (binding === void 0) return null;
+	try {
+		const progress = parseBuildProgress(await binding.progress({
+			installId: build.installId,
+			version: build.version
+		}));
+		if (progress === null || progress.state !== "running") return null;
+		const lines = progress.log.replace(/\r\n?/g, "\n").split("\n");
+		while (lines.length > 0 && lines.at(-1)?.trim() === "") lines.pop();
+		return {
+			kind: build.kind ?? "build",
+			stage: progress.stage,
+			updatedAt: progress.updatedAt,
+			lines: lines.slice(-30)
+		};
+	} catch {
+		return null;
+	}
+}
+var init_progress = __esmMin(() => {
+	init_binding();
+});
+//#endregion
+//#region src/sandbox/busy.ts
+/** A queued or running job that uses the sandbox Worker, other than `exceptJobId`; null when none. */
+async function activeSandboxJob(orm, exceptJobId) {
+	const busy = (await orm.select({
+		id: jobs.id,
+		kind: jobs.kind,
+		input: jobs.input_json,
+		installId: jobs.install_id
+	}).from(jobs).where(and(inArray(jobs.status, ["queued", "running"]), exceptJobId === void 0 ? void 0 : ne(jobs.id, exceptJobId)))).find((row) => isSandboxWorkerJob(row.kind) || usesSandbox(row.input));
+	if (busy === void 0) return null;
+	let slug = null;
+	if (busy.installId !== null) {
+		const [install] = await orm.select({ slug: installs.app_slug }).from(installs).where(eq(installs.id, busy.installId)).limit(1);
+		slug = install?.slug ?? null;
+	}
+	return {
+		id: busy.id,
+		kind: busy.kind,
+		slug
+	};
+}
+/**
+* Whether a job enables, updates or disables the sandbox Worker itself: it
+* uploads (or deletes) the Worker, which restarts every container as surely
+* as a secret change.
+*/
+function isSandboxWorkerJob(kind) {
+	return kind === "sandbox_enable" || kind === "sandbox_update" || kind === "sandbox_disable";
+}
+/** Whether a job's recorded input says it runs in the sandbox Worker. */
+function usesSandbox(inputJson) {
+	if (sandboxBuildOfInput(inputJson) !== null) return true;
+	try {
+		return JSON.parse(inputJson ?? "null")?.selfDeploying === true;
+	} catch {
+		return false;
+	}
+}
+/** Why a secret cannot be written to the sandbox Worker now. */
+function sandboxBusyMessage(job) {
+	return `the sandbox Worker is busy with the ${job.kind.replace("_", "-")} job ${job.id}${job.slug === null ? "" : ` of ${job.slug}`}; changing its secrets now would restart it and stop that run. Wait for that job to finish, then try again`;
+}
+var init_busy = __esmMin(() => {
+	init_drizzle_orm();
+	init_schema$4();
+	init_progress();
+});
+//#endregion
+//#region src/jobs/self-deploying/phases.ts
+/** The payload's self-deploying block, from the index entry's `build`. */
+function selfDeployingInputOf(build, costConfirmed, appToken) {
+	return {
+		pin: build.pin,
+		manifestUrl: build.manifest,
+		manifestDigest: build.manifestDigest,
+		...build.instanceType === void 0 ? {} : { instanceType: build.instanceType },
+		costConfirmed,
+		...appToken === void 0 ? {} : { appToken }
+	};
+}
+function tailLines$2(text, lines) {
+	const all = text.replace(/\r\n?/g, "\n").split("\n");
+	while (all.length > 0 && all.at(-1)?.trim() === "") all.pop();
+	return all.slice(-lines);
+}
+/** The installer block of a self-deploying catalog manifest; throws when there is none. */
+function installerOf(catalog) {
+	const block = catalog.install.selfDeploying;
+	if (catalog.install.tier !== "self-deploying" || block === void 0) throw new JobError(`${catalog.slug} is not a self-deploying tier app`);
+	return block;
+}
+/** The Workers an install's installer creates, stage filled in; the first serves the app. */
+function expectedWorkers(catalog, installId) {
+	const stage = selfDeployingStage(installId);
+	return installerOf(catalog).workerNames.map((template) => renderWorkerTemplate(template, stage));
+}
+/** The run id that names a run's log: `deploy-<version>` or `destroy-<version>`. */
+function installerRunId(action, version) {
+	return `${action}-${version.replace(/[^0-9A-Za-z.+_-]/g, "_").replace(/\.\.+/g, ".")}`.slice(0, 128);
+}
+/**
+* The run id of a settings change's installer run: one per job, so it never
+* writes over the log of the deploy that installed or updated the version.
+*/
+function settingsRunId(jobId) {
+	return `settings-${jobId.replace(/[^0-9A-Za-z_-]/g, "_")}`.slice(0, 128);
+}
+/**
+* The app's settings as the installer gets them: each catalog var's default
+* (placeholders filled in for the Worker that serves the app), replaced by
+* what the admin entered. Empty values are left out, and so is a stored
+* choice this version no longer offers (the default applies instead). The
+* app's own installer decides where its Workers answer and Appflare adds no
+* domain to them, so the served address (`{{appUrl}}`) is the workers.dev one.
+*/
+function installerVars(catalog, entered, worker) {
+	const placeholders = {
+		...worker,
+		appUrl: worker.workerUrl
+	};
+	const out = {};
+	for (const v of catalog.vars) {
+		const stored = entered[v.name];
+		const raw = (stored !== void 0 && isVarOption(v, stored) ? stored : void 0) ?? v.default;
+		if (raw === void 0) continue;
+		const value = renderPlaceholders(raw, placeholders).trim();
+		if (value.length > 0) out[v.name] = value;
+	}
+	return out;
+}
+/** The request of one installer run; throws `JobError` when the entry cannot make one. */
+function installerRequest(input) {
+	const { catalog } = input;
+	const block = installerOf(catalog);
+	const tool = SELF_DEPLOYING_TOOLS[block.tool];
+	const parsed = selfManagedRunRequestSchema.safeParse({
+		protocol: 1,
+		installId: input.installId,
+		runId: input.runId ?? installerRunId(input.action, input.version),
+		accountId: input.accountId,
+		tool: block.tool,
+		repo: catalog.repo,
+		sha: input.pin,
+		ref: catalog.source.ref,
+		packageManager: catalog.install.packageManager,
+		...catalog.install.buildCommand === void 0 ? {} : { buildCommand: buildCommandRequestArgv(catalog.install.buildCommand) },
+		command: input.action === "deploy" ? block.deployCommand : block.destroyCommand,
+		stage: selfDeployingStage(input.installId),
+		stageArg: selfDeployingStageArg(block),
+		tokenEnv: [...tool.tokenEnv],
+		accountIdEnv: [...tool.accountIdEnv],
+		vars: input.vars,
+		secretNames: catalog.secrets.map((s) => s.name),
+		expectedWorkers: expectedWorkers(catalog, input.installId),
+		...input.instanceType === void 0 ? {} : { instanceType: input.instanceType }
+	});
+	if (!parsed.success) throw new JobError(`the catalog entry cannot run its installer in the sandbox Worker: ${prettifyError(parsed.error).replace(/\s+/g, " ")}`);
+	return parsed.data;
+}
+function binding(env) {
+	const found = sandboxBinding(env);
+	if (found === void 0) throw new JobError(`this app's installer runs in the account's sandbox Worker, and Appflare is not connected to one; enable sandbox builds in ${ENABLE_SANDBOX_PLACE} and try again`);
+	return found;
+}
+/** Step "check sandbox Worker": connected, the right protocol, and able to run installers. */
+async function checkSandboxForInstallerPhase(steps, env, opts) {
+	return steps.run("check sandbox Worker", async ({ log }) => {
+		if (opts.needsConfirmation && opts.costConfirmed !== true) throw new JobError("this app's installer runs in the account's sandbox Worker on Workers Paid; confirm its cost to continue");
+		let info;
+		try {
+			info = await sandboxInfo(binding(env));
+		} catch (error) {
+			if (error instanceof SandboxProtocolError) throw new JobError(error.message);
+			throw error;
+		}
+		if (!runsSelfDeploying(info)) throw new JobError(`the sandbox Worker ${info.sandboxVersion} cannot run app installers; to update it, ${UPDATE_SANDBOX_HINT}`);
+		log.info(`The sandbox Worker ${info.sandboxVersion} runs installers in ${info.image}.`);
+		return { image: info.image };
+	});
+}
+/**
+* Step "load catalog manifest": the entry's published catalog manifest,
+* checked against the index's digest, slug, tier and pin. The step returns
+* its text; it is parsed again outside the step, so a replayed step never
+* fetches it twice.
+*/
+async function loadInstallerCatalogPhase(steps, target) {
+	const expected = {
+		slug: target.slug,
+		pin: target.input.pin,
+		digest: target.input.manifestDigest,
+		tier: "self-deploying"
+	};
+	const loaded = await steps.run("load catalog manifest", async ({ log, fetch }) => {
+		const file = await fetchWhole(fetch, target.input.manifestUrl);
+		const catalog = await verifyCatalogManifest(file.bytes, expected);
+		log.info(`Loaded the catalog manifest of ${target.slug} (digest matches the catalog, pinned to ${target.input.pin.slice(0, 12)}; installer: ${SELF_DEPLOYING_TOOLS[installerOf(catalog).tool].label}).`);
+		return { text: new TextDecoder().decode(file.bytes) };
+	});
+	steps.current = "load catalog manifest";
+	return {
+		catalog: await verifyCatalogManifest(new TextEncoder().encode(loaded.text), expected),
+		text: loaded.text
+	};
+}
+/** The catalog manifest recorded on a self-deploying install, or null when it has none (yet). */
+function recordedCatalog(manifestJson) {
+	if (manifestJson === null) return null;
+	try {
+		const parsed = catalogManifestSchema.safeParse(JSON.parse(manifestJson));
+		return parsed.success && parsed.data.install.tier === "self-deploying" ? parsed.data : null;
+	} catch {
+		return null;
+	}
+}
+/**
+* Refuses to change the sandbox Worker's secrets while another job runs in
+* it: each change deploys a new version of the sandbox Worker, which restarts
+* its containers and would kill that job's build or installer run.
+*/
+async function refuseWhileSandboxBusy(orm, jobId) {
+	const busy = await activeSandboxJob(orm, jobId);
+	if (busy !== null) throw new JobError(sandboxBusyMessage(busy));
+}
+/**
+* Whether this job already logged one of `messages`. Workflows can run a step
+* again after it finished: live, an OpenSEO install logged a secret as stored
+* twice, and its uninstall deleted a secret and then found it gone. A secret
+* step logs its line only after its API call succeeded, so the line means the
+* call is done: the step then skips both, since every repeated write deploys
+* yet another version of the sandbox Worker, and a repeated line is noise.
+*/
+async function doneInThisJob(orm, jobId, messages) {
+	return (await orm.select({ id: job_logs.id }).from(job_logs).where(and(eq(job_logs.job_id, jobId), inArray(job_logs.message, [...messages]))).limit(1)).length > 0;
+}
+/**
+* Stores the app's token and secret values as secrets on the sandbox Worker,
+* one step each, with the manager's token. Secret names are recorded on the
+* install (`kind: "secret"`, managed by the app); values are never logged.
+* Refused while another job runs in the sandbox Worker (see
+* {@link refuseWhileSandboxBusy}). Each value is stored and logged once per
+* job, however often its step runs (see {@link doneInThisJob}).
+*/
+async function storeAppCredentialsPhase(steps, target) {
+	const { installId, token } = target;
+	if (token !== void 0) await steps.run("store app token on the sandbox Worker", async ({ log, cf, orm }) => {
+		const stored = `Stored the app's token as the secret ${appTokenSecretName(installId)} on the sandbox Worker (${SANDBOX_WORKER_NAME}); Appflare keeps no copy.`;
+		if (await doneInThisJob(orm, target.jobId, [stored])) return {};
+		await refuseWhileSandboxBusy(orm, target.jobId);
+		await cf().workers.putSecret(SANDBOX_WORKER_NAME, {
+			name: appTokenSecretName(installId),
+			text: token
+		});
+		log.info(stored);
+		return {};
+	});
+	for (const [name, value] of Object.entries(target.secrets)) await steps.run(`store app secret ${name} on the sandbox Worker`, async ({ log, cf, orm }) => {
+		if (value.length === 0) throw new JobError(`no value was provided for the secret ${name}`);
+		const stored = `Stored ${name} on the sandbox Worker for the installer, which sets it on the app's Workers.`;
+		if (await doneInThisJob(orm, target.jobId, [stored])) return {};
+		await refuseWhileSandboxBusy(orm, target.jobId);
+		await cf().workers.putSecret(SANDBOX_WORKER_NAME, {
+			name: appSecretSecretName(installId, name),
+			text: value
+		});
+		await orm.insert(resources).values({
+			id: resourceId(installId, "secret", name),
+			install_id: installId,
+			kind: "secret",
+			binding: name,
+			name,
+			cf_id: null,
+			created_at: new Date(steps.now()),
+			managed_by: "app"
+		}).onConflictDoNothing();
+		log.info(stored);
+		return {};
+	});
+}
+/**
+* Step "check app token on the sandbox Worker": whether the sandbox Worker
+* holds the install's token and every secret. `fresh`: they were just
+* stored, so the step waits for the sandbox Worker's new version to serve
+* them. `required`: a missing one ends the job with what to do. `optional`:
+* the answer is returned either way.
+*/
+async function awaitAppCredentialsPhase(steps, env, target) {
+	const request = selfManagedStatusRequestSchema.parse({
+		protocol: 1,
+		installId: target.installId,
+		accountId: target.accountId,
+		secretNames: target.catalog.secrets.map((s) => s.name),
+		expectedWorkers: expectedWorkers(target.catalog, target.installId)
+	});
+	return steps.run("check app token on the sandbox Worker", async ({ log }) => {
+		let status;
+		try {
+			status = parseSelfManagedStatus(await binding(env).selfManagedStatus(request));
+		} catch (error) {
+			if (error instanceof SandboxProtocolError) throw new JobError(error.message);
+			throw error;
+		}
+		if (status.tokenPresent && status.secretsPresent) {
+			log.info("The sandbox Worker holds the app's token and secrets for this install.");
+			return status;
+		}
+		const what = !status.tokenPresent ? "the app's token" : "every app secret";
+		if (target.mode === "fresh") throw new Error(`the sandbox Worker does not hold ${what} yet`);
+		if (target.mode === "required") throw new JobError(`the sandbox Worker does not hold ${what} for this install (it was removed, or the sandbox Worker was deleted and enabled again); enter it again under ${appPlace(target.installId, "secrets", "Secrets in the app's settings")}, then retry`);
+		log.warn(`The sandbox Worker does not hold ${what} for this install.`);
+		return status;
+	}, target.mode === "fresh" ? CREDENTIALS_VISIBLE_STEP : void 0);
+}
+/**
+* Step "deploy in sandbox" or "destroy in sandbox": one run of the app's
+* installer. The end of its output goes to the job log.
+*/
+async function runInstallerPhase(steps, env, action, request) {
+	return steps.run(`${action} in sandbox`, async ({ log, attempt }) => {
+		const sandbox = binding(env);
+		const attempted = {
+			...request,
+			attempt
+		};
+		let outcome;
+		try {
+			outcome = parseSelfManagedOutcome(action === "deploy" ? await sandbox.deploySelfManaged(attempted) : await sandbox.destroySelfManaged(attempted));
+		} catch (error) {
+			if (error instanceof SandboxProtocolError) throw new JobError(error.message);
+			throw error;
+		}
+		for (const line of tailLines$2(outcome.log, 40)) log.log("debug", line);
+		if (!outcome.ok) {
+			const message = `the installer's ${action} failed in its ${outcome.step} step${outcome.exitCode === null ? "" : ` (exit code ${outcome.exitCode})`}: ${outcome.message}`;
+			if (outcome.retryable) throw new Error(message);
+			throw new JobError(message);
+		}
+		if (outcome.action !== action || outcome.installId !== request.installId) throw new JobError(`the sandbox Worker answered a ${outcome.action} of ${outcome.installId}, not a ${action} of ${request.installId}`);
+		log.info(`The installer's ${action} of stage ${request.stage} at ${request.sha.slice(0, 12)} finished in ${outcome.minutes} minute(s) (${outcome.image}).`);
+		return outcome;
+	}, INSTALLER_RUN_STEP);
+}
+/** The `resources` key of a discovered resource (stable across runs). */
+function discoveredKey(r) {
+	if (r.kind === "durable_object") return `${r.worker}.${r.name}`;
+	if (r.kind === "d1" || r.kind === "kv") return r.cfId ?? r.name;
+	return r.name;
+}
+/**
+* Step "record the app's resources": every resource the deploy reported,
+* recorded as managed by the app. Resources already recorded stay as they
+* are; ones a later deploy no longer reports are left recorded and named in
+* the log (the installer may have removed them, or only unbound them).
+*/
+async function recordDiscoveredPhase(steps, installId, discovered, previous = []) {
+	await steps.run("record the app's resources", async ({ log, orm }) => {
+		const at = new Date(steps.now());
+		for (const r of discovered) await orm.insert(resources).values({
+			id: resourceId(installId, r.kind, discoveredKey(r)),
+			install_id: installId,
+			kind: r.kind,
+			binding: r.binding,
+			name: r.name,
+			cf_id: r.cfId,
+			created_at: at,
+			managed_by: "app"
+		}).onConflictDoNothing();
+		const reported = new Set(discovered.map((r) => `${r.kind}:${r.name}`));
+		const unreported = previous.filter((p) => p.kind !== "secret" && !reported.has(`${p.kind}:${p.name}`));
+		log.info(`Recorded what the installer created (${discovered.length}): ${discovered.map((r) => `${r.kind} ${r.name}`).join(", ")}. The uninstall removes them with the installer's destroy command; Appflare never deletes them itself.`);
+		if (unreported.length > 0) log.warn(`The installer no longer reports: ${unreported.map((p) => `${p.kind} ${p.name}`).join(", ")}. They stay listed until the uninstall.`);
+		return {};
+	});
+}
+/**
+* Deletes the app's token and secrets from the sandbox Worker, one step each
+* and each name once. One already gone counts as deleted; a step that runs
+* again after it finished deletes and logs nothing (see {@link doneInThisJob}).
+*/
+async function forgetAppCredentialsPhase(steps, target, secretNames) {
+	const { installId } = target;
+	const names = /* @__PURE__ */ new Set([appTokenSecretName(installId), ...secretNames.map((n) => appSecretSecretName(installId, n))]);
+	for (const name of names) await steps.run(`remove ${name} from the sandbox Worker`, async ({ log, cf, orm }) => {
+		const deleted = `Deleted the secret ${name} from the sandbox Worker.`;
+		const gone = `The sandbox Worker no longer had the secret ${name}.`;
+		if (await doneInThisJob(orm, target.jobId, [deleted, gone])) return {};
+		await refuseWhileSandboxBusy(orm, target.jobId);
+		try {
+			await cf().workers.deleteSecret(SANDBOX_WORKER_NAME, name);
+			log.info(deleted);
+		} catch (error) {
+			if (!isNotFound$3(error)) throw error;
+			log.info(gone);
+		}
+		return {};
+	});
+}
+var selfDeployingJobInput, INSTALLER_RUN_STEP, CREDENTIALS_VISIBLE_STEP;
+var init_phases$1 = __esmMin(() => {
+	init_src();
+	init_drizzle_orm();
+	init_zod();
+	init_app_links();
+	init_schema$4();
+	init_install_vars();
+	init_binding();
+	init_busy();
+	init_connect_copy();
+	init_verify();
+	init_artifact();
+	init_phases$2();
+	init_steps();
+	selfDeployingJobInput = object$1({
+		pin: gitShaSchema,
+		manifestUrl: url(),
+		manifestDigest: sha256Schema,
+		instanceType: sandboxInstanceTypeSchema.optional(),
+		/** The admin confirmed the cost of running the installer in the sandbox Worker. */
+		costConfirmed: boolean$2(),
+		/**
+		* The app's own Cloudflare API token, which the job stores on the sandbox
+		* Worker. Required to install; on an update, a replacement. Lives only
+		* here: Workflows stores params encrypted at rest, and `jobs.input_json`
+		* never has it.
+		*/
+		appToken: string$3().min(1).max(1024).optional()
+	});
+	INSTALLER_RUN_STEP = {
+		retries: {
+			limit: 1,
+			delay: "30 seconds",
+			backoff: "constant"
+		},
+		timeout: "75 minutes"
+	};
+	CREDENTIALS_VISIBLE_STEP = { retries: {
+		limit: 6,
+		delay: "5 seconds",
+		backoff: "constant"
+	} };
+});
+//#endregion
+//#region src/installs/start-uninstall.server.ts
+async function startUninstallCore(deps, request) {
+	await refuseDuringSelfUpdate(deps.db, deps.workflows, (m) => new StartUninstallError(m));
+	const db = createDb(deps.db);
+	const now = (deps.now ?? (() => /* @__PURE__ */ new Date()))();
+	const jobId = (deps.newId ?? (() => ulid()))();
+	const retry = request.retry === true;
+	const [install] = await db.select({
+		status: installs.status,
+		workerName: installs.worker_name,
+		buildKind: installs.build_kind,
+		version: installs.catalog_version
+	}).from(installs).where(eq(installs.id, request.installId)).limit(1);
+	if (install === void 0) throw new StartUninstallError("There is no such install.");
+	const refusal = retry ? retryRefusal(install.status) : startRefusal(install.status);
+	if (refusal !== null) throw new StartUninstallError(refusal);
+	const pending = await db.select({
+		id: resources.id,
+		kind: resources.kind
+	}).from(resources).where(and(eq(resources.install_id, request.installId), isNull(resources.deleted_at), isNull(resources.retained_at)));
+	const selfDeploying = install.buildKind === "self-deploying";
+	let deleteResources;
+	if (selfDeploying) deleteResources = [];
+	else if (request.deleteResources === void 0) deleteResources = pending.filter((r) => isDataResourceKind(r.kind)).map((r) => r.id);
+	else {
+		const known = new Map(pending.map((r) => [r.id, r.kind]));
+		const unknown = request.deleteResources.filter((id) => !known.has(id));
+		if (unknown.length > 0) throw new StartUninstallError(`Not a resource of this install that still exists: ${unknown.join(", ")}.`);
+		deleteResources = [...new Set(request.deleteResources)].filter((id) => isDataResourceKind(known.get(id) ?? ""));
+	}
+	const job = uninstallJob(install, {
+		jobId,
+		installId: request.installId,
+		deleteResources,
+		retry
+	});
+	const params = job.params;
+	const statuses = (retry ? ["uninstalling"] : STARTABLE).map((s) => `'${s}'`).join(", ");
+	const at = now.getTime();
+	const [claimed] = await deps.db.batch([
+		deps.db.prepare(`INSERT INTO jobs (id, install_id, kind, status, input_json)
+         SELECT ?1, ?2, 'uninstall', 'queued', ?3
+         WHERE EXISTS (SELECT 1 FROM installs WHERE id = ?2 AND status IN (${statuses}))
+           AND NOT EXISTS (
+             SELECT 1 FROM jobs WHERE install_id = ?2 AND status IN ('queued', 'running')
+           )
+           AND ${NO_ACTIVE_SELF_UPDATE_SQL}`).bind(jobId, request.installId, job.inputJson),
+		deps.db.prepare(`UPDATE installs SET status = 'uninstalling', updated_at = ?3
+         WHERE id = ?2 AND EXISTS (SELECT 1 FROM jobs WHERE id = ?1)`).bind(jobId, request.installId, at),
+		deps.db.prepare(`UPDATE resources SET retained_at = ?3
+         WHERE install_id = ?2 AND deleted_at IS NULL AND retained_at IS NULL
+           AND kind IN (${DATA_KINDS_SQL$1}) AND managed_by = 'appflare'
+           AND id NOT IN (SELECT value FROM json_each(?4))
+           AND EXISTS (SELECT 1 FROM jobs WHERE id = ?1)`).bind(jobId, request.installId, at, JSON.stringify(deleteResources))
+	]);
+	if (claimed?.meta.changes !== 1) {
+		const selfUpdate = await activeSelfJob(deps.db);
+		if (selfUpdate !== null) throw new StartUninstallError(selfUpdateBusyMessage(selfUpdate));
+		throw new StartUninstallError("Another job of this install is queued or running, or its state changed. Reload the page.");
+	}
+	let instanceId;
+	try {
+		instanceId = (await deps.createJob(jobId, params)).id;
+	} catch (error) {
+		const reason = `start: could not create the job: ${error instanceof Error ? error.message : String(error)}`;
+		await db.update(jobs).set({
+			status: "failed",
+			error: reason,
+			finished_at: now
+		}).where(eq(jobs.id, jobId));
+		throw new StartUninstallError(reason);
+	}
+	await db.update(jobs).set({ workflow_instance_id: instanceId }).where(eq(jobs.id, jobId));
+	return { jobId };
+}
+/**
+* An uninstall job of an install: its Workflow params, and what
+* `jobs.input_json` records of it (ids and names only). A self-deploying
+* app's own installer removes everything it created, so nothing is listed
+* for deletion. `replacedBy` marks the removal of a failed install that
+* "Install again" replaces with a new install.
+*/
+function uninstallJob(install, request) {
+	const selfDeploying = install.buildKind === "self-deploying";
+	const deleteResources = selfDeploying ? [] : request.deleteResources;
+	return {
+		params: {
+			kind: "uninstall",
+			jobId: request.jobId,
+			installId: request.installId,
+			deleteResources,
+			...selfDeploying ? { selfDeploying: true } : {}
+		},
+		inputJson: JSON.stringify({
+			installId: request.installId,
+			deleteResources,
+			retry: request.retry,
+			...request.replacedBy === void 0 ? {} : { replacedBy: request.replacedBy },
+			...selfDeploying ? {
+				selfDeploying: true,
+				sandboxRun: installerRunId("destroy", install.version)
+			} : {}
+		})
+	};
+}
+function startRefusal(status) {
+	switch (status) {
+		case "installed":
+		case "failed": return null;
+		case "uninstalling": return "An uninstall of this install already started. Retry it instead.";
+		case "uninstalled": return "This install is already uninstalled.";
+		default: return "A job of this install is running. Wait for it to finish.";
+	}
+}
+function retryRefusal(status) {
+	return status === "uninstalling" ? null : "Only an unfinished uninstall can be retried.";
+}
+var StartUninstallError, STARTABLE, DATA_KINDS_SQL$1;
+var init_start_uninstall_server = __esmMin(() => {
+	init_drizzle_orm();
+	init_browser();
+	init_client$5();
+	init_schema$4();
+	init_phases$1();
+	init_guard();
+	init_resource_kinds();
+	StartUninstallError = class extends Error {
+		name = "StartUninstallError";
+	};
+	STARTABLE = ["installed", "failed"];
+	DATA_KINDS_SQL$1 = DATA_RESOURCE_KINDS.map((k) => `'${k}'`).join(", ");
+});
+//#endregion
+//#region src/jobs/create-job.server.ts
+/**
+* Starts a job's Workflow instance: what every job start passes as its
+* `createJob`. A job may add, remove or rename Workers, so the account's
+* Worker names kept in this isolate are dropped as it starts (and again
+* when it ends, see `runJob`).
+*/
+function jobCreator(workflows) {
+	return (id, params) => {
+		invalidateScriptsCache();
+		return workflows.create({
+			id,
+			params
+		});
+	};
+}
+var init_create_job_server = __esmMin(() => {
+	init_scripts_cache_server();
+});
+//#endregion
+//#region src/jobs/install/remove-failed.ts
+/**
+* After an install failed in a way installing it again would meet too
+* (Cloudflare refused its cron triggers at the account's limit), starts the
+* uninstall of what it created, keeping nothing, as the admin's Uninstall
+* would; its progress is that job's. The install is `failed` by now, so the
+* uninstall's claim succeeds unless another job of the install started in
+* between. When it cannot start, the log says how to remove it by hand.
+* Never throws: the install's own failure is what the job reports.
+*/
+async function removeFailedInstallPhase(ctx, now) {
+	const { step, env, params } = ctx;
+	await step.do("remove what the install created", async () => {
+		const log = new StepLog(now);
+		try {
+			if (env.JOBS === void 0) throw new Error("this manager cannot start jobs from a job");
+			const { jobId } = await startUninstallCore({
+				db: env.DB,
+				createJob: jobCreator(env.JOBS),
+				now: () => new Date(now())
+			}, { installId: params.installId });
+			log.info(`Removing what this install created, so nothing of it stays in the account (job ${jobId}).`);
+		} catch (error) {
+			log.warn(`Could not start removing what this install created (${errorMessage(error)}). Uninstall it from the danger zone of its page to remove it.`);
+		}
+		await log.flush(env.DB, params.jobId);
+		return {};
+	});
+}
+var CRON_REFUSED_UNDO, CRON_REFUSED_NEXT;
+var init_remove_failed = __esmMin(() => {
+	init_start_uninstall_server();
+	init_create_job_server();
+	init_step_log();
+	init_steps();
+	CRON_REFUSED_UNDO = "Appflare removes what this install created.";
+	CRON_REFUSED_NEXT = "then install the app again from its catalog page";
 });
 //#endregion
 //#region src/jobs/install/workflows.ts
@@ -151572,7 +152911,8 @@ async function deployOtherWorkerPhase(steps, ctx, worker, input) {
 				workerName: name,
 				modules: own.worker.modules,
 				metadata,
-				target: "script"
+				target: "script",
+				...assetFilesOf(own.assets.files, assetsJwt)
 			}), log);
 			log.info(`Uploaded Worker "${name}" (${result.modules} module(s)).`, {
 				versionId: result.versionId,
@@ -151628,7 +152968,7 @@ async function deployOtherWorkerPhase(steps, ctx, worker, input) {
 	});
 	const crons = [...new Set(own.worker.crons)];
 	if (crons.length > 0) await run(`set cron triggers${label}`, async ({ log, cf }) => {
-		await putSchedulesChecked(cf(), name, crons, `The Worker "${name}" is uploaded without them; uninstall this install to remove it.`);
+		await putSchedulesChecked(cf(), name, crons, CRON_REFUSED_UNDO, CRON_REFUSED_NEXT);
 		log.info(`Set ${crons.length} cron trigger(s) on Worker "${name}": ${crons.join(", ")}.`);
 		return {};
 	});
@@ -151743,7 +153083,8 @@ async function prepareOtherWorkerPhase(steps, step, ctx, worker, input) {
 			workerName: name,
 			modules: own.worker.modules,
 			metadata,
-			target: "version"
+			target: "version",
+			...assetFilesOf(own.assets.files, update.assetsJwt)
 		}), log);
 		if (result.versionId === null) throw new JobError(`Cloudflare did not report the id of the version of "${name}"`);
 		log.info(`Uploaded version ${result.versionId} of Worker "${name}" (${result.modules} module(s)); it serves no traffic yet.`, { versionId: result.versionId });
@@ -151826,7 +153167,8 @@ async function promoteOtherWorkerPhase(steps, ctx, update, version, message = `A
 				...base,
 				migrations: pending
 			},
-			target: "script"
+			target: "script",
+			...assetFilesOf(update.worker.manifest.assets.files, update.assetsJwt)
 		}), log);
 		if (result.versionId === null) throw new JobError(`Cloudflare did not report the id of the version of "${name}"`);
 		log.info(pending !== null ? `Deployed version ${result.versionId} of Worker "${name}" to all traffic with Durable Object migrations up to "${pending.new_tag}".` : `Deployed version ${result.versionId} of Worker "${name}" to all traffic with its new Durable Object exports.`, { versionId: result.versionId });
@@ -151874,7 +153216,8 @@ async function reconfigureOtherWorkerPhase(steps, step, ctx, worker, input) {
 					"workers/tag": input.version
 				}
 			},
-			target: "version"
+			target: "version",
+			...assetFilesOf(own.assets.files, assetsJwt)
 		}), log);
 		if (result.versionId === null) throw new JobError(`Cloudflare did not report the id of the version of "${name}"`);
 		log.info(`Uploaded version ${result.versionId} of Worker "${name}" with the new settings; it serves no traffic yet.`, { versionId: result.versionId });
@@ -152012,11 +153355,13 @@ var init_entry_worker_phases = __esmMin(() => {
 	init_secret_keys();
 	init_steps();
 	init_result();
+	init_upload_retry();
 	init_plan$3();
 	init_cron_limit();
 	init_metadata();
 	init_phases$2();
 	init_queue_consumers$1();
+	init_remove_failed();
 	init_workflows();
 	OFF_WORKERS_DEV_CANARY_REASON = "it is kept off workers.dev, so it has no preview URL to check; the app's other Workers reach it through their bindings";
 });
@@ -154275,26 +155620,6 @@ var init_custom_domains_server = __esmMin(() => {
 		"AAAA",
 		"CNAME"
 	]);
-});
-//#endregion
-//#region src/jobs/create-job.server.ts
-/**
-* Starts a job's Workflow instance: what every job start passes as its
-* `createJob`. A job may add, remove or rename Workers, so the account's
-* Worker names kept in this isolate are dropped as it starts (and again
-* when it ends, see `runJob`).
-*/
-function jobCreator(workflows) {
-	return (id, params) => {
-		invalidateScriptsCache();
-		return workflows.create({
-			id,
-			params
-		});
-	};
-}
-var init_create_job_server = __esmMin(() => {
-	init_scripts_cache_server();
 });
 //#endregion
 //#region src/usage/math/periods.ts
@@ -156609,9 +157934,11 @@ var init_move_address_lines = __esmMin(() => {
 	};
 	DOMAINS_SETTINGS = settingsPlace$1("domains", "address");
 	MOVE_LINES = {
+		alreadyEnded: () => "This move had already ended before Cloudflare started it, so it stops here and changes nothing.",
 		start: (hostname, from) => from === null ? `Moving Appflare to ${hostname}.` : `Moving Appflare from ${from} to ${hostname}.`,
 		waiting: (hostname, version) => `${MOVE_STEPS.wait}: https://${hostname}/api/health must answer as Appflare ${version}.`,
 		notYet: (last) => `Not answering yet; certificates can take a few minutes (last answer: ${last}).`,
+		longWait: () => `Still not answering after 15 minutes, and the answer says the certificate or the address is still on its way. Appflare keeps waiting, up to 60 minutes in all, and checks every 5 minutes.`,
 		answers: (hostname) => `${hostname} answers as this Appflare.`,
 		access: (hostname) => `${MOVE_STEPS.access} to ${hostname}.`,
 		accessMoved: (hostname) => `Cloudflare Access now protects ${hostname}.`,
@@ -156622,7 +157949,7 @@ var init_move_address_lines = __esmMin(() => {
 	};
 	MOVE_FAILURES = {
 		/** The new address never answered as this Appflare within the wait. */
-		neverAnswered: (hostname, last, replacedRecords) => `${hostname} never answered as this Appflare within 15 minutes (last answer: ${last}), so Appflare stays at its current address. ${staysAttached(hostname, replacedRecords)} A new domain's certificate sometimes takes longer; a new move waits another 15 minutes.`,
+		neverAnswered: (hostname, last, replacedRecords, wait) => `${hostname} never answered as this Appflare within ${wait.minutes} minutes (last answer: ${last}), so Appflare stays at its current address. ${staysAttached(hostname, replacedRecords)} ${wait.stillComing ? "A new domain's certificate sometimes takes longer; a new move waits again." : "Waiting longer would not change that answer: see what serves the name, then start the move again."}`,
 		/** A step failed before the switch. */
 		stopped: (step, message, hostname, replacedRecords) => `${step}: ${sentence(message)} Appflare stays at its current address. ${staysAttached(hostname, replacedRecords)}`,
 		/** A step failed after the switch (recording the end of the job). */
@@ -156996,7 +158323,7 @@ async function switchAddress(deps, change) {
 * changes the address, and once Appflare has an address of its own.
 */
 function clearPendingStatement(db) {
-	return db.prepare("DELETE FROM settings WHERE key IN (?1, ?2, ?3, ?4, ?5)").bind(SETTING.managerPendingHostname, SETTING.managerPendingZoneId, SETTING.managerPendingJobId, SETTING.managerPendingFailedAt, SETTING.managerPendingFailure);
+	return db.prepare("DELETE FROM settings WHERE key IN (?1, ?2, ?3, ?4, ?5, ?6)").bind(SETTING.managerPendingHostname, SETTING.managerPendingZoneId, SETTING.managerPendingJobId, SETTING.managerPendingFailedAt, SETTING.managerPendingFailure, SETTING.managerPendingLostStarts);
 }
 function upsertStatement(db, key, value, now) {
 	return db.prepare(`INSERT INTO settings (key, value, updated_at) VALUES (?1, ?2, ?3)
@@ -157396,7 +158723,8 @@ async function readPendingAddress(db) {
 		zoneId,
 		jobId: s.manager_pending_job_id || null,
 		failedAt: s.manager_pending_failed_at || null,
-		failure: s.manager_pending_failure || null
+		failure: s.manager_pending_failure || null,
+		lostStarts: Number(s.manager_pending_lost_starts) || 0
 	};
 }
 function upsert(db, key, value, now) {
@@ -157427,6 +158755,24 @@ async function recordPendingAddress(deps) {
 	return pending;
 }
 /** Marks the pending address failed: nothing more is tried by itself. */
+/**
+* Marks the pending address failed because its move job `jobId` failed, only
+* while that job is still the one recorded: another look may have marked it
+* already and an admin started a new move since, which this must not undo.
+* False when the job was no longer recorded.
+*/
+async function markJobFailed(db, jobId, reason, now) {
+	const stillRecorded = "EXISTS (SELECT 1 FROM settings WHERE key = ?4 AND value = ?5)";
+	const upsertIfRecorded = (key, value) => db.prepare(`INSERT INTO settings (key, value, updated_at)
+         SELECT ?1, ?2, ?3 WHERE ${stillRecorded}
+         ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`).bind(key, value, now.getTime(), SETTING.managerPendingJobId, jobId);
+	const [, , forgot] = await db.batch([
+		upsertIfRecorded(SETTING.managerPendingFailedAt, now.toISOString()),
+		upsertIfRecorded(SETTING.managerPendingFailure, reason),
+		db.prepare("DELETE FROM settings WHERE key = ?1 AND value = ?2 RETURNING key").bind(SETTING.managerPendingJobId, jobId)
+	]);
+	return (forgot?.results.length ?? 0) > 0;
+}
 async function markFailed(db, reason, now) {
 	await db.batch([
 		db.prepare("DELETE FROM settings WHERE key = ?1").bind(SETTING.managerPendingJobId),
@@ -157438,7 +158784,19 @@ async function ownerExists(db) {
 	return await db.prepare("SELECT 1 AS one FROM user LIMIT 1").first() !== null;
 }
 async function jobOf(db, id) {
-	return db.prepare("SELECT status, error FROM jobs WHERE id = ?1").bind(id).first();
+	return db.prepare("SELECT status, error, started_at FROM jobs WHERE id = ?1").bind(id).first();
+}
+/**
+* Forgets the move job Cloudflare never started, so the look starts the move
+* again, and counts it, in one batch: the count is written only while that
+* job is still the one recorded. False when another look did so first (the
+* job id recorded is no longer this one).
+*/
+async function forgetLostStart(db, jobId, lostStarts, now) {
+	const [, forgot] = await db.batch([db.prepare(`INSERT INTO settings (key, value, updated_at)
+         SELECT ?1, ?2, ?3 WHERE EXISTS (SELECT 1 FROM settings WHERE key = ?4 AND value = ?5)
+         ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at`).bind(SETTING.managerPendingLostStarts, String(lostStarts), now.getTime(), SETTING.managerPendingJobId, jobId), db.prepare("DELETE FROM settings WHERE key = ?1 AND value = ?2 RETURNING key").bind(SETTING.managerPendingJobId, jobId)]);
+	return (forgot?.results.length ?? 0) > 0;
 }
 /** The error a move that lost a race to another look ends with. */
 function lostRace(error) {
@@ -157460,15 +158818,20 @@ async function movePendingAddress(deps) {
 		return { status: "cleared" };
 	}
 	if (pending.failedAt !== null) return { status: "failed" };
+	let restarted = false;
 	if (pending.jobId !== null) {
 		const job = await jobOf(deps.db, pending.jobId);
 		if (job?.status === "queued" || job?.status === "running") return {
 			status: "moving",
 			jobId: pending.jobId
 		};
-		if (job === null || job.status === "failed") {
+		if (job?.status === "failed" && job.error === "Cloudflare never started the job's Workflow instance" && job.started_at === null && pending.lostStarts < 3) {
+			const lostStarts = pending.lostStarts + 1;
+			if (!await forgetLostStart(deps.db, pending.jobId, lostStarts, now)) return { status: "busy" };
+			restarted = true;
+		} else if (job === null || job.status === "failed") {
 			const reason = job?.error ?? "The move job is gone.";
-			await markFailed(deps.db, reason, now);
+			if (!await markJobFailed(deps.db, pending.jobId, reason, now)) return { status: "busy" };
 			return {
 				status: "move-failed",
 				hostname: pending.hostname,
@@ -157528,14 +158891,19 @@ async function movePendingAddress(deps) {
 		};
 	}
 	await upsert(deps.db, SETTING.managerPendingJobId, moved.jobId, now).run();
-	return {
+	return restarted ? {
+		status: "started",
+		jobId: moved.jobId,
+		restarted: true
+	} : {
 		status: "started",
 		jobId: moved.jobId
 	};
 }
 /**
 * Try again, by an admin, after the move failed: one move to the pending
-* address, followed like any other (no automatic try after it either).
+* address, followed like any other (no automatic try after it either, but
+* for moves Cloudflare never started, counted afresh).
 */
 async function retryPendingMove$2(deps, request = {}) {
 	const pending = await readPendingAddress(deps.db);
@@ -157546,7 +158914,7 @@ async function retryPendingMove$2(deps, request = {}) {
 		hostname: pending.hostname,
 		...request.returnTo === void 0 ? {} : { returnTo: request.returnTo }
 	});
-	if (moved.ok) await deps.db.batch([upsert(deps.db, SETTING.managerPendingJobId, moved.jobId, now), deps.db.prepare("DELETE FROM settings WHERE key IN (?1, ?2)").bind(SETTING.managerPendingFailedAt, SETTING.managerPendingFailure)]);
+	if (moved.ok) await deps.db.batch([upsert(deps.db, SETTING.managerPendingJobId, moved.jobId, now), deps.db.prepare("DELETE FROM settings WHERE key IN (?1, ?2, ?3)").bind(SETTING.managerPendingFailedAt, SETTING.managerPendingFailure, SETTING.managerPendingLostStarts)]);
 	return moved;
 }
 /** Stay at workers.dev: the pending address goes; the domain stays attached to the Worker. */
@@ -157569,7 +158937,7 @@ async function passkeyMoveNotice(db, host) {
 */
 function pendingMoveLog(result) {
 	switch (result.status) {
-		case "started": return `address: the pending domain serves Appflare; moving there (job ${result.jobId})`;
+		case "started": return result.restarted ? `address: Cloudflare never started the last move to the pending domain; moving there again (job ${result.jobId})` : `address: the pending domain serves Appflare; moving there (job ${result.jobId})`;
 		case "refused": return `address: could not start the move to the pending domain: ${result.reason}`;
 		case "move-failed": return `address: the move to ${result.hostname} failed; waiting for an admin`;
 		case "detached": return `address: ${result.hostname} is no longer attached to Appflare's Worker; it is not pending any more`;
@@ -157580,6 +158948,7 @@ var PENDING_KEYS, PENDING_MESSAGES;
 var init_pending_address_server = __esmMin(() => {
 	init_client$5();
 	init_settings$1();
+	init_reconcile_server();
 	init_manager_address_server();
 	init_manager_identity();
 	PENDING_KEYS = [
@@ -157587,7 +158956,8 @@ var init_pending_address_server = __esmMin(() => {
 		SETTING.managerPendingZoneId,
 		SETTING.managerPendingJobId,
 		SETTING.managerPendingFailedAt,
-		SETTING.managerPendingFailure
+		SETTING.managerPendingFailure,
+		SETTING.managerPendingLostStarts
 	];
 	PENDING_MESSAGES = { nothingPending: "Appflare is not waiting to move anywhere." };
 });
@@ -161522,7 +162892,7 @@ async function startDeleteRetainedCore(deps, installId) {
          )
          AND EXISTS (
            SELECT 1 FROM resources WHERE install_id = ?2 AND deleted_at IS NULL
-             AND retained_at IS NOT NULL AND kind IN (${DATA_KINDS_SQL$1})
+             AND retained_at IS NOT NULL AND kind IN (${DATA_KINDS_SQL})
          )
          AND ${NO_ACTIVE_SELF_UPDATE_SQL}`).bind(jobId, installId, JSON.stringify({
 		installId,
@@ -161567,7 +162937,7 @@ async function forgetRemovedAppAs(authorize, d1, installId, now) {
 	await authorize();
 	await forgetRemovedAppCore(d1, installId, now);
 }
-var RemovedAppsError, DATA_KINDS_SQL$1, NAME_ADDRESSED_KINDS;
+var RemovedAppsError, DATA_KINDS_SQL, NAME_ADDRESSED_KINDS;
 var init_removed_apps_server = __esmMin(() => {
 	init_drizzle_orm();
 	init_browser();
@@ -161580,58 +162950,8 @@ var init_removed_apps_server = __esmMin(() => {
 	RemovedAppsError = class extends Error {
 		name = "RemovedAppsError";
 	};
-	DATA_KINDS_SQL$1 = DATA_RESOURCE_KINDS.map((k) => `'${k}'`).join(", ");
+	DATA_KINDS_SQL = DATA_RESOURCE_KINDS.map((k) => `'${k}'`).join(", ");
 	NAME_ADDRESSED_KINDS = ["r2", "vectorize"];
-});
-//#endregion
-//#region src/sandbox/progress.ts
-/**
-* The run a job waits on, from its recorded input: a build (`sandboxBuild:
-* true`, logged under the version), an installer run (`sandboxRun`, the run
-* id it is logged under), or a build from a repository (`sandboxRun` with
-* `runKind: "build"`, whose install may not exist yet: `buildInstallId`);
-* null for others.
-*/
-function sandboxBuildOfInput(inputJson) {
-	if (inputJson === null) return null;
-	try {
-		const input = JSON.parse(inputJson);
-		if (typeof input.sandboxRun === "string") return {
-			version: input.sandboxRun,
-			kind: input.runKind === "build" ? "build" : "installer",
-			...typeof input.buildInstallId === "string" ? { installId: input.buildInstallId } : {}
-		};
-		return input.sandboxBuild === true && typeof input.version === "string" ? {
-			version: input.version,
-			kind: "build"
-		} : null;
-	} catch {
-		return null;
-	}
-}
-/** The progress of a running build, or null (none, finished, or the sandbox Worker is unreachable). */
-async function readBuildProgress(binding, build) {
-	if (binding === void 0) return null;
-	try {
-		const progress = parseBuildProgress(await binding.progress({
-			installId: build.installId,
-			version: build.version
-		}));
-		if (progress === null || progress.state !== "running") return null;
-		const lines = progress.log.replace(/\r\n?/g, "\n").split("\n");
-		while (lines.length > 0 && lines.at(-1)?.trim() === "") lines.pop();
-		return {
-			kind: build.kind ?? "build",
-			stage: progress.stage,
-			updatedAt: progress.updatedAt,
-			lines: lines.slice(-30)
-		};
-	} catch {
-		return null;
-	}
-}
-var init_progress = __esmMin(() => {
-	init_binding();
 });
 //#endregion
 //#region src/jobs/job-list.ts
@@ -162280,6 +163600,11 @@ async function provisionEmailRoutingPhase(steps, installId, inspection, workerNa
 * `otherWorkers` are the app's other Workers (an app of several): a route
 * that delivers to one of them is the app's too, since a version may have had
 * another Worker receive its mail.
+* `appWorkersMayBeGone` (an uninstall): a catch-all Cloudflare cannot read
+* (it delivers to a Worker that no longer exists) is put back as it was
+* before the install when the account's Worker list confirms none of the
+* app's Workers is left; anywhere else, or with one of them left, it may
+* deliver to a Worker the admin chose since, and it is left alone.
 */
 async function removeEmailRoutesPhase(steps, routes, workerName, options = {}) {
 	const retry = options.retry ?? "retry the uninstall";
@@ -162324,9 +163649,14 @@ async function removeEmailRoutesPhase(steps, routes, workerName, options = {}) {
 				const outcome = await resetEmailCatchAll(cf(), {
 					zoneId: target.zoneId,
 					workerName: workers,
-					previous: target.previous
+					previous: target.previous,
+					...options.appWorkersMayBeGone === true ? { workersGone: async () => {
+						const listed = new Set((await cf().workers.listScripts()).map((s) => s.id));
+						return workers.every((w) => !listed.has(w));
+					} } : {}
 				});
-				log.info(outcome === "restored" ? `Put the catch-all (${route.name}) back as it was before the install: ${describeCatchAll(target.previous ?? DEFAULT_CATCH_ALL)}.` : `The catch-all (${route.name}) no longer delivers to ${workerLabel}, so it was left alone.`);
+				if (outcome === "unreadable") log.warn(`Cloudflare could not read the catch-all (${route.name}), so it was left as it is; Cloudflare answers that way when the catch-all delivers to a Worker that no longer exists. Check the catch-all under Email Routing in the Cloudflare dashboard.`);
+				else log.info(outcome === "restored" ? `Put the catch-all (${route.name}) back as it was before the install: ${describeCatchAll(target.previous ?? DEFAULT_CATCH_ALL)}.` : `The catch-all (${route.name}) no longer delivers to ${workerLabel}, so it was left alone.`);
 			} catch (error) {
 				denied(error, `reset the catch-all ${route.name}`, EMAIL_ROUTING_PERMISSION.rules);
 			}
@@ -162760,428 +164090,6 @@ var init_email_again$1 = __esmMin(() => {
 	NOTHING_CHANGED = "Nothing was changed. Once that is done, set up the app's email again from its settings.";
 });
 //#endregion
-//#region src/sandbox/busy.ts
-/** A queued or running job that uses the sandbox Worker, other than `exceptJobId`; null when none. */
-async function activeSandboxJob(orm, exceptJobId) {
-	const busy = (await orm.select({
-		id: jobs.id,
-		kind: jobs.kind,
-		input: jobs.input_json,
-		installId: jobs.install_id
-	}).from(jobs).where(and(inArray(jobs.status, ["queued", "running"]), exceptJobId === void 0 ? void 0 : ne(jobs.id, exceptJobId)))).find((row) => isSandboxWorkerJob(row.kind) || usesSandbox(row.input));
-	if (busy === void 0) return null;
-	let slug = null;
-	if (busy.installId !== null) {
-		const [install] = await orm.select({ slug: installs.app_slug }).from(installs).where(eq(installs.id, busy.installId)).limit(1);
-		slug = install?.slug ?? null;
-	}
-	return {
-		id: busy.id,
-		kind: busy.kind,
-		slug
-	};
-}
-/**
-* Whether a job enables, updates or disables the sandbox Worker itself: it
-* uploads (or deletes) the Worker, which restarts every container as surely
-* as a secret change.
-*/
-function isSandboxWorkerJob(kind) {
-	return kind === "sandbox_enable" || kind === "sandbox_update" || kind === "sandbox_disable";
-}
-/** Whether a job's recorded input says it runs in the sandbox Worker. */
-function usesSandbox(inputJson) {
-	if (sandboxBuildOfInput(inputJson) !== null) return true;
-	try {
-		return JSON.parse(inputJson ?? "null")?.selfDeploying === true;
-	} catch {
-		return false;
-	}
-}
-/** Why a secret cannot be written to the sandbox Worker now. */
-function sandboxBusyMessage(job) {
-	return `the sandbox Worker is busy with the ${job.kind.replace("_", "-")} job ${job.id}${job.slug === null ? "" : ` of ${job.slug}`}; changing its secrets now would restart it and stop that run. Wait for that job to finish, then try again`;
-}
-var init_busy = __esmMin(() => {
-	init_drizzle_orm();
-	init_schema$4();
-	init_progress();
-});
-//#endregion
-//#region src/jobs/self-deploying/phases.ts
-/** The payload's self-deploying block, from the index entry's `build`. */
-function selfDeployingInputOf(build, costConfirmed, appToken) {
-	return {
-		pin: build.pin,
-		manifestUrl: build.manifest,
-		manifestDigest: build.manifestDigest,
-		...build.instanceType === void 0 ? {} : { instanceType: build.instanceType },
-		costConfirmed,
-		...appToken === void 0 ? {} : { appToken }
-	};
-}
-function tailLines$2(text, lines) {
-	const all = text.replace(/\r\n?/g, "\n").split("\n");
-	while (all.length > 0 && all.at(-1)?.trim() === "") all.pop();
-	return all.slice(-lines);
-}
-/** The installer block of a self-deploying catalog manifest; throws when there is none. */
-function installerOf(catalog) {
-	const block = catalog.install.selfDeploying;
-	if (catalog.install.tier !== "self-deploying" || block === void 0) throw new JobError(`${catalog.slug} is not a self-deploying tier app`);
-	return block;
-}
-/** The Workers an install's installer creates, stage filled in; the first serves the app. */
-function expectedWorkers(catalog, installId) {
-	const stage = selfDeployingStage(installId);
-	return installerOf(catalog).workerNames.map((template) => renderWorkerTemplate(template, stage));
-}
-/** The run id that names a run's log: `deploy-<version>` or `destroy-<version>`. */
-function installerRunId(action, version) {
-	return `${action}-${version.replace(/[^0-9A-Za-z.+_-]/g, "_").replace(/\.\.+/g, ".")}`.slice(0, 128);
-}
-/**
-* The run id of a settings change's installer run: one per job, so it never
-* writes over the log of the deploy that installed or updated the version.
-*/
-function settingsRunId(jobId) {
-	return `settings-${jobId.replace(/[^0-9A-Za-z_-]/g, "_")}`.slice(0, 128);
-}
-/**
-* The app's settings as the installer gets them: each catalog var's default
-* (placeholders filled in for the Worker that serves the app), replaced by
-* what the admin entered. Empty values are left out, and so is a stored
-* choice this version no longer offers (the default applies instead). The
-* app's own installer decides where its Workers answer and Appflare adds no
-* domain to them, so the served address (`{{appUrl}}`) is the workers.dev one.
-*/
-function installerVars(catalog, entered, worker) {
-	const placeholders = {
-		...worker,
-		appUrl: worker.workerUrl
-	};
-	const out = {};
-	for (const v of catalog.vars) {
-		const stored = entered[v.name];
-		const raw = (stored !== void 0 && isVarOption(v, stored) ? stored : void 0) ?? v.default;
-		if (raw === void 0) continue;
-		const value = renderPlaceholders(raw, placeholders).trim();
-		if (value.length > 0) out[v.name] = value;
-	}
-	return out;
-}
-/** The request of one installer run; throws `JobError` when the entry cannot make one. */
-function installerRequest(input) {
-	const { catalog } = input;
-	const block = installerOf(catalog);
-	const tool = SELF_DEPLOYING_TOOLS[block.tool];
-	const parsed = selfManagedRunRequestSchema.safeParse({
-		protocol: 1,
-		installId: input.installId,
-		runId: input.runId ?? installerRunId(input.action, input.version),
-		accountId: input.accountId,
-		tool: block.tool,
-		repo: catalog.repo,
-		sha: input.pin,
-		ref: catalog.source.ref,
-		packageManager: catalog.install.packageManager,
-		...catalog.install.buildCommand === void 0 ? {} : { buildCommand: buildCommandRequestArgv(catalog.install.buildCommand) },
-		command: input.action === "deploy" ? block.deployCommand : block.destroyCommand,
-		stage: selfDeployingStage(input.installId),
-		stageArg: selfDeployingStageArg(block),
-		tokenEnv: [...tool.tokenEnv],
-		accountIdEnv: [...tool.accountIdEnv],
-		vars: input.vars,
-		secretNames: catalog.secrets.map((s) => s.name),
-		expectedWorkers: expectedWorkers(catalog, input.installId),
-		...input.instanceType === void 0 ? {} : { instanceType: input.instanceType }
-	});
-	if (!parsed.success) throw new JobError(`the catalog entry cannot run its installer in the sandbox Worker: ${prettifyError(parsed.error).replace(/\s+/g, " ")}`);
-	return parsed.data;
-}
-function binding(env) {
-	const found = sandboxBinding(env);
-	if (found === void 0) throw new JobError(`this app's installer runs in the account's sandbox Worker, and Appflare is not connected to one; enable sandbox builds in ${ENABLE_SANDBOX_PLACE} and try again`);
-	return found;
-}
-/** Step "check sandbox Worker": connected, the right protocol, and able to run installers. */
-async function checkSandboxForInstallerPhase(steps, env, opts) {
-	return steps.run("check sandbox Worker", async ({ log }) => {
-		if (opts.needsConfirmation && opts.costConfirmed !== true) throw new JobError("this app's installer runs in the account's sandbox Worker on Workers Paid; confirm its cost to continue");
-		let info;
-		try {
-			info = await sandboxInfo(binding(env));
-		} catch (error) {
-			if (error instanceof SandboxProtocolError) throw new JobError(error.message);
-			throw error;
-		}
-		if (!runsSelfDeploying(info)) throw new JobError(`the sandbox Worker ${info.sandboxVersion} cannot run app installers; to update it, ${UPDATE_SANDBOX_HINT}`);
-		log.info(`The sandbox Worker ${info.sandboxVersion} runs installers in ${info.image}.`);
-		return { image: info.image };
-	});
-}
-/**
-* Step "load catalog manifest": the entry's published catalog manifest,
-* checked against the index's digest, slug, tier and pin. The step returns
-* its text; it is parsed again outside the step, so a replayed step never
-* fetches it twice.
-*/
-async function loadInstallerCatalogPhase(steps, target) {
-	const expected = {
-		slug: target.slug,
-		pin: target.input.pin,
-		digest: target.input.manifestDigest,
-		tier: "self-deploying"
-	};
-	const loaded = await steps.run("load catalog manifest", async ({ log, fetch }) => {
-		const file = await fetchWhole(fetch, target.input.manifestUrl);
-		const catalog = await verifyCatalogManifest(file.bytes, expected);
-		log.info(`Loaded the catalog manifest of ${target.slug} (digest matches the catalog, pinned to ${target.input.pin.slice(0, 12)}; installer: ${SELF_DEPLOYING_TOOLS[installerOf(catalog).tool].label}).`);
-		return { text: new TextDecoder().decode(file.bytes) };
-	});
-	steps.current = "load catalog manifest";
-	return {
-		catalog: await verifyCatalogManifest(new TextEncoder().encode(loaded.text), expected),
-		text: loaded.text
-	};
-}
-/** The catalog manifest recorded on a self-deploying install, or null when it has none (yet). */
-function recordedCatalog(manifestJson) {
-	if (manifestJson === null) return null;
-	try {
-		const parsed = catalogManifestSchema.safeParse(JSON.parse(manifestJson));
-		return parsed.success && parsed.data.install.tier === "self-deploying" ? parsed.data : null;
-	} catch {
-		return null;
-	}
-}
-/**
-* Refuses to change the sandbox Worker's secrets while another job runs in
-* it: each change deploys a new version of the sandbox Worker, which restarts
-* its containers and would kill that job's build or installer run.
-*/
-async function refuseWhileSandboxBusy(orm, jobId) {
-	const busy = await activeSandboxJob(orm, jobId);
-	if (busy !== null) throw new JobError(sandboxBusyMessage(busy));
-}
-/**
-* Whether this job already logged one of `messages`. Workflows can run a step
-* again after it finished: live, an OpenSEO install logged a secret as stored
-* twice, and its uninstall deleted a secret and then found it gone. A secret
-* step logs its line only after its API call succeeded, so the line means the
-* call is done: the step then skips both, since every repeated write deploys
-* yet another version of the sandbox Worker, and a repeated line is noise.
-*/
-async function doneInThisJob(orm, jobId, messages) {
-	return (await orm.select({ id: job_logs.id }).from(job_logs).where(and(eq(job_logs.job_id, jobId), inArray(job_logs.message, [...messages]))).limit(1)).length > 0;
-}
-/**
-* Stores the app's token and secret values as secrets on the sandbox Worker,
-* one step each, with the manager's token. Secret names are recorded on the
-* install (`kind: "secret"`, managed by the app); values are never logged.
-* Refused while another job runs in the sandbox Worker (see
-* {@link refuseWhileSandboxBusy}). Each value is stored and logged once per
-* job, however often its step runs (see {@link doneInThisJob}).
-*/
-async function storeAppCredentialsPhase(steps, target) {
-	const { installId, token } = target;
-	if (token !== void 0) await steps.run("store app token on the sandbox Worker", async ({ log, cf, orm }) => {
-		const stored = `Stored the app's token as the secret ${appTokenSecretName(installId)} on the sandbox Worker (${SANDBOX_WORKER_NAME}); Appflare keeps no copy.`;
-		if (await doneInThisJob(orm, target.jobId, [stored])) return {};
-		await refuseWhileSandboxBusy(orm, target.jobId);
-		await cf().workers.putSecret(SANDBOX_WORKER_NAME, {
-			name: appTokenSecretName(installId),
-			text: token
-		});
-		log.info(stored);
-		return {};
-	});
-	for (const [name, value] of Object.entries(target.secrets)) await steps.run(`store app secret ${name} on the sandbox Worker`, async ({ log, cf, orm }) => {
-		if (value.length === 0) throw new JobError(`no value was provided for the secret ${name}`);
-		const stored = `Stored ${name} on the sandbox Worker for the installer, which sets it on the app's Workers.`;
-		if (await doneInThisJob(orm, target.jobId, [stored])) return {};
-		await refuseWhileSandboxBusy(orm, target.jobId);
-		await cf().workers.putSecret(SANDBOX_WORKER_NAME, {
-			name: appSecretSecretName(installId, name),
-			text: value
-		});
-		await orm.insert(resources).values({
-			id: resourceId(installId, "secret", name),
-			install_id: installId,
-			kind: "secret",
-			binding: name,
-			name,
-			cf_id: null,
-			created_at: new Date(steps.now()),
-			managed_by: "app"
-		}).onConflictDoNothing();
-		log.info(stored);
-		return {};
-	});
-}
-/**
-* Step "check app token on the sandbox Worker": whether the sandbox Worker
-* holds the install's token and every secret. `fresh`: they were just
-* stored, so the step waits for the sandbox Worker's new version to serve
-* them. `required`: a missing one ends the job with what to do. `optional`:
-* the answer is returned either way.
-*/
-async function awaitAppCredentialsPhase(steps, env, target) {
-	const request = selfManagedStatusRequestSchema.parse({
-		protocol: 1,
-		installId: target.installId,
-		accountId: target.accountId,
-		secretNames: target.catalog.secrets.map((s) => s.name),
-		expectedWorkers: expectedWorkers(target.catalog, target.installId)
-	});
-	return steps.run("check app token on the sandbox Worker", async ({ log }) => {
-		let status;
-		try {
-			status = parseSelfManagedStatus(await binding(env).selfManagedStatus(request));
-		} catch (error) {
-			if (error instanceof SandboxProtocolError) throw new JobError(error.message);
-			throw error;
-		}
-		if (status.tokenPresent && status.secretsPresent) {
-			log.info("The sandbox Worker holds the app's token and secrets for this install.");
-			return status;
-		}
-		const what = !status.tokenPresent ? "the app's token" : "every app secret";
-		if (target.mode === "fresh") throw new Error(`the sandbox Worker does not hold ${what} yet`);
-		if (target.mode === "required") throw new JobError(`the sandbox Worker does not hold ${what} for this install (it was removed, or the sandbox Worker was deleted and enabled again); enter it again under ${appPlace(target.installId, "secrets", "Secrets in the app's settings")}, then retry`);
-		log.warn(`The sandbox Worker does not hold ${what} for this install.`);
-		return status;
-	}, target.mode === "fresh" ? CREDENTIALS_VISIBLE_STEP : void 0);
-}
-/**
-* Step "deploy in sandbox" or "destroy in sandbox": one run of the app's
-* installer. The end of its output goes to the job log.
-*/
-async function runInstallerPhase(steps, env, action, request) {
-	return steps.run(`${action} in sandbox`, async ({ log, attempt }) => {
-		const sandbox = binding(env);
-		const attempted = {
-			...request,
-			attempt
-		};
-		let outcome;
-		try {
-			outcome = parseSelfManagedOutcome(action === "deploy" ? await sandbox.deploySelfManaged(attempted) : await sandbox.destroySelfManaged(attempted));
-		} catch (error) {
-			if (error instanceof SandboxProtocolError) throw new JobError(error.message);
-			throw error;
-		}
-		for (const line of tailLines$2(outcome.log, 40)) log.log("debug", line);
-		if (!outcome.ok) {
-			const message = `the installer's ${action} failed in its ${outcome.step} step${outcome.exitCode === null ? "" : ` (exit code ${outcome.exitCode})`}: ${outcome.message}`;
-			if (outcome.retryable) throw new Error(message);
-			throw new JobError(message);
-		}
-		if (outcome.action !== action || outcome.installId !== request.installId) throw new JobError(`the sandbox Worker answered a ${outcome.action} of ${outcome.installId}, not a ${action} of ${request.installId}`);
-		log.info(`The installer's ${action} of stage ${request.stage} at ${request.sha.slice(0, 12)} finished in ${outcome.minutes} minute(s) (${outcome.image}).`);
-		return outcome;
-	}, INSTALLER_RUN_STEP);
-}
-/** The `resources` key of a discovered resource (stable across runs). */
-function discoveredKey(r) {
-	if (r.kind === "durable_object") return `${r.worker}.${r.name}`;
-	if (r.kind === "d1" || r.kind === "kv") return r.cfId ?? r.name;
-	return r.name;
-}
-/**
-* Step "record the app's resources": every resource the deploy reported,
-* recorded as managed by the app. Resources already recorded stay as they
-* are; ones a later deploy no longer reports are left recorded and named in
-* the log (the installer may have removed them, or only unbound them).
-*/
-async function recordDiscoveredPhase(steps, installId, discovered, previous = []) {
-	await steps.run("record the app's resources", async ({ log, orm }) => {
-		const at = new Date(steps.now());
-		for (const r of discovered) await orm.insert(resources).values({
-			id: resourceId(installId, r.kind, discoveredKey(r)),
-			install_id: installId,
-			kind: r.kind,
-			binding: r.binding,
-			name: r.name,
-			cf_id: r.cfId,
-			created_at: at,
-			managed_by: "app"
-		}).onConflictDoNothing();
-		const reported = new Set(discovered.map((r) => `${r.kind}:${r.name}`));
-		const unreported = previous.filter((p) => p.kind !== "secret" && !reported.has(`${p.kind}:${p.name}`));
-		log.info(`Recorded what the installer created (${discovered.length}): ${discovered.map((r) => `${r.kind} ${r.name}`).join(", ")}. The uninstall removes them with the installer's destroy command; Appflare never deletes them itself.`);
-		if (unreported.length > 0) log.warn(`The installer no longer reports: ${unreported.map((p) => `${p.kind} ${p.name}`).join(", ")}. They stay listed until the uninstall.`);
-		return {};
-	});
-}
-/**
-* Deletes the app's token and secrets from the sandbox Worker, one step each
-* and each name once. One already gone counts as deleted; a step that runs
-* again after it finished deletes and logs nothing (see {@link doneInThisJob}).
-*/
-async function forgetAppCredentialsPhase(steps, target, secretNames) {
-	const { installId } = target;
-	const names = /* @__PURE__ */ new Set([appTokenSecretName(installId), ...secretNames.map((n) => appSecretSecretName(installId, n))]);
-	for (const name of names) await steps.run(`remove ${name} from the sandbox Worker`, async ({ log, cf, orm }) => {
-		const deleted = `Deleted the secret ${name} from the sandbox Worker.`;
-		const gone = `The sandbox Worker no longer had the secret ${name}.`;
-		if (await doneInThisJob(orm, target.jobId, [deleted, gone])) return {};
-		await refuseWhileSandboxBusy(orm, target.jobId);
-		try {
-			await cf().workers.deleteSecret(SANDBOX_WORKER_NAME, name);
-			log.info(deleted);
-		} catch (error) {
-			if (!isNotFound$3(error)) throw error;
-			log.info(gone);
-		}
-		return {};
-	});
-}
-var selfDeployingJobInput, INSTALLER_RUN_STEP, CREDENTIALS_VISIBLE_STEP;
-var init_phases$1 = __esmMin(() => {
-	init_src();
-	init_drizzle_orm();
-	init_zod();
-	init_app_links();
-	init_schema$4();
-	init_install_vars();
-	init_binding();
-	init_busy();
-	init_connect_copy();
-	init_verify();
-	init_artifact();
-	init_phases$2();
-	init_steps();
-	selfDeployingJobInput = object$1({
-		pin: gitShaSchema,
-		manifestUrl: url(),
-		manifestDigest: sha256Schema,
-		instanceType: sandboxInstanceTypeSchema.optional(),
-		/** The admin confirmed the cost of running the installer in the sandbox Worker. */
-		costConfirmed: boolean$2(),
-		/**
-		* The app's own Cloudflare API token, which the job stores on the sandbox
-		* Worker. Required to install; on an update, a replacement. Lives only
-		* here: Workflows stores params encrypted at rest, and `jobs.input_json`
-		* never has it.
-		*/
-		appToken: string$3().min(1).max(1024).optional()
-	});
-	INSTALLER_RUN_STEP = {
-		retries: {
-			limit: 1,
-			delay: "30 seconds",
-			backoff: "constant"
-		},
-		timeout: "75 minutes"
-	};
-	CREDENTIALS_VISIBLE_STEP = { retries: {
-		limit: 6,
-		delay: "5 seconds",
-		backoff: "constant"
-	} };
-});
-//#endregion
 //#region src/installs/access-offer.ts
 /**
 * How an app's catalog entry offers Cloudflare Access protection, and what
@@ -163503,6 +164411,14 @@ var init_preflight_server = __esmMin(() => {
 */
 async function readAccountPlan(db) {
 	return runRead(db, accountPlanRead(db));
+}
+/** The plan in force and where it comes from: detected, set in Settings, or the default. */
+async function readResolvedAccountPlan(db) {
+	const rows = settingsRead(db, [SETTING.accountPlan, SETTING.accountCapabilities]);
+	return runRead(db, read(rows.queries, (results) => {
+		const row = rows.decode(results);
+		return resolveAccountPlan(row.account_plan, parseStoredCapabilities(row.account_capabilities));
+	}));
 }
 /** {@link readAccountPlan} as a read that can share a round trip with others (db/batch.ts). */
 function accountPlanRead(db) {
@@ -164230,7 +165146,7 @@ var init_uninstall_builds = __esmMin(() => {
 var name$1, version$2, type, scripts, dependencies$1, devDependencies, package_default;
 var init_package = __esmMin(() => {
 	name$1 = "@appflare/sandbox-worker";
-	version$2 = "0.1.6";
+	version$2 = "0.1.7";
 	type = "module";
 	scripts = {
 		"typecheck": "tsc --noEmit",
@@ -165446,139 +166362,6 @@ async function pausedRefusal(db, installId) {
 var PAUSED_REFUSAL;
 var init_pause_guard_server = __esmMin(() => {
 	PAUSED_REFUSAL = "This app is paused. Resume the app first, then try again.";
-});
-//#endregion
-//#region src/installs/start-uninstall.server.ts
-async function startUninstallCore(deps, request) {
-	await refuseDuringSelfUpdate(deps.db, deps.workflows, (m) => new StartUninstallError(m));
-	const db = createDb(deps.db);
-	const now = (deps.now ?? (() => /* @__PURE__ */ new Date()))();
-	const jobId = (deps.newId ?? (() => ulid()))();
-	const retry = request.retry === true;
-	const [install] = await db.select({
-		status: installs.status,
-		workerName: installs.worker_name,
-		buildKind: installs.build_kind,
-		version: installs.catalog_version
-	}).from(installs).where(eq(installs.id, request.installId)).limit(1);
-	if (install === void 0) throw new StartUninstallError("There is no such install.");
-	const refusal = retry ? retryRefusal(install.status) : startRefusal(install.status);
-	if (refusal !== null) throw new StartUninstallError(refusal);
-	const pending = await db.select({
-		id: resources.id,
-		kind: resources.kind
-	}).from(resources).where(and(eq(resources.install_id, request.installId), isNull(resources.deleted_at), isNull(resources.retained_at)));
-	const selfDeploying = install.buildKind === "self-deploying";
-	let deleteResources;
-	if (selfDeploying) deleteResources = [];
-	else if (request.deleteResources === void 0) deleteResources = pending.filter((r) => isDataResourceKind(r.kind)).map((r) => r.id);
-	else {
-		const known = new Map(pending.map((r) => [r.id, r.kind]));
-		const unknown = request.deleteResources.filter((id) => !known.has(id));
-		if (unknown.length > 0) throw new StartUninstallError(`Not a resource of this install that still exists: ${unknown.join(", ")}.`);
-		deleteResources = [...new Set(request.deleteResources)].filter((id) => isDataResourceKind(known.get(id) ?? ""));
-	}
-	const job = uninstallJob(install, {
-		jobId,
-		installId: request.installId,
-		deleteResources,
-		retry
-	});
-	const params = job.params;
-	const statuses = (retry ? ["uninstalling"] : STARTABLE).map((s) => `'${s}'`).join(", ");
-	const at = now.getTime();
-	const [claimed] = await deps.db.batch([
-		deps.db.prepare(`INSERT INTO jobs (id, install_id, kind, status, input_json)
-         SELECT ?1, ?2, 'uninstall', 'queued', ?3
-         WHERE EXISTS (SELECT 1 FROM installs WHERE id = ?2 AND status IN (${statuses}))
-           AND NOT EXISTS (
-             SELECT 1 FROM jobs WHERE install_id = ?2 AND status IN ('queued', 'running')
-           )
-           AND ${NO_ACTIVE_SELF_UPDATE_SQL}`).bind(jobId, request.installId, job.inputJson),
-		deps.db.prepare(`UPDATE installs SET status = 'uninstalling', updated_at = ?3
-         WHERE id = ?2 AND EXISTS (SELECT 1 FROM jobs WHERE id = ?1)`).bind(jobId, request.installId, at),
-		deps.db.prepare(`UPDATE resources SET retained_at = ?3
-         WHERE install_id = ?2 AND deleted_at IS NULL AND retained_at IS NULL
-           AND kind IN (${DATA_KINDS_SQL}) AND managed_by = 'appflare'
-           AND id NOT IN (SELECT value FROM json_each(?4))
-           AND EXISTS (SELECT 1 FROM jobs WHERE id = ?1)`).bind(jobId, request.installId, at, JSON.stringify(deleteResources))
-	]);
-	if (claimed?.meta.changes !== 1) {
-		const selfUpdate = await activeSelfJob(deps.db);
-		if (selfUpdate !== null) throw new StartUninstallError(selfUpdateBusyMessage(selfUpdate));
-		throw new StartUninstallError("Another job of this install is queued or running, or its state changed. Reload the page.");
-	}
-	let instanceId;
-	try {
-		instanceId = (await deps.createJob(jobId, params)).id;
-	} catch (error) {
-		const reason = `start: could not create the job: ${error instanceof Error ? error.message : String(error)}`;
-		await db.update(jobs).set({
-			status: "failed",
-			error: reason,
-			finished_at: now
-		}).where(eq(jobs.id, jobId));
-		throw new StartUninstallError(reason);
-	}
-	await db.update(jobs).set({ workflow_instance_id: instanceId }).where(eq(jobs.id, jobId));
-	return { jobId };
-}
-/**
-* An uninstall job of an install: its Workflow params, and what
-* `jobs.input_json` records of it (ids and names only). A self-deploying
-* app's own installer removes everything it created, so nothing is listed
-* for deletion. `replacedBy` marks the removal of a failed install that
-* "Install again" replaces with a new install.
-*/
-function uninstallJob(install, request) {
-	const selfDeploying = install.buildKind === "self-deploying";
-	const deleteResources = selfDeploying ? [] : request.deleteResources;
-	return {
-		params: {
-			kind: "uninstall",
-			jobId: request.jobId,
-			installId: request.installId,
-			deleteResources,
-			...selfDeploying ? { selfDeploying: true } : {}
-		},
-		inputJson: JSON.stringify({
-			installId: request.installId,
-			deleteResources,
-			retry: request.retry,
-			...request.replacedBy === void 0 ? {} : { replacedBy: request.replacedBy },
-			...selfDeploying ? {
-				selfDeploying: true,
-				sandboxRun: installerRunId("destroy", install.version)
-			} : {}
-		})
-	};
-}
-function startRefusal(status) {
-	switch (status) {
-		case "installed":
-		case "failed": return null;
-		case "uninstalling": return "An uninstall of this install already started. Retry it instead.";
-		case "uninstalled": return "This install is already uninstalled.";
-		default: return "A job of this install is running. Wait for it to finish.";
-	}
-}
-function retryRefusal(status) {
-	return status === "uninstalling" ? null : "Only an unfinished uninstall can be retried.";
-}
-var StartUninstallError, STARTABLE, DATA_KINDS_SQL;
-var init_start_uninstall_server = __esmMin(() => {
-	init_drizzle_orm();
-	init_browser();
-	init_client$5();
-	init_schema$4();
-	init_phases$1();
-	init_guard();
-	init_resource_kinds();
-	StartUninstallError = class extends Error {
-		name = "StartUninstallError";
-	};
-	STARTABLE = ["installed", "failed"];
-	DATA_KINDS_SQL = DATA_RESOURCE_KINDS.map((k) => `'${k}'`).join(", ");
 });
 //#endregion
 //#region src/installs/install-again.server.ts
@@ -166803,6 +167586,21 @@ async function claim(deps, input) {
 * call returns what the admin must provide or confirm instead; the second call carries the values
 * (which go only into the Workflow params) and the confirmation.
 */
+/**
+* Of `bound` (the new version's resources of a limited kind), how many of
+* each kind the install has no created row for (a row whose create never
+* recorded an id is created again), which the update creates; null when it
+* creates none.
+*/
+async function newLimitedResources(db, installId, bound) {
+	const rows = await createDb(db).select({
+		kind: resources.kind,
+		binding: resources.binding,
+		cfId: resources.cf_id
+	}).from(resources).where(and(eq(resources.install_id, installId), inArray(resources.kind, [...LIMITED_KINDS]), isNull(resources.deleted_at)));
+	const counts = limitedCreates(bound.filter((b) => !rows.some((r) => r.cfId !== null && r.kind === b.kind && r.binding === b.binding)));
+	return hasLimited(counts) ? counts : null;
+}
 async function startUpdateCore(deps, request) {
 	const install = await readInstall(deps.db, request.installId);
 	const refusal = statusRefusal$1(install.status) ?? await pausedRefusal(deps.db, install.id);
@@ -166825,6 +167623,8 @@ async function startUpdateCore(deps, request) {
 	let skipPreview = null;
 	/** Cron triggers of the new version; unknown for a sandbox build (and it needs Workers Paid anyway). */
 	let newCrons = null;
+	/** The new version's D1 databases, Hyperdrive configurations and Vectorize indexes; unknown for a sandbox build. */
+	let limitedBound = [];
 	if (sandbox !== null) {
 		if (await deps.sandboxConnected?.() !== true) throw new VersionActionError(`${app.name} is built in this account's sandbox Worker, and Appflare is not connected to one. Connect sandbox builds in ${ENABLE_SANDBOX_PLACE} first.`);
 		if (deps.loadCatalog === void 0) throw new VersionActionError(`Appflare cannot update ${app.tier} tier apps here.`);
@@ -166834,6 +167634,10 @@ async function startUpdateCore(deps, request) {
 		const manifest = await deps.loadManifest(app);
 		catalog = manifest.catalog;
 		newCrons = appWorkers(manifest).reduce((n, w) => n + cronTriggerCount(w.worker.crons), 0);
+		limitedBound = planBindings(install.worker_name, entryBindings(manifest), hyperdriveDeclarations(catalog.resources?.hyperdrive), catalog.resources?.pipelines).resources.filter((r) => LIMITED_KINDS.includes(r.kind)).map((r) => ({
+			kind: r.kind,
+			binding: r.binding
+		}));
 		skipPreview = updatePath(manifest, install.do_migration_tag ?? lastDurableObjectTagOf(install.manifest_json), workerExportsOf(install.manifest_json)).skipPreview;
 	}
 	const accessRefusal = accessUpdateRefusal({
@@ -166857,10 +167661,12 @@ async function startUpdateCore(deps, request) {
 	const adopted = adoptedSecretKeys(catalog, installed === null ? null : secretPlacements(installed.catalog), secretRows);
 	const needed = secretsToAskFor(catalog.secrets, missingSecrets(catalog.secrets, [...secretRows.map((r) => r.name), ...adopted.keys()]), [...sourcesOfUnsetDerivedVars(catalog.vars, parseStoredVars(install.config_json)), ...streamTokens]);
 	const recordedCrons = recorded.filter((r) => r.kind === "cron").length + storedOtherWorkers(install.manifest_json, install.worker_name).reduce((n, w) => n + cronTriggerCount(w.manifest.worker.crons), 0);
-	const accountPaid = await readAccountPlan(createDb(deps.db)) === "paid";
+	const plan = await readResolvedAccountPlan(createDb(deps.db));
+	const accountPaid = plan.plan === "paid";
 	const cronTriggers = newCrons !== null && newCrons > recordedCrons && catalog.plan !== "paid" && !accountPaid ? newCrons : null;
+	const limited = limitedBound.length > 0 && catalog.plan !== "paid" && plan.source === "default" ? await newLimitedResources(deps.db, install.id, limitedBound) : null;
 	const emailNote = await readEmailChangeNote(createDb(deps.db), install.id, emailRoutingOfManifest(install.manifest_json), catalog.install.emailRouting, app.version);
-	if (needed.length > 0 && request.secrets === void 0 || databases.length > 0 && request.hyperdrive === void 0 || replaceable.length > 0 && request.offerChoices === true && request.hyperdrive === void 0 || skipPreview !== null && request.confirmNoPreview !== true || sandbox !== null && request.buildConfirmed !== true || cronTriggers !== null && request.paidConfirmed === void 0 || emailNote !== null && request.confirmEmailRouting !== app.version) {
+	if (needed.length > 0 && request.secrets === void 0 || databases.length > 0 && request.hyperdrive === void 0 || replaceable.length > 0 && request.offerChoices === true && request.hyperdrive === void 0 || skipPreview !== null && request.confirmNoPreview !== true || sandbox !== null && request.buildConfirmed !== true || cronTriggers !== null && request.paidConfirmed === void 0 || limited !== null && request.offerChoices === true && request.paidConfirmed === void 0 || emailNote !== null && request.confirmEmailRouting !== app.version) {
 		const held = heldSecrets(needed, secretRows.map((r) => r.name));
 		const derivedVars = catalog.vars.filter((v) => v.derive !== void 0 && needed.some((s) => secretKey(s) === v.derive?.from)).map((v) => ({
 			name: v.name,
@@ -166877,6 +167683,8 @@ async function startUpdateCore(deps, request) {
 			skipsPreview: skipPreview,
 			build: sandbox,
 			cronTriggers,
+			...cronTriggers !== null && plan.plan === "free" && plan.source !== "default" ? { planKnownFree: true } : {},
+			...limited === null ? {} : { limitedCreates: limited },
 			...emailNote === null ? {} : { emailRouting: emailNote }
 		};
 	}
@@ -166896,7 +167704,8 @@ async function startUpdateCore(deps, request) {
 	}
 	const secrets = await withDerivedSecrets(catalog.secrets, entered);
 	const vars = await derivedVarValues(catalog.vars, entered);
-	const rememberPaid = cronTriggers !== null && request.paidConfirmed === true && request.rememberPaidPlan === true;
+	const asksPaid = cronTriggers !== null || limited !== null;
+	const rememberPaid = asksPaid && request.paidConfirmed === true && request.rememberPaidPlan === true;
 	const jobId = (deps.newId ?? (() => ulid()))();
 	return claim(deps, {
 		installId: install.id,
@@ -166925,7 +167734,7 @@ async function startUpdateCore(deps, request) {
 				buildConfirmed: true,
 				confirmNoPreview: request.confirmNoPreview === true
 			},
-			...cronTriggers === null ? {} : { paidConfirmed: request.paidConfirmed === true }
+			...asksPaid ? { paidConfirmed: request.paidConfirmed === true } : {}
 		},
 		...rememberPaid ? { afterClaim: (db) => writeAccountPlan(db, "paid") } : {}
 	});
@@ -167196,12 +168005,14 @@ var init_versions_server = __esmMin(() => {
 	init_protect_server();
 	init_stored_access_server();
 	init_plan_server();
+	init_account_limits$2();
 	init_cron_triggers$1();
 	init_sources();
 	init_settings_links();
 	init_client$5();
 	init_schema$4();
 	init_entry_workers();
+	init_bindings();
 	init_hyperdrive();
 	init_plan$1();
 	init_secret_keys();
@@ -168401,15 +169212,10 @@ async function runSourceBuild(ctx) {
 	const steps = createJobSteps(ctx, params.jobId);
 	const { run, now } = steps;
 	try {
-		await run("start", async ({ log, orm }) => {
-			const at = new Date(now());
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: at
-			}).where(eq(jobs.id, params.jobId));
+		if (await steps.start(async ({ log }) => {
 			log.info(params.origin === "repository" ? `Building ${params.repo} at ${params.ref ?? "its default branch"} for review. Not from the catalog, not checked.` : `Building ${params.baseline?.name ?? params.repo} from source at ${params.ref ?? "its default branch"} for review. The catalog did not check this commit.`);
 			return {};
-		});
+		}) === null) return;
 		if (params.sandboxEnableJob !== void 0) await awaitSandboxEnabledPhase(steps, step, env, params.sandboxEnableJob);
 		const checked = await run("check sandbox Worker", async ({ log, orm }) => {
 			if (!params.costConfirmed) throw new JobError("the build runs in the account's sandbox Worker on Workers Paid; confirm its cost to build");
@@ -169671,6 +170477,7 @@ var init_source_builds_functions$1 = __esmMin(() => {
 				subdomain: settings.account_subdomain || null,
 				accountPlan: capabilities.plan.plan,
 				planDetected: capabilities.plan.source === "detected",
+				planKnown: capabilities.plan.source !== "default",
 				capabilities
 			};
 		}
@@ -179585,6 +180392,69 @@ var init_auth_secret_server = __esmMin(() => {
 	};
 });
 //#endregion
+//#region src/sandbox/container-apps.ts
+/**
+* The container applications of the sandbox Worker, which Cloudflare keeps
+* when the Worker is deleted, so disabling sandbox builds and removing
+* Appflare delete them on their own. Found by what they back rather than by
+* the names this version knows: a sandbox Worker deployed by a newer release
+* may have container classes this one has never heard of, whose applications
+* a fixed list of names would leave behind.
+*
+* Among every application of the account (one list call), with every
+* Durable Object namespace (one list call, a page per 1,000):
+* - each one backing a namespace of the sandbox Worker, whatever its class;
+* - each one named with the sandbox prefix (`appflare-sandbox-…`) whose
+*   namespace Cloudflare answers "not found" when read (404, code 10066: one
+*   read call each), left behind by a sandbox Worker deleted earlier,
+*   possibly by a removal stopped between the two, and possibly of a class
+*   this version does not know.
+* Any other one by such a name is left, with the reason: one backing
+* another Worker's namespace is that Worker's, and one whose namespace
+* reads neither as found nor as gone is not deleted on a guess. Read before
+* the sandbox Worker is deleted, since its namespaces go with it. Throws
+* Cloudflare's refusal of either list as it comes (403 for a token without
+* Containers, 401 for an account no longer on Workers Paid).
+*/
+async function findSandboxContainerApps(api) {
+	const found = {
+		apps: [],
+		left: []
+	};
+	const all = await api.containers.listApplications();
+	if (all.length === 0) return found;
+	const namespaces = new Map((await api.workers.listDurableObjectNamespaces()).map((n) => [n.id, n]));
+	for (const app of all) {
+		const backs = app.durable_objects?.namespace_id;
+		const namespace = backs === void 0 ? void 0 : namespaces.get(backs);
+		if (namespace?.script === "appflare-sandbox") {
+			found.apps.push(app);
+			continue;
+		}
+		if (!app.name.startsWith(SANDBOX_APP_PREFIX)) continue;
+		const leave = (reason) => found.left.push({
+			id: app.id,
+			name: app.name,
+			reason
+		});
+		if (backs === void 0) leave("it backs no Durable Object namespace, so nothing shows it is the sandbox Worker's");
+		else if (namespace !== void 0) leave(`it backs a Durable Object namespace of the Worker ${namespace.script}`);
+		else {
+			const read = await readNamespaceState(api, backs);
+			if (read.state === "gone") found.apps.push(app);
+			else if (read.state === "exists") leave(`the Durable Object namespace it backs (${backs}) still exists`);
+			else leave(`Cloudflare did not confirm that the Durable Object namespace it backs (${backs}) is gone: ${read.answer}`);
+		}
+	}
+	return found;
+}
+var SANDBOX_APP_PREFIX;
+var init_container_apps = __esmMin(() => {
+	init_src();
+	init_deploy_plan();
+	SANDBOX_APP_PREFIX = `${SANDBOX_WORKER_NAME}-`;
+});
+//#endregion
 //#region src/danger/removal-plan.server.ts
 async function bindingsOf(api, workerName) {
 	try {
@@ -179620,23 +180490,28 @@ async function hasBuildBucket(api) {
 	}
 }
 /**
-* The sandbox Worker's container applications, by their exact names (one
-* read call each); null when Cloudflare refuses Containers to the token (403
-* without the Containers group, 401 on an account no longer on Workers Paid).
+* The sandbox Worker's container applications, read while it still exists
+* (its namespaces go with it); null when Cloudflare refuses Containers to
+* the token (403 without the Containers group, 401 on an account no longer
+* on Workers Paid).
 */
 async function sandboxContainerApps(api) {
-	const found = [];
-	for (const { name } of SANDBOX_CONTAINERS) try {
-		const apps = await api.containers.listApplications({ name });
-		found.push(...apps.filter((a) => a.name === name).map((a) => ({
-			id: a.id,
-			name
-		})));
+	try {
+		const found = await findSandboxContainerApps(api);
+		return {
+			containerApps: found.apps.map((a) => ({
+				id: a.id,
+				name: a.name
+			})),
+			containerAppsLeft: found.left
+		};
 	} catch (error) {
-		if (error instanceof CloudflareApiError && (error.status === 401 || error.status === 403)) return null;
+		if (error instanceof CloudflareApiError && (error.status === 401 || error.status === 403)) return {
+			containerApps: null,
+			containerAppsLeft: []
+		};
 		throw error;
 	}
-	return found;
 }
 async function findRemovalTargets(db, api) {
 	const orm = createDb(db);
@@ -179665,7 +180540,10 @@ async function findRemovalTargets(db, api) {
 			worker,
 			bucket: await hasBuildBucket(api),
 			appTokens,
-			containerApps: worker === "other" ? [] : await sandboxContainerApps(api)
+			...worker === "other" ? {
+				containerApps: [],
+				containerAppsLeft: []
+			} : await sandboxContainerApps(api)
 		},
 		accessAppIds: access === null ? [] : [access.healthAppId, access.appId].filter((id) => typeof id === "string" && id.length > 0),
 		appAccessInstalls: (await listInstallAccess(db)).map((r) => r.installId)
@@ -179785,6 +180663,7 @@ var init_removal_plan_server = __esmMin(() => {
 	init_install_names_server();
 	init_resource_kinds();
 	init_reconcile_server();
+	init_container_apps();
 	init_errors();
 });
 //#endregion
@@ -179793,7 +180672,7 @@ var danger_functions_exports = /* @__PURE__ */ __exportAll$1({
 	getDangerZoneState_createServerFn_handler: () => getDangerZoneState_createServerFn_handler,
 	getRemovalReview_createServerFn_handler: () => getRemovalReview_createServerFn_handler
 });
-var getDangerZoneState_createServerFn_handler, getDangerZoneState$1, getRemovalReview_createServerFn_handler, getRemovalReview$1;
+var getDangerZoneState_createServerFn_handler, getDangerZoneState$1, UNREADABLE_LISTS, getRemovalReview_createServerFn_handler, getRemovalReview$1;
 var init_danger_functions$1 = __esmMin(() => {
 	init_server_rpc();
 	init_src$1();
@@ -179814,6 +180693,7 @@ var init_danger_functions$1 = __esmMin(() => {
 		await requireSession();
 		return { authSecretRotatedAt: await readAuthSecretRotatedAt(env.DB) };
 	});
+	UNREADABLE_LISTS = /* @__PURE__ */ new Set([UNREADABLE_CONTAINER_APPLICATIONS, "UnreadableDurableObjectNamespaces"]);
 	getRemovalReview_createServerFn_handler = createServerRpc({
 		id: "f5efef96c68111871280d6b4c686dab2bf114e72944861c28448faf137729a9b",
 		name: "getRemovalReview",
@@ -179827,7 +180707,7 @@ var init_danger_functions$1 = __esmMin(() => {
 		try {
 			return await readRemovalReview(env.DB, await getCfClient(env), env.JOBS);
 		} catch (error) {
-			if (error instanceof DangerError || error instanceof CfTokenNotConfiguredError || error instanceof CloudflareApiError) throw new Error(error.message);
+			if (error instanceof DangerError || error instanceof CfTokenNotConfiguredError || error instanceof CloudflareApiError || error instanceof Error && UNREADABLE_LISTS.has(error.name)) throw new Error(error.message);
 			throw error;
 		}
 	});
@@ -180503,6 +181383,7 @@ function failureReportProperties(input) {
 		duration_s: row.startedAt === null || row.finishedAt === null ? null : Math.max(0, Math.round((row.finishedAt - row.startedAt) / 1e3)),
 		error_category: failure.errorCategory,
 		failed_phase: failure.failedPhase,
+		failure_reason: failure.failureReason,
 		failed_step: step.length > 0 ? redactReportText(step, input.names) : null,
 		error: row.error === null ? null : redactReportText(row.error, input.names),
 		cf_status: failure.cfStatus,
@@ -217195,6 +218076,10 @@ function UpdateDialog$1({ install, needs, onClose }) {
 	/** A sandbox build may turn out to have no preview; the admin may accept that up front. */
 	const [allowNoPreview, setAllowNoPreview] = (0, import_react$68.useState)(false);
 	const [paidConfirmed, setPaidConfirmed] = (0, import_react$68.useState)(false);
+	const paidLimits = needs.planKnownFree === true ? null : workersPaidLimitsConfirmation({
+		cronTriggers: needs.cronTriggers ?? 0,
+		creates: needs.limitedCreates ?? {}
+	});
 	const [rememberPaid, setRememberPaid] = (0, import_react$68.useState)(false);
 	const [pending, setPending] = (0, import_react$68.useState)(false);
 	const [error, setError] = (0, import_react$68.useState)(null);
@@ -217211,7 +218096,7 @@ function UpdateDialog$1({ install, needs, onClose }) {
 				...databases.length + replaceable.length === 0 ? {} : { hyperdrive: filledConnections(connections) },
 				confirmNoPreview: needs.skipsPreview !== null || allowNoPreview,
 				...needs.build === null ? {} : { buildConfirmed: true },
-				...needs.cronTriggers === null ? {} : {
+				...needs.cronTriggers === null && needs.limitedCreates === void 0 ? {} : {
 					paidConfirmed,
 					...paidConfirmed && rememberPaid ? { rememberPaidPlan: true } : {}
 				},
@@ -217281,15 +218166,17 @@ function UpdateDialog$1({ install, needs, onClose }) {
 							title: "Email changes with this version",
 							description: needs.emailRouting
 						}),
-						needs.cronTriggers !== null && /* @__PURE__ */ (0, import_jsx_runtime$107.jsx)(CronTriggersField, {
-							count: needs.cronTriggers,
-							confirmation: {
+						needs.cronTriggers !== null && /* @__PURE__ */ (0, import_jsx_runtime$107.jsx)(CronTriggersField, { count: needs.cronTriggers }),
+						paidLimits !== null && /* @__PURE__ */ (0, import_jsx_runtime$107.jsx)(WorkersPaidConfirmation, {
+							state: {
 								checked: paidConfirmed,
 								onChange: setPaidConfirmed,
 								remember: rememberPaid,
 								onRememberChange: setRememberPaid,
 								disabled: pending
-							}
+							},
+							label: paidLimits.label,
+							description: paidLimits.description
 						}),
 						needs.needsSecrets.length > 0 && /* @__PURE__ */ (0, import_jsx_runtime$107.jsxs)("div", {
 							className: "grid gap-4",
@@ -217362,6 +218249,7 @@ var init_update_banner = __esmMin(() => {
 	init_dist$1();
 	init_index_es();
 	import_react$68 = /* @__PURE__ */ __toESM(require_react(), 1);
+	init_account_limits$2();
 	init_tier_change();
 	init_versions_functions();
 	init_app_links();
@@ -217372,6 +218260,7 @@ var init_update_banner = __esmMin(() => {
 	init_message_text();
 	init_sandbox_build_confirmation();
 	init_secret_fields();
+	init_workers_paid_confirmation();
 	import_jsx_runtime$107 = require_jsx_runtime();
 });
 //#endregion
@@ -311523,7 +312412,7 @@ function InstallFormNoticeBanner({ notice }) {
 * most one notice, at the top (why it cannot be used now). Members see the
 * form disabled.
 */
-function InstallForm({ catalog, appKey = catalog.slug, varFields, subdomain, canInstall, defaultWorkerName, fixedWorkerName, blockedReason, blockedLink = null, requirementsConfirmed, sandboxBuild = null, sandboxFirst = false, installer = null, cronTriggers = 0, accountPlan = "free", planDetected = false, reviewedBuildId = null, capabilities = null, prefill = null, planAskedAbove = false }) {
+function InstallForm({ catalog, appKey = catalog.slug, varFields, subdomain, canInstall, defaultWorkerName, fixedWorkerName, blockedReason, blockedLink = null, requirementsConfirmed, sandboxBuild = null, sandboxFirst = false, installer = null, cronTriggers = 0, limitedResources = {}, accountPlan = "free", planDetected = false, planKnown = planDetected, reviewedBuildId = null, capabilities = null, prefill = null, planAskedAbove = false }) {
 	const jobStarted = useJobStarted();
 	const [workerName, setWorkerName] = (0, import_react$24.useState)(prefill?.workerName ?? defaultWorkerName);
 	/** Empty: no display name, so the install goes by the app's name. */
@@ -311719,8 +312608,11 @@ function InstallForm({ catalog, appKey = catalog.slug, varFields, subdomain, can
 	const leftToFill = neededEntries.filter((e) => !e.filled);
 	const needsSomething = neededEntries.length > 0 || tokenElsewhere;
 	const asksPaid = catalog.plan === "paid" && !accountPaid && !planAskedAbove;
-	const asksCron = !accountPaid && cronTriggers > 0 && catalog.plan !== "paid";
-	const confirms = confirmsCost !== null || asksCron || asksPaid;
+	const paidLimits = !accountPaid && !(planKnown && accountPlan === "free") && catalog.plan !== "paid" ? workersPaidLimitsConfirmation({
+		cronTriggers,
+		creates: limitedResources
+	}) : null;
+	const confirms = confirmsCost !== null || paidLimits !== null || asksPaid;
 	const blockers = [
 		!nameValid && "choose a Worker name that is free",
 		!domain.complete && "finish the address",
@@ -311920,9 +312812,11 @@ function InstallForm({ catalog, appKey = catalog.slug, varFields, subdomain, can
 										kind: installer !== null ? "installer" : "build",
 										sandboxFirst
 									}),
-									/* @__PURE__ */ (0, import_jsx_runtime$42.jsx)(CronTriggersField, {
-										count: cronTriggers,
-										confirmation: catalog.plan === "paid" || accountPaid ? null : paidConfirmation
+									/* @__PURE__ */ (0, import_jsx_runtime$42.jsx)(CronTriggersField, { count: cronTriggers }),
+									paidLimits !== null && /* @__PURE__ */ (0, import_jsx_runtime$42.jsx)(WorkersPaidConfirmation, {
+										state: paidConfirmation,
+										label: paidLimits.label,
+										description: paidLimits.description
 									}),
 									asksPaid && /* @__PURE__ */ (0, import_jsx_runtime$42.jsx)(WorkersPaidConfirmation, { state: paidConfirmation })
 								]
@@ -312096,6 +312990,7 @@ var init_install_form = __esmMin(() => {
 	init_index_es();
 	import_react$24 = /* @__PURE__ */ __toESM(require_react(), 1);
 	init_app_access();
+	init_account_limits$2();
 	init_access_offer();
 	init_app_token_secret();
 	init_display_name();
@@ -312776,8 +313671,10 @@ function InstallPanel({ detail, app, checks, needsOf, canInstall, again }) {
 			sandboxFirst: needsSandbox && detail.sandbox.state === "ready-auto",
 			installer,
 			cronTriggers: detail.cronTriggers,
+			limitedResources: limitedCreates(detail.creates),
 			accountPlan: detail.accountPlan,
 			planDetected: detail.capabilities.plan.source === "detected",
+			planKnown: detail.capabilities.plan.source !== "default",
 			capabilities: detail.capabilities,
 			prefill: startAgain?.prefill ?? null,
 			planAskedAbove: checks.pending.some((check) => check.key === "plan")
@@ -312799,6 +313696,7 @@ var init_$slug$3 = __esmMin(() => {
 	init_esm$11();
 	import_react$22 = /* @__PURE__ */ __toESM(require_react());
 	init_capability_rows();
+	init_account_limits$2();
 	init_account_needs();
 	init_app_page();
 	init_primitives();
@@ -313842,7 +314740,14 @@ function RemovalReviewBody({ review }) {
 						" ",
 						/* @__PURE__ */ (0, import_jsx_runtime$34.jsx)(MonoList, { names: SANDBOX_CONTAINERS.map((c) => c.name) }),
 						". Cloudflare keeps them when the Worker is deleted, and Appflare's token lacks Containers: Edit, so it cannot delete them. Afterwards, delete them in the Cloudflare dashboard under Workers, Containers, or add that permission to the token first."
-					] })
+					] }),
+					sandbox.containerAppsLeft.map((app) => /* @__PURE__ */ (0, import_jsx_runtime$34.jsxs)("li", { children: [
+						"The container application ",
+						/* @__PURE__ */ (0, import_jsx_runtime$34.jsx)(Mono, { children: app.name }),
+						": ",
+						app.reason,
+						". If it is Appflare's, delete it in the Cloudflare dashboard under Workers, Containers."
+					] }, app.id))
 				]
 			})]
 		}),
@@ -321388,6 +322293,15 @@ function standInsPerStep(accountPaid) {
 function instancesPerStep(accountPaid) {
 	return accountPaid ? 50 : 6;
 }
+/**
+* Why a pause or resume cannot go on: every Worker of the app is gone from
+* the account (deleted outside Appflare), so nothing of it can be paused or
+* run again, and what is left of it only goes with an uninstall.
+*/
+function workersGoneMessage(workers, job) {
+	const outcome = job === "pause" ? "so there is nothing of it to pause" : "so the app cannot run again";
+	return `${workers.length === 1 ? `the app's Worker "${workers[0]}" is gone from the account (it was deleted outside Appflare)` : `every Worker of the app (${workers.map((w) => `"${w}"`).join(", ")}) is gone from the account (they were deleted outside Appflare)`}, ${outcome}. Uninstall the app to remove what is left of it`;
+}
 /** A container application allows its recorded most instances again. */
 async function restoreContainerPhase(steps, container, prefix = "") {
 	await steps.run(`${prefix}allow container instances of ${container.name}`, async ({ log, cf }) => {
@@ -321397,29 +322311,45 @@ async function restoreContainerPhase(steps, container, prefix = "") {
 	});
 }
 /**
-* A Worker serves its recorded version again, at 100% of its traffic, when
-* it serves a stand-in now. One that serves its recorded version already
-* stays as it is, and so does one that serves another version: someone
-* deployed it outside Appflare while the app was paused, and that newer
-* version is what they want to run.
+* Reads one Worker in a step of its own (up to two requests), so the switch
+* that follows makes one request per Worker ({@link serveRecordedVersion})
+* and no step's requests grow with the app's Workers.
 */
-async function restoreWorkerPhase(steps, script, versionId, prefix = "") {
-	await steps.run(`${prefix}serve the app's version of Worker ${script}`, async ({ log, cf }) => {
+async function readRecordedWorker(steps, script, versionId, prefix = "") {
+	return recordedWorkerStateOf(await steps.run(`${prefix}read what Worker ${script} serves`, async ({ log, cf }) => {
 		const api = cf();
 		const serving = await servingVersionOf(api, script);
 		if (serving === null) {
 			log.warn(`Worker "${script}" no longer exists, so there is nothing of it to resume.`);
-			return {};
+			return { state: "gone" };
 		}
 		if (serving.versionId === versionId) {
 			log.info(`Worker "${script}" serves version ${versionId} already.`);
-			return {};
+			return { state: "kept" };
 		}
 		if (!isStandIn(await api.versions.getVersion(script, serving.versionId))) {
 			log.warn(`Worker "${script}" serves version ${serving.versionId}, deployed while the app was paused; it keeps serving it instead of version ${versionId}.`);
-			return {};
+			return { state: "kept" };
 		}
-		await serveVersion(api, script, versionId, "Appflare: resumed");
+		return { state: "stand-in" };
+	}));
+}
+/**
+* The state a read step recorded. A job that ran an earlier version of the
+* step recorded `{ standIn }` instead, and the engine hands that back when
+* it runs the job again: `standIn: true` is `stand-in`; `false` was both a
+* Worker that serves its own version and one that is gone (that job had
+* checked for gone Workers before it read them), and either way nothing of
+* it was put back, as `kept` does.
+*/
+function recordedWorkerStateOf(read) {
+	if ("state" in read) return read.state;
+	return read.standIn ? "stand-in" : "kept";
+}
+/** A Worker serves its recorded version again, at 100% of its traffic: one request. */
+async function serveRecordedVersion(steps, script, versionId, prefix = "") {
+	await steps.run(`${prefix}serve the app's version of Worker ${script}`, async ({ log, cf }) => {
+		await serveVersion(cf(), script, versionId, "Appflare: resumed");
 		log.info(`Version ${versionId} of Worker "${script}" serves all traffic again.`);
 		return {};
 	});
@@ -321452,7 +322382,7 @@ async function resumeWorkflowPhase(steps, workflow, ids, perStep, prefix = "") {
 * app's own code starts its container at once), then the Workers, then the
 * queues (only the app's own code may receive their messages), then the
 * Workflow instances. Every recorded Worker is checked: one that serves a
-* stand-in serves its recorded version again ({@link restoreWorkerPhase}).
+* stand-in serves its recorded version again ({@link readRecordedWorker}).
 *
 * Throws at the first change that fails; with `left`, each change is tried
 * on its own and what could not be put back is named there instead (the
@@ -321469,13 +322399,16 @@ async function restorePhases(steps, recorded, opts) {
 		}
 	};
 	for (const container of recorded.containers) await attempt(`container application "${container.name}"`, () => restoreContainerPhase(steps, container, prefix));
-	const scripts = Object.keys(recorded.workerVersions);
-	await steps.reserve(`${prefix}the app's Workers`, scripts.length, async () => {
-		for (const script of scripts) {
-			const versionId = recorded.workerVersions[script];
-			if (versionId === void 0) continue;
-			await attempt(`Worker "${script}"`, () => restoreWorkerPhase(steps, script, versionId, prefix));
-		}
+	const read = { ...opts.read };
+	if (opts.read === void 0) for (const [script, versionId] of Object.entries(recorded.workerVersions)) await attempt(`Worker "${script}"`, async () => {
+		read[script] = await readRecordedWorker(steps, script, versionId, prefix);
+	});
+	const toServe = Object.entries(recorded.workerVersions).filter(([script]) => read[script] === "stand-in").map(([script, versionId]) => ({
+		script,
+		versionId
+	}));
+	if (toServe.length > 0) await steps.reserve(`${prefix}the app's Workers`, toServe.length, async () => {
+		for (const { script, versionId } of toServe) await attempt(`Worker "${script}"`, () => serveRecordedVersion(steps, script, versionId, prefix));
 	});
 	for (const queue of recorded.queues) await attempt(`queue "${queue.name}"`, () => resumeQueuePhase(steps, queue, prefix));
 	for (const [workflow, ids] of Object.entries(recorded.workflows)) await attempt(`instances of Workflow "${workflow}"`, () => resumeWorkflowPhase(steps, workflow, ids, opts.perStep, prefix));
@@ -321671,7 +322604,7 @@ async function awaitCleanupPhase(steps, step, cleanupJobId) {
 		await step.sleep(`${CLEANUP_WAIT_STEP} (${poll}) pause`, `${seconds} seconds`);
 	}
 }
-var cleanupJobField, CLEANUP_WAIT, CLEANUP_WAIT_NOTE, CLEANUP_WAIT_STEP;
+var cleanupJobField, CLEANUP_WAIT, CLEANUP_WAIT_STEP;
 var init_cleanup_wait = __esmMin(() => {
 	init_drizzle_orm();
 	init_zod();
@@ -321694,7 +322627,6 @@ var init_cleanup_wait = __esmMin(() => {
 		/** Log lines copied per poll. */
 		linesPerPoll: 40
 	};
-	CLEANUP_WAIT_NOTE = "This replaces an install that did not finish. What it left in the account is removed first; its progress follows.";
 	CLEANUP_WAIT_STEP = "wait for the failed install's removal";
 });
 //#endregion
@@ -321750,8 +322682,10 @@ async function findContainersPhase(steps, workers, accountPaid) {
 		try {
 			lookup = await findAppContainers(api, workers);
 		} catch (error) {
-			if (accountPaid || !(error instanceof CloudflareApiError)) throw error;
-			log.warn(`Cloudflare answered ${error.status} when asked for the account's container applications. Containers run only on Workers Paid, which this account is not on as far as Appflare knows; if ${DASHBOARD_PLACE} lists one for this app, delete it there.`);
+			const unreadable = error instanceof Error && error.name === "UnreadableContainerApplications";
+			if (accountPaid || !(error instanceof CloudflareApiError || unreadable)) throw error;
+			const answered = error instanceof CloudflareApiError ? `Cloudflare answered ${error.status} when asked for the account's container applications.` : "Cloudflare's answer for the account's container applications held no list.";
+			log.warn(`${answered} Containers run only on Workers Paid, which this account is not on as far as Appflare knows; if ${DASHBOARD_PLACE} lists one for this app, delete it there.`);
 			return { apps: none };
 		}
 		if (lookup.kind === "no-containers" && !accountPaid) {
@@ -321976,15 +322910,11 @@ async function runSelfDeployingInstall(ctx, params) {
 	const input = params.selfDeploying;
 	const stage = selfDeployingStage(params.installId);
 	try {
-		await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		if (await steps.start(async ({ log }) => {
 			log.info(`Installing ${params.slug} ${params.version} with its own installer, as stage ${stage}.`);
-			if (params.cleanupJob !== void 0) log.info(CLEANUP_WAIT_NOTE);
+			if (params.cleanupJob !== void 0) log.info("This replaces an install that did not finish. What it left in the account is removed first; its progress follows.");
 			return {};
-		});
+		}) === null) return;
 		if (params.cleanupJob !== void 0) await awaitCleanupPhase(steps, step, params.cleanupJob);
 		if (params.sandboxEnableJob !== void 0) await awaitSandboxEnabledPhase(steps, step, env, params.sandboxEnableJob);
 		await checkSandboxForInstallerPhase(steps, env, {
@@ -322106,11 +323036,7 @@ async function runSelfDeployingUpdate(ctx, params) {
 	/** Workers Logs before the installer ran: put back after it, also when the job fails. */
 	let logsBefore = null;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select().from(installs).where(eq(installs.id, params.installId)).limit(1);
 			if (install === void 0) throw new JobError("the install no longer exists");
 			if (install.status !== "updating") throw new JobError(`the install is ${install.status}, not updating`);
@@ -322147,6 +323073,7 @@ async function runSelfDeployingUpdate(ctx, params) {
 				recorded
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		const input = started.input;
 		await checkSandboxForInstallerPhase(steps, env, {
@@ -322272,11 +323199,7 @@ async function runSelfDeployingUninstall(ctx, params) {
 	const steps = createJobSteps(ctx, params.jobId);
 	const { run, now } = steps;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select().from(installs).where(eq(installs.id, params.installId)).limit(1);
 			if (install === void 0) throw new JobError("the install no longer exists");
 			const live = await orm.select({
@@ -322300,6 +323223,7 @@ async function runSelfDeployingUninstall(ctx, params) {
 				accountPaid: await readAccountPlan(orm) === "paid"
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		const catalog = recordedCatalog(started.catalogText);
 		/** Whether the installer's destroy command ran and left none of the app's Workers. */
@@ -322455,11 +323379,7 @@ async function runUninstall(ctx) {
 	const steps = createJobSteps(ctx, params.jobId);
 	const { run, now } = steps;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select({
 				workerName: installs.worker_name,
 				buildKind: installs.build_kind
@@ -322586,6 +323506,7 @@ async function runUninstall(ctx) {
 				sandboxBuilt: install.buildKind === "sandbox" || (await orm.select({ input: jobs.input_json }).from(jobs).where(eq(jobs.install_id, params.installId))).some((job) => sandboxBuildOfInput(job.input) !== null)
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		const { workerName } = started;
 		if ((started.otherWorkers ?? []).length > 0 && started.accountPaid !== true) steps.spreadOverInvocations();
@@ -322597,7 +323518,10 @@ async function runUninstall(ctx) {
 			}, params.installId))).removed) log.info("Deleted the Access application of the app's public paths.");
 			return {};
 		});
-		await removeEmailRoutesPhase(steps, started.emailRoutes ?? [], workerName, { otherWorkers: (started.otherWorkers ?? []).map((w) => w.name) });
+		await removeEmailRoutesPhase(steps, started.emailRoutes ?? [], workerName, {
+			otherWorkers: (started.otherWorkers ?? []).map((w) => w.name),
+			appWorkersMayBeGone: true
+		});
 		for (const domain of started.externalDomains ?? []) await run(`remove external domain ${domain.hostname}`, async ({ log, cf, orm }) => {
 			try {
 				const outcome = await detachExternalDomain(cf(), await readGateway(orm), {
@@ -322836,11 +323760,7 @@ async function runDeleteRetained(ctx, params) {
 	const steps = createJobSteps(ctx, params.jobId);
 	const { run, now } = steps;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select({
 				workerName: installs.worker_name,
 				status: installs.status
@@ -322886,6 +323806,7 @@ async function runDeleteRetained(ctx, params) {
 				heldElsewhere: held.size
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		await deleteDataResourcesPhase(steps, started.targets, "retained");
 		await run("finish", async ({ log, orm }) => {
@@ -323127,6 +324048,11 @@ async function runRemoval(deps) {
 		}
 		if (targets.sandbox.worker === "sandbox") await step(`Delete the Worker ${SANDBOX_WORKER_NAME}`, () => deletedOrGone(() => api.workers.deleteScript(SANDBOX_WORKER_NAME, { force: true }), "Deleted, with the secrets it held."));
 		for (const app of targets.sandbox.containerApps ?? []) await step(`Delete the container application ${app.name}`, () => deletedOrGone(() => api.containers.deleteApplication(app.id)));
+		for (const app of targets.sandbox.containerAppsLeft) await show({
+			label: `Delete the container application ${app.name}`,
+			status: "skipped",
+			detail: `Left as it is: ${app.reason}. If it is Appflare's, delete it in the Cloudflare dashboard under Workers, Containers.`
+		});
 		const { kvId, d1Id } = targets.manager;
 		if (kvId !== null) await step("Delete the manager's KV namespace", () => deletedOrGone(() => api.kv.deleteNamespace(kvId)));
 		const appAccess = targets.appAccessInstalls ?? [];
@@ -324109,8 +325035,10 @@ function Review({ build, review, isAdmin, again, onThrownAway }) {
 			blockedLink: !refused && analyticsEngineOff !== null ? ANALYTICS_ENGINE_CAPABILITY_LINK : null,
 			requirementsConfirmed: confirmed,
 			cronTriggers: cronTriggerCount(review.crons),
+			limitedResources: limitedCreates(review.creates),
 			accountPlan: review.accountPlan,
 			planDetected: review.planDetected,
+			planKnown: review.planKnown,
 			reviewedBuildId: build.id,
 			capabilities: review.capabilities,
 			prefill: start?.prefill ?? null
@@ -324436,6 +325364,7 @@ var init_source_$buildId$1 = __esmMin(() => {
 	init_capabilities();
 	init_capability_badge();
 	init_capability_rows();
+	init_account_limits$2();
 	init_cron_triggers$1();
 	init_requirement_checks();
 	init_requirements();
@@ -326316,13 +327245,29 @@ function status(error) {
 * Fills in each app's Durable Object namespaces (the account's namespaces
 * whose script is one of the app's Workers) and, on Workers Paid, the
 * container applications behind them. One list call each; containers only
-* when some app has a namespace.
+* when some app has a namespace. A list that fails leaves out only the
+* products it covers for this check: without the namespaces, Durable
+* Objects, their alarms and containers; without the container
+* applications, containers alone (the namespaces read stay filled in).
 */
 async function addAccountResources(api, apps, plan) {
 	const byScript = /* @__PURE__ */ new Map();
 	for (const app of apps) for (const w of app.resources.workers) byScript.set(w, app);
-	if (byScript.size === 0) return;
-	const namespaces = await api.workers.listDurableObjectNamespaces();
+	if (byScript.size === 0) return null;
+	let namespaces;
+	try {
+		namespaces = await api.workers.listDurableObjectNamespaces();
+	} catch (error) {
+		return {
+			what: "Durable Object namespaces",
+			unread: [
+				"durableObjects",
+				"containers",
+				"alarms"
+			],
+			error
+		};
+	}
 	const byNamespace = /* @__PURE__ */ new Map();
 	for (const ns of namespaces) {
 		const app = ns.script === void 0 ? void 0 : byScript.get(ns.script);
@@ -326330,19 +327275,24 @@ async function addAccountResources(api, apps, plan) {
 		app.resources.durableObjects.push(ns.id);
 		byNamespace.set(ns.id, app);
 	}
-	if (plan !== "paid" || byNamespace.size === 0) return;
+	if (plan !== "paid" || byNamespace.size === 0) return null;
 	let applications;
 	try {
 		applications = await api.containers.listApplications();
 	} catch (error) {
 		const s = status(error);
-		if (s === 401 || s === 403) return;
-		throw error;
+		if (s === 401 || s === 403) return null;
+		return {
+			what: "container applications",
+			unread: ["containers"],
+			error
+		};
 	}
 	for (const application of applications) {
 		const app = byNamespace.get(application.durable_objects?.namespace_id ?? "");
 		if (app !== void 0) app.resources.containers.push(application.id);
 	}
+	return null;
 }
 /** Two numbers are the same reading (stored values pass through floating point). */
 function sameValue(a, b) {
@@ -326852,17 +327802,9 @@ async function watchSpend(env, options = {}, deps = {}) {
 			grain: "hour"
 		}), ...storedRecent] : storedRecent;
 		const before = usageByInstall([], stored);
-		let unread = [];
-		try {
-			await addAccountResources(api, apps, plan);
-		} catch (error) {
-			unread = [
-				"durableObjects",
-				"containers",
-				"alarms"
-			];
-			console.warn("spend watcher: Durable Object namespaces not listed", { error: message$2(error) });
-		}
+		const notListed = await addAccountResources(api, apps, plan);
+		const unread = notListed?.unread ?? [];
+		if (notListed !== null) console.warn(`spend watcher: ${notListed.what} not listed`, { error: message$2(notListed.error) });
 		const targets = apps.map((a) => {
 			const from = froms.get(a.installId) ?? hourNow;
 			return {
@@ -327116,6 +328058,7 @@ init_handoff_proof();
 init_custom_domains_server();
 init_step_log();
 init_steps();
+init_address_answer();
 init_manager_address_server();
 init_manager_identity();
 init_move_address_lines();
@@ -327130,7 +328073,12 @@ init_move_address_lines();
 *    manager installed from the browser its handoff proof). A new domain's
 *    certificate commonly takes one to several minutes, so the job probes
 *    with a growing wait between probes (`step.sleep`) for up to 15 minutes,
-*    and logs a line about once a minute while it waits.
+*    and logs a line about once a minute while it waits. When the last answer
+*    then still says the certificate or the address is on its way (no
+*    connection, Cloudflare's 525 or 526, or a page Cloudflare shows while it
+*    attaches a hostname), it keeps probing every 5 minutes, up to an hour in
+*    all; any other answer (Access asks for a sign-in, something else
+*    answers) would not change by waiting, and ends the wait at 15 minutes.
 * 2. Moving Cloudflare Access (when it is on): checked again, since the
 *    token or the applications may have changed during the wait.
 * 3. Switching the address: the rows, Access, the passkeys and the
@@ -327141,12 +328089,19 @@ init_move_address_lines();
 * detaching it would not bring back DNS records it replaced, and the admin
 * starts the move again from the Domains settings, which uses it.
 *
-* Subrequests, all in this job's invocation (no sleep reaches the 5 minutes
-* that start a fresh one): at most 24 probes, 1 Access check, up to 4 Access
-* updates and 1 workers.dev subdomain read in the switch, up to 2 calls to
-* detach, and the notification call: 33 fetches. D1: the start, a log write
-* at most once a minute of the wait (16), the switch, the end. D1 binding
-* calls did not count toward the limit when it was measured.
+* Subrequests: in the first 15 minutes no sleep reaches the 5 minutes that
+* start a fresh invocation, so they share one: at most 24 probes, then (when
+* the address answers then) 1 Access check, up to 4 Access updates and 1
+* workers.dev subdomain read in the switch, up to 2 calls to detach, and the
+* notification call: 33 fetches. Each 5-minute sleep of the longer wait
+* starts a fresh invocation, where the job replays what it did without a
+* request and makes one probe, or that probe and the rest. D1: the start, a
+* log write at most once a minute of the wait, the switch, the end. D1
+* binding calls did not count toward the limit when it was measured.
+*
+* The switch takes the address lock. A request the browser cancelled can
+* leave the lock for its 5 minutes, so the switch retries for longer than
+* that before it gives up.
 */
 var moveAddressJobParams = object$1({
 	kind: literal("move_address"),
@@ -327193,14 +328148,21 @@ function scheduledMs(attempt) {
 	for (let a = 1; a < attempt; a++) total += moveProbeDelaySeconds(a) * 1e3;
 	return total;
 }
+/** Between probes once the first 15 minutes have passed: a sleep this long starts a fresh invocation. */
+var LONG_DELAY_SECONDS = 300;
 /**
 * The wait before the next probe, or null when it would pass the 15
-* minutes. `elapsedMs` (since the first probe) never counts less than the
-* waits already scheduled, so the wait also ends when the clock stands still.
+* minutes, or with `stillComing` (the last answer says the certificate or
+* the address is on its way) the hour. `elapsedMs` (since the first probe)
+* never counts less than the waits already scheduled, so the wait also ends
+* when the clock stands still.
 */
-function nextProbeDelaySeconds(attempt, elapsedMs) {
+function nextProbeDelaySeconds(attempt, elapsedMs, stillComing = false) {
 	const delay = moveProbeDelaySeconds(attempt);
-	return Math.max(elapsedMs, scheduledMs(attempt)) + delay * 1e3 > 9e5 ? null : delay;
+	const elapsed = Math.max(elapsedMs, scheduledMs(attempt));
+	if (elapsed + delay * 1e3 <= 9e5) return delay;
+	if (!stillComing) return null;
+	return elapsed + LONG_DELAY_SECONDS * 1e3 > 36e5 ? null : LONG_DELAY_SECONDS;
 }
 /** A "not answering yet" line at most this often. */
 var LOG_EVERY_MS = 6e4;
@@ -327209,9 +328171,31 @@ var PROBE_STEP = { retries: {
 	limit: 1,
 	delay: "2 seconds"
 } };
+/**
+* The switch: 30 s, 1, 2 and 4 minutes between tries, 7.5 minutes in all,
+* longer than the address lock a cancelled request may leave behind.
+*/
+var SWITCH_STEP = { retries: {
+	limit: 4,
+	delay: "30 seconds",
+	backoff: "exponential"
+} };
+/**
+* The minutes a wait that gave up reports: the 15 minutes, or for the longer
+* wait the time it really took (the clock, or the sleeps when the clock says
+* less), since an answer that stops looking like a certificate on its way
+* ends it before the hour.
+*/
+function minutesWaited(longWait, elapsedMs, sleptMs) {
+	if (!longWait) return 15;
+	const minutes = Math.round(Math.max(elapsedMs, sleptMs) / 6e4);
+	return Math.min(Math.max(minutes, 15), 60);
+}
 async function waitForAddress(steps, step, target) {
 	let firstAt = null;
 	let loggedAt = null;
+	let longWait = false;
+	let sleptMs = 0;
 	for (let attempt = 1;; attempt++) {
 		const probed = await steps.run(`${MOVE_STEPS.wait} (check ${attempt})`, async ({ log, fetch }) => {
 			const at = steps.now();
@@ -327227,6 +328211,7 @@ async function waitForAddress(steps, step, target) {
 			}
 			const due = loggedAt !== null && at - loggedAt >= LOG_EVERY_MS;
 			if (due) log.info(MOVE_LINES.notYet(last));
+			if (!longWait && firstAt !== null && nextProbeDelaySeconds(attempt, at - firstAt) === null && nextProbeDelaySeconds(attempt, at - firstAt, answerStillComing(last)) !== null) log.info(MOVE_LINES.longWait());
 			return {
 				at,
 				last,
@@ -327236,11 +328221,15 @@ async function waitForAddress(steps, step, target) {
 		firstAt ??= probed.at;
 		if (probed.logged) loggedAt = probed.at;
 		if (probed.last === null) return { ok: true };
-		const delay = nextProbeDelaySeconds(attempt, probed.at - firstAt);
+		const stillComing = answerStillComing(probed.last);
+		const delay = nextProbeDelaySeconds(attempt, probed.at - firstAt, stillComing);
 		if (delay === null) return {
 			ok: false,
-			last: probed.last
+			last: probed.last,
+			minutes: minutesWaited(longWait, probed.at - firstAt, sleptMs)
 		};
+		if (delay === LONG_DELAY_SECONDS) longWait = true;
+		sleptMs += delay * 1e3;
 		await step.sleep(`${MOVE_STEPS.wait} (wait ${attempt})`, `${delay} seconds`);
 	}
 }
@@ -327258,11 +328247,7 @@ async function runMoveAddress(ctx) {
 	let switched = false;
 	let reason;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const settings = await readSettings(orm, [SETTING.accountId, SETTING.workerName]);
 			if (!settings.account_id) throw new JobError("the Cloudflare account is not known yet");
 			if (!settings.worker_name) throw new JobError("Appflare does not know its own Worker yet");
@@ -327273,7 +328258,8 @@ async function runMoveAddress(ctx) {
 				workerName: settings.worker_name,
 				replacedRecords: await readAttachedBy(env.DB, hostname) === "appflare-replaced-records"
 			};
-		});
+		}, { endedLine: MOVE_LINES.alreadyEnded() });
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		replacedRecords = started.replacedRecords;
 		const waited = await waitForAddress(steps, step, {
@@ -327281,7 +328267,10 @@ async function runMoveAddress(ctx) {
 			version: params.version,
 			handoffHash: handoffHashOf(env.APPFLARE_HANDOFF)
 		});
-		if (!waited.ok) reason = MOVE_FAILURES.neverAnswered(hostname, waited.last, replacedRecords);
+		if (!waited.ok) reason = MOVE_FAILURES.neverAnswered(hostname, waited.last, replacedRecords, {
+			minutes: waited.minutes,
+			stillComing: answerStillComing(waited.last)
+		});
 		else {
 			await run(MOVE_STEPS.access, async ({ log, cf }) => {
 				const access = await asJobError(() => checkAccessMove({
@@ -327306,7 +328295,7 @@ async function runMoveAddress(ctx) {
 				if (done.accessMoved) log.info(MOVE_LINES.accessMoved(hostname));
 				log.info(MOVE_LINES.switched(hostname, done.from));
 				return { from: done.from };
-			});
+			}, SWITCH_STEP);
 			switched = true;
 			const left = params.from;
 			if (left !== null && left.hostname !== hostname) await run(MOVE_STEPS.detach, async ({ log, cf }) => {
@@ -327494,7 +328483,9 @@ init_worker_deleted();
 * 6. Turn its `workers.dev` URL and previews off.
 * 7. Read the Durable Object namespace of each container class.
 * 8. Each container application: create it, or patch it and roll it out to
-*    the release's image.
+*    the release's image. One by that name backing a Durable Object
+*    namespace that no longer exists (an earlier sandbox Worker's) is
+*    deleted and created again; one backing another Worker's is refused.
 * 9. Wait until the applications are ready for builds (job units poll them).
 * 10. Connect the manager (its `SANDBOX` binding, in place of one to a
 *     deleted Worker if an earlier disable left it), unless it already is,
@@ -327558,11 +328549,7 @@ async function runSandboxEnable(ctx) {
 		...releaseSecret === null ? {} : { tokenSecret: releaseSecret }
 	});
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const settings = await readSettings(orm, [SETTING.accountId, SETTING.workerName]);
 			if (!settings.account_id) throw new JobError("the Cloudflare account is not known yet");
 			if (!settings.worker_name) throw new JobError("Appflare does not know its own Worker yet");
@@ -327576,6 +328563,7 @@ async function runSandboxEnable(ctx) {
 				releaseTokenSecret: await releaseTokenSecret(env)
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		releaseSecret = started.releaseTokenSecret ?? null;
 		await run("check account", async ({ log, cf }) => {
@@ -327695,7 +328683,19 @@ async function runSandboxEnable(ctx) {
 				} catch (error) {
 					if (!isNotFound$3(error)) throw error;
 				}
-				const change = containerChange(container, version, namespaceId, logs, existing, active);
+				let change = containerChange(container, version, namespaceId, logs, existing, active);
+				if (change.kind === "conflict" && existing !== null) {
+					const read = await readNamespaceState(api, change.boundTo);
+					if (read.state === "exists") throw new JobError(change.message);
+					if (read.state === "unknown") throw new Error(`Cloudflare did not confirm that the Durable Object namespace ${change.boundTo} of the container application ${container.name} is gone: ${read.answer}`);
+					try {
+						await api.containers.deleteApplication(existing.id);
+					} catch (error) {
+						if (!isNotFound$3(error)) throw error;
+					}
+					log.info(`Deleted the container application ${container.name}: it backed a Durable Object namespace that no longer exists (${change.boundTo}), left behind by an earlier sandbox Worker.`);
+					change = containerChange(container, version, namespaceId, logs, null);
+				}
 				const base = {
 					name: container.name,
 					maxInstances: container.max_instances
@@ -327819,6 +328819,7 @@ init_result();
 init_build_version();
 init_blockers();
 init_connect_server();
+init_container_apps();
 init_deploy_plan();
 init_preflight();
 init_worker_deleted();
@@ -327831,16 +328832,22 @@ init_worker_deleted();
 * too). Each removal first checks the thing is still there, so a retried or
 * repeated run converges.
 *
-* 1. Delete the sandbox Worker with `?force=true`: Cloudflare refuses a
+* 1. Find the sandbox Worker's container applications, while its Durable
+*    Object namespaces still say which they are (./container-apps.ts): every
+*    one of its classes, whichever release made them, and any by its prefix
+*    an earlier sandbox Worker left behind, once Cloudflare reports its
+*    namespace gone. One by that prefix not shown to be its is left, with a
+*    warning saying why.
+* 2. Delete the sandbox Worker with `?force=true`: Cloudflare refuses a
 *    plain delete (code 10142) while any version of another Worker binds it,
 *    and the manager's serving version still does. Its Durable Object
 *    namespaces go with it, and so do its secrets: the records of the
 *    GitHub access tokens it held are deleted next. The same step records
 *    the binding as pointing at a deleted Worker (./worker-deleted.ts), so
 *    pages read sandbox builds as off from then on.
-* 2. Delete the container applications, which outlive the Worker.
-* 3. Empty the build bucket, a page per job unit, and delete it.
-* 4. Disconnect the manager: a new version of its Worker without `SANDBOX`,
+* 3. Delete those container applications, which outlive the Worker.
+* 4. Empty the build bucket, a page per job unit, and delete it.
+* 5. Disconnect the manager: a new version of its Worker without `SANDBOX`,
 *    checked on its preview, then deployed; the job is recorded as done in
 *    the same step. By then Cloudflare reports that binding with no service
 *    name (`service_deleted`), as it does every binding to a deleted Worker,
@@ -327872,11 +328879,7 @@ async function runSandboxDisable(ctx) {
 	const steps = createJobSteps(ctx, params.jobId);
 	const { run } = steps;
 	try {
-		const started = await run("start", async ({ log, orm, cf }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm, cf }) => {
 			const settings = await readSettings(orm, [SETTING.accountId, SETTING.workerName]);
 			if (!settings.account_id) throw new JobError("the Cloudflare account is not known yet");
 			if (!settings.worker_name) throw new JobError("Appflare does not know its own Worker yet");
@@ -327897,7 +328900,26 @@ async function runSandboxDisable(ctx) {
 				workerName: settings.worker_name
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
+		const containers = await run("find container applications", async ({ log, cf }) => {
+			try {
+				const found = await findSandboxContainerApps(cf());
+				log.info(found.apps.length === 0 ? "There are no container applications of the sandbox Worker." : `Container applications of the sandbox Worker: ${found.apps.map((a) => a.name).join(", ")}.`);
+				for (const app of found.left) log.warn(`Leaving the container application ${app.name} as it is: ${app.reason}. If it is Appflare's, delete it in the Cloudflare dashboard under Workers > Containers.`);
+				return { apps: found.apps.map((a) => ({
+					id: a.id,
+					name: a.name
+				})) };
+			} catch (error) {
+				if (error instanceof CloudflareApiError && error.status === 403) throw new JobError(`${NO_CONTAINERS_PERMISSION_REASON} Nothing was deleted.`);
+				if (error instanceof CloudflareApiError && error.status === 401) {
+					log.warn("Cloudflare refuses Containers on this account now, so the sandbox Worker's container applications could not be checked. If any is still listed under Workers > Containers in the dashboard, delete it there.");
+					return { apps: [] };
+				}
+				throw error;
+			}
+		});
 		await run(`delete Worker ${SANDBOX_WORKER_NAME}`, async ({ log, cf, orm }) => {
 			const api = cf();
 			if (!(await api.workers.listScripts()).some((s) => s.id === "appflare-sandbox")) {
@@ -327921,29 +328943,14 @@ async function runSandboxDisable(ctx) {
 			if (rows.length > 0) log.info(`Removed ${rows.length} GitHub access token(s): they were kept on the sandbox Worker, which is gone. Add them again after enabling sandbox builds.`);
 			return {};
 		});
-		for (const container of SANDBOX_CONTAINERS) await run(`delete container application ${container.name}`, async ({ log, cf }) => {
-			const api = cf();
-			let found;
+		for (const app of containers.apps) await run(`delete container application ${app.name} (${app.id})`, async ({ log, cf }) => {
 			try {
-				found = (await api.containers.listApplications({ name: container.name })).filter((a) => a.name === container.name);
-			} catch (error) {
-				if (error instanceof CloudflareApiError && error.status === 403) throw new JobError(NO_CONTAINERS_PERMISSION_REASON);
-				if (error instanceof CloudflareApiError && error.status === 401) {
-					log.warn(`Cloudflare refuses Containers on this account now, so ${container.name} could not be checked. If it is still listed under Workers > Containers in the dashboard, delete it there.`);
-					return {};
-				}
-				throw error;
-			}
-			if (found.length === 0) {
-				log.info(`There is no container application ${container.name}.`);
-				return {};
-			}
-			for (const app of found) try {
-				await api.containers.deleteApplication(app.id);
+				await cf().containers.deleteApplication(app.id);
+				log.info(`Deleted the container application ${app.name}.`);
 			} catch (error) {
 				if (!isNotFound$3(error)) throw error;
+				log.info(`The container application ${app.name} was already gone.`);
 			}
-			log.info(`Deleted the container application ${container.name}.`);
 			return {};
 		});
 		const pageLimit = 20;
@@ -328934,6 +329941,7 @@ init_drizzle_orm();
 init_zod();
 init_placeholder_values_server();
 init_capabilities();
+init_account_limits$2();
 init_catalogs_server();
 init_cron_triggers$1();
 init_requirements();
@@ -328948,6 +329956,7 @@ init_post_install();
 init_source_review();
 init_workers_dev();
 init_entry_workers();
+init_account_limits$1();
 init_artifact_source();
 init_bindings();
 init_cleanup_wait();
@@ -328960,6 +329969,7 @@ init_phases$2();
 init_pipelines();
 init_queue_consumers$1();
 init_r2_enablement();
+init_remove_failed();
 init_workflows();
 init_sandbox_enable_wait();
 init_jobs();
@@ -328967,6 +329977,7 @@ init_phases$1();
 init_step_log();
 init_steps();
 init_result();
+init_upload_retry();
 init_plan$3();
 init_units$1();
 /**
@@ -329103,15 +330114,11 @@ async function runInstall(ctx) {
 	/** Resource names recorded before their create, resolved if the job fails. */
 	const reserved = [];
 	try {
-		await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		if (await steps.start(async ({ log }) => {
 			log.info(`Installing ${appSlugLabel(params.slug)} ${params.version} as Worker "${params.workerName}".`);
-			if (params.cleanupJob !== void 0) log.info(CLEANUP_WAIT_NOTE);
+			if (params.cleanupJob !== void 0) log.info("This replaces an install that did not finish. What it left in the account is removed first; its progress follows.");
 			return {};
-		});
+		}) === null) return;
 		if (params.cleanupJob !== void 0) await awaitCleanupPhase(steps, step, params.cleanupJob);
 		if (params.sandboxEnableJob !== void 0) await awaitSandboxEnabledPhase(steps, step, env, params.sandboxEnableJob);
 		steps.current = "catalog keys";
@@ -329245,12 +330252,21 @@ async function runInstall(ctx) {
 			log.info("R2 is enabled on this account.");
 			return {};
 		});
+		const freeLimits = freeLimitsApply({
+			paid: preflight.accountPaid,
+			knownFree: preflight.accountFree,
+			paidConfirmed: params.paidConfirmed
+		});
 		const crons = [...new Set(primaryManifest.worker.crons)];
 		await checkCronLimitPhase(steps, {
 			workerName: params.workerName,
 			wanted: workers.reduce((n, w) => n + cronTriggerCount([...new Set(w.manifest.worker.crons)]), 0),
-			paid: params.paidConfirmed || preflight.accountPaid,
+			paid: !freeLimits,
 			subject: "this app"
+		});
+		await checkAccountLimitsPhase(steps, {
+			wanted: limitedCreates(toCreate),
+			freeLimits
 		});
 		if (streams.length > 0) await checkPipelinesPhase(steps, { accountPaid: preflight.accountPaid });
 		const emailRouting = manifest.catalog.install.emailRouting;
@@ -329382,7 +330398,8 @@ async function runInstall(ctx) {
 					workerName: params.workerName,
 					modules: primaryManifest.worker.modules,
 					metadata,
-					target: "script"
+					target: "script",
+					...assetFilesOf(primaryManifest.assets.files, assetsJwt)
 				}), log);
 				log.info(`Uploaded Worker "${params.workerName}" (${result.modules} module(s)).`, {
 					versionId: result.versionId,
@@ -329501,7 +330518,7 @@ async function runInstall(ctx) {
 			}
 		});
 		if (crons.length > 0) await run("set cron triggers", async ({ log, cf, orm }) => {
-			await putSchedulesChecked(cf(), params.workerName, crons, `The Worker "${params.workerName}" is uploaded without them; uninstall this install to remove it.`);
+			await putSchedulesChecked(cf(), params.workerName, crons, CRON_REFUSED_UNDO, CRON_REFUSED_NEXT);
 			for (const cron of crons) await recordResource$1(orm, {
 				kind: "cron",
 				key: cron,
@@ -329580,6 +330597,7 @@ async function runInstall(ctx) {
 		const reason = `${steps.current}: ${errorMessage(error)}`;
 		if (uncovered.length > 0) await keepWorkersUnreachablePhase(steps, uncovered);
 		const nameOnly = await resolveReservedNamesPhase(steps, reserved);
+		const undo = errorMessage(error).includes(CRON_REFUSED_UNDO);
 		await step.do("mark install failed", async () => {
 			const orm = createDb(db);
 			const at = new Date(now());
@@ -329594,10 +330612,15 @@ async function runInstall(ctx) {
 			}).where(eq(installs.id, params.installId));
 			const log = new StepLog(now);
 			if (nameOnly.length > 0) log.error(nameOnlyNote(nameOnly));
-			log.error(`Install failed at "${steps.current}". Resources created so far stay recorded.`);
+			log.error(undo ? `Install failed at "${steps.current}". What it created is removed next.` : `Install failed at "${steps.current}". Resources created so far stay recorded.`);
 			await log.flush(db, params.jobId);
 			return {};
 		});
+		if (undo) await removeFailedInstallPhase({
+			step,
+			env,
+			params
+		}, now);
 		throw new NonRetryableError(reason);
 	}
 }
@@ -329740,11 +330763,7 @@ async function runPause(ctx) {
 	let alreadyPaused = false;
 	let finished = null;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select({
 				status: installs.status,
 				workerName: installs.worker_name,
@@ -329791,6 +330810,7 @@ async function runPause(ctx) {
 				recorded: recordedOf(pause)
 			};
 		});
+		if (started === null) return;
 		if (started.refused !== null) {
 			alreadyPaused = true;
 			throw new JobError(started.refused);
@@ -329843,6 +330863,7 @@ async function runPause(ctx) {
 				facts: read.facts
 			});
 		}
+		if (reads.length === 0) throw new JobError(workersGoneMessage(targets.workers, "pause"));
 		const standIns = {};
 		const perUploadStep = standInsPerStep(accountPaid);
 		for (let at = 0; at < reads.length; at += perUploadStep) {
@@ -330129,11 +331150,7 @@ async function runSelfDeployingReconfigure(ctx, params) {
 	/** Workers Logs before the installer ran: put back after it, also when the job fails. */
 	let logsBefore = null;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select().from(installs).where(eq(installs.id, params.installId)).limit(1);
 			if (install === void 0) throw new JobError("the install no longer exists");
 			if (install.status !== "updating") throw new JobError(`the install is ${install.status}, not being changed`);
@@ -330158,6 +331175,7 @@ async function runSelfDeployingReconfigure(ctx, params) {
 				recorded
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		const catalog = recordedCatalog(started.catalogText);
 		if (catalog === null) {
@@ -330490,6 +331508,7 @@ init_accepted_paths_server();
 init_placeholder_values_server();
 init_stored_access_server();
 init_capabilities();
+init_account_limits$2();
 init_catalogs_server();
 init_cron_triggers$1();
 init_merged_server();
@@ -330507,6 +331526,7 @@ init_source_review();
 init_wildcard_domain_input();
 init_workers_dev();
 init_entry_workers();
+init_account_limits$1();
 init_artifact_source();
 init_cron_limit();
 init_entry_worker_phases();
@@ -330526,6 +331546,7 @@ init_jobs();
 init_step_log();
 init_steps();
 init_result();
+init_upload_retry();
 init_email_routing();
 init_plan$3();
 /**
@@ -330718,11 +331739,7 @@ async function runUpdate(ctx) {
 	*/
 	let secretsUndo = null;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const begun = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select().from(installs).where(eq(installs.id, params.installId)).limit(1);
 			if (install === void 0) throw new JobError("the install no longer exists");
 			if (install.status !== "updating") throw new JobError(`the install is ${install.status}, not updating`);
@@ -330766,9 +331783,11 @@ async function runUpdate(ctx) {
 				name: r.name,
 				cfId: r.cf_id
 			}));
+			const plan = resolveAccountPlan(settings.account_plan, parseStoredCapabilities(settings.account_capabilities));
 			return {
 				accountId: settings.account_id,
-				accountPaid: resolveAccountPlan(settings.account_plan, parseStoredCapabilities(settings.account_capabilities)).plan === "paid",
+				accountPaid: plan.plan === "paid",
+				accountFree: plan.plan === "free" && plan.source !== "default",
 				slug: install.app_slug,
 				catalogId: install.catalog_id,
 				workerName: install.worker_name,
@@ -330815,6 +331834,8 @@ async function runUpdate(ctx) {
 				scheduledWorkflows: scheduledWorkflowsOf(install.manifest_json, install.worker_name, Object.fromEntries(rows.flatMap((r) => r.kind === "workflow" && r.binding !== null ? [[r.binding, r.name]] : [])))
 			};
 		});
+		if (begun === null) return;
+		const started = begun;
 		steps.setAccountId(started.accountId);
 		const { workerName, workersDev } = started;
 		steps.current = "catalog keys";
@@ -330942,8 +331963,20 @@ async function runUpdate(ctx) {
 		if (wantedCrons > recordedCrons) await checkCronLimitPhase(steps, {
 			workerName,
 			wanted: wantedCrons,
-			paid: manifest.catalog.plan === "paid" || params.paidConfirmed === true || started.accountPaid,
+			paid: manifest.catalog.plan === "paid" || !freeLimitsApply({
+				paid: started.accountPaid,
+				knownFree: started.accountFree,
+				paidConfirmed: params.paidConfirmed === true
+			}),
 			subject: "this version"
+		});
+		await checkAccountLimitsPhase(steps, {
+			wanted: limitedCreates([...toCreate, ...replacingDatabases.map(() => ({ kind: "hyperdrive" }))]),
+			freeLimits: manifest.catalog.plan !== "paid" && freeLimitsApply({
+				paid: started.accountPaid,
+				knownFree: started.accountFree,
+				paidConfirmed: params.paidConfirmed === true
+			})
 		});
 		if (newStreams.length > 0) await checkPipelinesPhase(steps, { accountPaid: started.accountPaid });
 		const snapshot = await takeSnapshotPhase(steps, {
@@ -331047,7 +332080,8 @@ async function runUpdate(ctx) {
 				workerName,
 				modules: primaryManifest.worker.modules,
 				metadata,
-				target
+				target,
+				...assetFilesOf(primaryManifest.assets.files, assetsJwt)
 			}), log);
 		}
 		const bindingList = (metadata) => (metadata.bindings ?? []).map((b) => `${b.type} ${b.name}`);
@@ -331556,6 +332590,7 @@ init_secret_keys();
 init_step_log();
 init_steps();
 init_result();
+init_upload_retry();
 init_email_routing();
 init_plan$3();
 /**
@@ -331779,11 +332814,7 @@ async function runReconfigure(ctx) {
 	/** The version each changed other Worker served when the snapshot was taken. */
 	let snapshotOthers = {};
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select().from(installs).where(eq(installs.id, params.installId)).limit(1);
 			if (install === void 0) throw new JobError("the install no longer exists");
 			if (install.status !== "updating") throw new JobError(`the install is ${install.status}, not being changed`);
@@ -331835,6 +332866,7 @@ async function runReconfigure(ctx) {
 				}))
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		const { workerName, workersDev } = started;
 		steps.current = "load recorded manifest";
@@ -332119,7 +333151,8 @@ async function runReconfigure(ctx) {
 					workerName,
 					modules: primaryManifest.worker.modules,
 					metadata,
-					target: "version"
+					target: "version",
+					...assetFilesOf(primaryManifest.assets.files, assetsJwt)
 				}), log);
 				if (result.versionId === null) throw new JobError("Cloudflare did not report the id of the uploaded version");
 				log.info(`Uploaded version ${result.versionId} with the new settings (${result.modules} module(s)); it serves no traffic yet.`, {
@@ -332388,11 +333421,7 @@ async function runResume(ctx) {
 	let pauseId = null;
 	let notice = null;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select({ status: installs.status }).from(installs).where(eq(installs.id, params.installId)).limit(1);
 			if (install === void 0) throw new JobError("the install no longer exists");
 			if (install.status !== "installed") throw new JobError(`only an installed app can be resumed; this one is ${install.status}`);
@@ -332418,10 +333447,23 @@ async function runResume(ctx) {
 				recorded
 			};
 		});
+		if (started === null) return;
 		pauseId = started.pauseId;
 		steps.setAccountId(started.accountId);
 		if (!started.accountPaid) steps.spreadOverInvocations();
-		await restorePhases(steps, started.recorded, { perStep: instancesPerStep(started.accountPaid) });
+		const read = {};
+		for (const [script, versionId] of Object.entries(started.recorded.workerVersions)) read[script] = await readRecordedWorker(steps, script, versionId);
+		const workers = Object.keys(started.recorded.workerVersions);
+		if (workers.length > 0) await run("check the app's Workers", async ({ log }) => {
+			const gone = workers.filter((script) => read[script] === "gone");
+			if (gone.length === workers.length) throw new JobError(workersGoneMessage(gone, "resume"));
+			if (gone.length > 0) log.warn(`${gone.map((w) => `"${w}"`).join(", ")} ${gone.length === 1 ? "is" : "are"} gone from the account; the app's other Workers run again.`);
+			return {};
+		});
+		await restorePhases(steps, started.recorded, {
+			perStep: instancesPerStep(started.accountPaid),
+			read
+		});
 		const finished = await run("finish", async ({ log, orm }) => {
 			const at = new Date(now());
 			let capSetAsideUntil = null;
@@ -332871,11 +333913,7 @@ async function runRollback(ctx) {
 		await orm.update(jobs).set({ worker_version_id: snapshot.worker_version_id }).where(eq(jobs.id, params.jobId));
 	}
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			const [install] = await orm.select().from(installs).where(eq(installs.id, params.installId)).limit(1);
 			if (install === void 0) throw new JobError("the install no longer exists");
 			if (install.status !== "updating") throw new JobError(`the install is ${install.status}, not being rolled back`);
@@ -333042,6 +334080,7 @@ async function runRollback(ctx) {
 				})()
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		const { workerName } = started;
 		if ((started.otherWorkers ?? []).length > 0 && started.accountPaid !== true) steps.spreadOverInvocations();
@@ -333353,6 +334392,7 @@ init_record();
 init_step_log();
 init_steps();
 init_result();
+init_upload_retry();
 init_plan$3();
 /**
 * The `self_update` job: moves the manager itself to a newer release, the
@@ -333434,11 +334474,7 @@ async function runSelfUpdate(ctx) {
 	/** Set once the new version exists, for the failure report. */
 	let uploadedVersionId = null;
 	try {
-		const started = await run("start", async ({ log, orm }) => {
-			await orm.update(jobs).set({
-				status: "running",
-				started_at: new Date(now())
-			}).where(eq(jobs.id, params.jobId));
+		const started = await steps.start(async ({ log, orm }) => {
 			if (runningVersion(env) !== params.fromVersion) throw new JobError(`Appflare ${runningVersion(env) ?? "(unknown version)"} is running, not ${params.fromVersion} as when this update was started`);
 			const settings = await readSettings(orm, [SETTING.accountId, SETTING.workerName]);
 			if (!settings.account_id) throw new JobError("the Cloudflare account is not known yet");
@@ -333451,6 +334487,7 @@ async function runSelfUpdate(ctx) {
 				releaseTokenSecret: await releaseTokenSecret(env)
 			};
 		});
+		if (started === null) return;
 		steps.setAccountId(started.accountId);
 		const { workerName } = started;
 		releaseSecret = started.releaseTokenSecret ?? null;
@@ -333565,7 +334602,8 @@ async function runSelfUpdate(ctx) {
 				workerName,
 				modules: manifest.worker.modules,
 				metadata,
-				target: "version"
+				target: "version",
+				...assetFilesOf(manifest.assets.files, assetsJwt)
 			}), log);
 			const versionId = result.versionId;
 			if (versionId === null) throw new JobError("Cloudflare did not report the id of the uploaded version");
@@ -333639,6 +334677,7 @@ init_scripts_cache_server();
 init_schema$4();
 init_invocation_budget();
 init_source_build();
+init_step_names();
 init_uninstall();
 /**
 * Every job payload carries `kind` and `jobId`; each kind's handler parses the
@@ -333672,7 +334711,7 @@ async function runJob(payload, step, env, handlers = JOB_HANDLERS, deps = {}) {
 	const budget = new InvocationBudget();
 	const ctx = {
 		params: parsed.data,
-		step,
+		step: withBoundedStepNames(step),
 		env: countedEnv(env, budget),
 		deps,
 		budget
