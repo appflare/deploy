@@ -20299,7 +20299,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/api/catalog/media/$digest"
 			],
 			preloads: [
-				"/assets/index-C_JufrBt.js",
+				"/assets/index-Bp6mGDw4.js",
 				"/assets/rolldown-runtime-hePW80VL.js",
 				"/assets/text-f1wxz183ckq7qtl7-DR2rnJ_v.js",
 				"/assets/preload-helper-ILokx1PP.js",
@@ -20336,7 +20336,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			scripts: [{ attrs: {
 				type: "module",
 				async: !0,
-				src: "/assets/index-C_JufrBt.js"
+				src: "/assets/index-Bp6mGDw4.js"
 			} }]
 		},
 		"/_app": {
@@ -20365,7 +20365,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/_app/install/github/$owner/$repo"
 			],
 			preloads: [
-				"/assets/_app-B6qQ0Q5v.js",
+				"/assets/_app-Buk4Lbl7.js",
 				"/assets/useLocation-yuGeqzEg.js",
 				"/assets/badge-dq8bx752b9dp7dst-DEMjLPt2.js",
 				"/assets/ArrowCircleUp.es-_-GHKsIl.js",
@@ -20380,16 +20380,16 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/Sparkle.es-BZADIY1T.js",
 				"/assets/Star.es-DOCdM_iI.js",
 				"/assets/Storefront.es-xg_wThEP.js",
-				"/assets/auth-layout-BKrofHMd.js",
+				"/assets/auth-layout-q3r6FZeF.js",
 				"/assets/layer-dialog-j5ywmzs46ccg6oqy-UMsT8bKE.js",
-				"/assets/settings-nav-BVu067MW.js",
+				"/assets/settings-nav-CwG4xmqv.js",
 				"/assets/live-job-IcpWxwLl.js",
 				"/assets/timestamp-C1b90rYk.js",
 				"/assets/display-name-B9G9KstV.js",
-				"/assets/status-dot-7G4Q6QsF.js",
+				"/assets/status-dot-BmPSAjnF.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/markdown-u3yWZwrS.js",
-				"/assets/use-color-mode-D08V-eV1.js",
+				"/assets/use-color-mode-CaOz8dHn.js",
 				"/assets/hash-target-Bo-28uEI.js",
 				"/assets/catalog-media-o9OKpGwu.js"
 			]
@@ -20398,11 +20398,11 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/forgot-password.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/forgot-password-iHpuTZqP.js",
+				"/assets/forgot-password-BbaURu-U.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/Key.es-DTwA2yWt.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
-				"/assets/auth-layout-BKrofHMd.js",
+				"/assets/auth-layout-q3r6FZeF.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/recovery-messages-Dw5lWgyP.js",
 				"/assets/password-input-kR_QNty2.js"
@@ -20412,9 +20412,9 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/login.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/login-DxJz9TOO.js",
+				"/assets/login-BjP7CJRi.js",
 				"/assets/Fingerprint.es-D9cJ9X_P.js",
-				"/assets/auth-layout-BKrofHMd.js",
+				"/assets/auth-layout-q3r6FZeF.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/sign-in-errors-Cic_IwWo.js",
 				"/assets/password-input-kR_QNty2.js"
@@ -20424,8 +20424,8 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/reset-password.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/reset-password-CH8wk5gp.js",
-				"/assets/auth-layout-BKrofHMd.js",
+				"/assets/reset-password-lgFnOD_A.js",
+				"/assets/auth-layout-q3r6FZeF.js",
 				"/assets/client-CabN1jrJ.js",
 				"/assets/recovery-messages-Dw5lWgyP.js",
 				"/assets/password-input-kR_QNty2.js"
@@ -20435,14 +20435,14 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/setup.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/setup-BK7g2omo.js",
+				"/assets/setup-B-Fc1CqR.js",
 				"/assets/wildcard-domain-input-DLO9cp5A.js",
 				"/assets/SignOut.es-BWAddG2H.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
-				"/assets/auth-layout-BKrofHMd.js",
+				"/assets/auth-layout-q3r6FZeF.js",
 				"/assets/radio-35dx7y6rjrezbjsp-CFBjQ_XQ.js",
 				"/assets/client-CabN1jrJ.js",
-				"/assets/schemas-BlVHyWDP.js",
+				"/assets/schemas-B1biaSLf.js",
 				"/assets/sign-in-errors-Cic_IwWo.js",
 				"/assets/password-input-kR_QNty2.js"
 			]
@@ -20451,24 +20451,24 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/index.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_app-DCK5fjx_.js",
+				"/assets/_app-BxKQuP_I.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
-				"/assets/job-started-DVO3SJqp.js",
+				"/assets/job-started-C8_PVd6o.js",
 				"/assets/Copy.es-Crz9-2Ku.js",
 				"/assets/Package.es-D_Lg86oN.js",
-				"/assets/pause-resume-buttons-DAb07ebh.js",
-				"/assets/docs-link-D3fCm43-.js",
+				"/assets/pause-resume-buttons-CFoY3Gyn.js",
+				"/assets/docs-link-Ct-7L3CN.js",
 				"/assets/page-header-Ch80HcZf.js",
 				"/assets/capability-rows-B9k-kyE-.js",
 				"/assets/section-vzNxDtx7.js",
-				"/assets/update-banner-D2Eyeifb.js",
+				"/assets/update-banner-CMrOi4B-.js",
 				"/assets/attention-format-rfE1If5b.js",
 				"/assets/attention-DFBlS6mh.js",
 				"/assets/attention-copy-BskeFIAe.js",
 				"/assets/format-C0jomU3t.js",
 				"/assets/connection-view-Cp41gZZo.js",
-				"/assets/use-optimistic-dismiss-DtIb6-4P.js",
+				"/assets/use-optimistic-dismiss-DCtQ-wQ3.js",
 				"/assets/installCanvasRenderer-B9zg246J.js"
 			]
 		},
@@ -20476,24 +20476,24 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/apps/$installId.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_installId-hG-9YqPV.js",
+				"/assets/_installId-C13dIcgo.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
-				"/assets/job-started-DVO3SJqp.js",
-				"/assets/cron-triggers-field-C1UOkvSg.js",
-				"/assets/unusual-factors-0gUlvbfm.js",
-				"/assets/origin-badge-BEJAe_fX.js",
+				"/assets/job-started-C8_PVd6o.js",
+				"/assets/cron-triggers-field-BYAxYwp-.js",
+				"/assets/unusual-factors-CoF0JSwE.js",
+				"/assets/origin-badge-CSvVF3sR.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
 				"/assets/Globe.es-BvR9bl_4.js",
 				"/assets/Key.es-DTwA2yWt.js",
 				"/assets/Trash.es-DPiMwAX3.js",
 				"/assets/Package.es-D_Lg86oN.js",
-				"/assets/pause-resume-buttons-DAb07ebh.js",
+				"/assets/pause-resume-buttons-CFoY3Gyn.js",
 				"/assets/wildcard-domain-input-DLO9cp5A.js",
 				"/assets/Plus.es-BX4ElIRL.js",
 				"/assets/cost-Rc-HQZrq.js",
-				"/assets/docs-link-D3fCm43-.js",
+				"/assets/docs-link-Ct-7L3CN.js",
 				"/assets/input-group-fjr4r5ax0x78ppax-DxzpTj3e.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
 				"/assets/select-futox5zqr3r80y9a-CHjU_u73.js",
@@ -20507,13 +20507,13 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/zone-hostname-field-DT7iLkZF.js",
 				"/assets/section-vzNxDtx7.js",
 				"/assets/format-ClX3Gheg.js",
-				"/assets/update-banner-D2Eyeifb.js",
+				"/assets/update-banner-CMrOi4B-.js",
 				"/assets/auto-update-BKN5me7X.js",
 				"/assets/install-again-Qe2YMTyq.js",
 				"/assets/attention-format-rfE1If5b.js",
 				"/assets/attention-DFBlS6mh.js",
 				"/assets/description-list-CQ5EvSnJ.js",
-				"/assets/external-domains.functions-BLcyKN1L.js",
+				"/assets/external-domains.functions-WX2_j5ca.js",
 				"/assets/use-account-id-CHyE8_ap.js",
 				"/assets/attention-copy-BskeFIAe.js",
 				"/assets/status-badge-DXCmQkFu.js",
@@ -20524,18 +20524,18 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/catalog/$slug.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_slug-BvTtANVg.js",
-				"/assets/job-started-DVO3SJqp.js",
+				"/assets/_slug-DIzbtrhm.js",
+				"/assets/job-started-C8_PVd6o.js",
 				"/assets/BookOpen.es-Cqp5gDs2.js",
 				"/assets/CaretLeft.es-CBc2lQV3.js",
-				"/assets/cron-triggers-field-C1UOkvSg.js",
-				"/assets/install-form-CvkQSS2C.js",
+				"/assets/cron-triggers-field-BYAxYwp-.js",
+				"/assets/install-form-Dx0NR--4.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
 				"/assets/GithubLogo.es-1jiInLfn.js",
 				"/assets/Globe.es-BvR9bl_4.js",
 				"/assets/Package.es-D_Lg86oN.js",
 				"/assets/Plus.es-BX4ElIRL.js",
-				"/assets/docs-link-D3fCm43-.js",
+				"/assets/docs-link-Ct-7L3CN.js",
 				"/assets/sandbox-first-1-NnbQe5.js",
 				"/assets/source-build-fields-CKjHlQ6k.js",
 				"/assets/page-header-Ch80HcZf.js",
@@ -20551,17 +20551,17 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 		"/_app/install/$slug": {
 			filePath: "src/routes/_app/install/$slug.tsx",
 			children: void 0,
-			preloads: ["/assets/_slug-C8zt_5Cv.js", "/assets/install-link-problem-CalhGqyZ.js"]
+			preloads: ["/assets/_slug-QAaEKczg.js", "/assets/install-link-problem-CalhGqyZ.js"]
 		},
 		"/_app/jobs/$jobId": {
 			filePath: "src/routes/_app/jobs/$jobId.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/_jobId-BXHZWhyc.js",
+				"/assets/_jobId-DVDTyb_M.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
-				"/assets/docs-link-D3fCm43-.js",
+				"/assets/docs-link-Ct-7L3CN.js",
 				"/assets/clipboard-text-gd6s3n1bqse9zgt8-CM1fihD5.js",
 				"/assets/code-eu8kzwqnlhoyin24-CB-LY80h.js",
 				"/assets/responsive-table-CX1AfI2O.js",
@@ -20579,64 +20579,64 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/settings/account.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/account-DraY5ohf.js",
-				"/assets/settings-pages-QJOutQcj.js",
+				"/assets/account-BuuneJ-I.js",
+				"/assets/settings-pages-BgAklYoO.js",
 				"/assets/capability-rows-B9k-kyE-.js"
 			]
 		},
 		"/_app/settings/anonymous-report": {
 			filePath: "src/routes/_app/settings/anonymous-report.tsx",
 			children: void 0,
-			preloads: ["/assets/anonymous-report-BKin2OkC.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/anonymous-report-CbqGOk_O.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/settings/building": {
 			filePath: "src/routes/_app/settings/building.tsx",
 			children: void 0,
-			preloads: ["/assets/building-UXjniYe3.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/building-Ces7eGRw.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/settings/catalogs": {
 			filePath: "src/routes/_app/settings/catalogs.tsx",
 			children: void 0,
-			preloads: ["/assets/catalogs-iy6kYtzU.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/catalogs-BCss3NR8.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/settings/domains": {
 			filePath: "src/routes/_app/settings/domains.tsx",
 			children: void 0,
-			preloads: ["/assets/domains-Bmm8JkB3.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/domains-Cn2zQvtt.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/settings/notifications": {
 			filePath: "src/routes/_app/settings/notifications.tsx",
 			children: void 0,
-			preloads: ["/assets/notifications-U_QfGWqA.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/notifications-DwoE0aYf.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/settings/removed-apps": {
 			filePath: "src/routes/_app/settings/removed-apps.tsx",
 			children: void 0,
-			preloads: ["/assets/removed-apps-FPryP3Bn.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/removed-apps-BQs-yC8V.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/settings/updates": {
 			filePath: "src/routes/_app/settings/updates.tsx",
 			children: void 0,
-			preloads: ["/assets/updates-B8HsHyIL.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/updates-DXEOKpmK.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/settings/users": {
 			filePath: "src/routes/_app/settings/users.tsx",
 			children: void 0,
-			preloads: ["/assets/users-B0UEARTe.js", "/assets/settings-pages-QJOutQcj.js"]
+			preloads: ["/assets/users-D-9FP2sC.js", "/assets/settings-pages-BgAklYoO.js"]
 		},
 		"/_app/catalog/": {
 			filePath: "src/routes/_app/catalog/index.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/catalog-Cayj1dau.js",
-				"/assets/job-started-DVO3SJqp.js",
+				"/assets/catalog-1tYNu1yV.js",
+				"/assets/job-started-C8_PVd6o.js",
 				"/assets/ChartLine.es-B7CtLHYA.js",
 				"/assets/CaretLeft.es-CBc2lQV3.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/EyeSlash.es-Bw4_v-h9.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
 				"/assets/Plus.es-BX4ElIRL.js",
-				"/assets/docs-link-D3fCm43-.js",
+				"/assets/docs-link-Ct-7L3CN.js",
 				"/assets/ShieldCheck.es-B_yh70Mf.js",
 				"/assets/sandbox-first-1-NnbQe5.js",
 				"/assets/input-group-fjr4r5ax0x78ppax-DxzpTj3e.js",
@@ -20646,8 +20646,8 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/plan-Bh7KLF-g.js",
 				"/assets/popularity-BuOf--FF.js",
 				"/assets/format-ClX3Gheg.js",
-				"/assets/source-build-input-CtHeAVRU.js",
-				"/assets/use-optimistic-dismiss-DtIb6-4P.js",
+				"/assets/source-build-input-DgSkb859.js",
+				"/assets/use-optimistic-dismiss-DCtQ-wQ3.js",
 				"/assets/tokens-BzphahY9.js"
 			]
 		},
@@ -20655,7 +20655,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/jobs/index.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/jobs-p--y7YST.js",
+				"/assets/jobs-kuIVGyET.js",
 				"/assets/responsive-table-CX1AfI2O.js",
 				"/assets/page-header-Ch80HcZf.js",
 				"/assets/format-ClX3Gheg.js",
@@ -20667,22 +20667,22 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 			filePath: "src/routes/_app/catalog/source.$buildId.tsx",
 			children: void 0,
 			preloads: [
-				"/assets/source._buildId-CyLuHNCa.js",
+				"/assets/source._buildId-DO4yws4p.js",
 				"/assets/field-label-eKPIEJqf.js",
 				"/assets/switch-cqsvolm7h69z7vgg-BGSjttNB.js",
-				"/assets/job-started-DVO3SJqp.js",
+				"/assets/job-started-C8_PVd6o.js",
 				"/assets/ChartLine.es-B7CtLHYA.js",
-				"/assets/cron-triggers-field-C1UOkvSg.js",
+				"/assets/cron-triggers-field-BYAxYwp-.js",
 				"/assets/focus-after-dialog-PDAIbloW.js",
-				"/assets/origin-badge-BEJAe_fX.js",
-				"/assets/install-form-CvkQSS2C.js",
+				"/assets/origin-badge-CSvVF3sR.js",
+				"/assets/install-form-Dx0NR--4.js",
 				"/assets/EnvelopeSimple.es-zXaqv0_y.js",
 				"/assets/GitBranch.es-fSkj_scO.js",
 				"/assets/Globe.es-BvR9bl_4.js",
 				"/assets/Key.es-DTwA2yWt.js",
 				"/assets/Trash.es-DPiMwAX3.js",
 				"/assets/wildcard-domain-input-DLO9cp5A.js",
-				"/assets/docs-link-D3fCm43-.js",
+				"/assets/docs-link-Ct-7L3CN.js",
 				"/assets/sandbox-first-1-NnbQe5.js",
 				"/assets/responsive-table-CX1AfI2O.js",
 				"/assets/source-build-fields-CKjHlQ6k.js",
@@ -20692,7 +20692,7 @@ var init__tanstack_start_manifest_v = __esmMin(() => {
 				"/assets/confirm-dialog-D3m9wK34.js",
 				"/assets/section-vzNxDtx7.js",
 				"/assets/format-ClX3Gheg.js",
-				"/assets/update-banner-D2Eyeifb.js",
+				"/assets/update-banner-CMrOi4B-.js",
 				"/assets/install-again-Qe2YMTyq.js",
 				"/assets/description-list-CQ5EvSnJ.js"
 			]
@@ -46488,7 +46488,7 @@ function runningVersion(env, build = BUILD_VERSION) {
 }
 var BUILD_VERSION;
 var init_build_version = __esmMin(() => {
-	BUILD_VERSION = "0.5.1";
+	BUILD_VERSION = "0.6.0";
 });
 //#endregion
 //#region src/jobs/install/health.ts
@@ -165146,7 +165146,7 @@ var init_uninstall_builds = __esmMin(() => {
 var name$1, version$2, type, scripts, dependencies$1, devDependencies, package_default;
 var init_package = __esmMin(() => {
 	name$1 = "@appflare/sandbox-worker";
-	version$2 = "0.1.7";
+	version$2 = "0.1.8";
 	type = "module";
 	scripts = {
 		"typecheck": "tsc --noEmit",
@@ -169031,6 +169031,7 @@ var init_source_build_input = __esmMin(() => {
 		object$1({
 			kind: literal("rebuild"),
 			installId: string$3().min(1).max(64),
+			ref: refInput,
 			costConfirmed: boolean$2()
 		})
 	]);
@@ -169522,7 +169523,7 @@ async function planBuild(deps, request, newId) {
 		origin: install.origin,
 		appSlug: install.origin === "source" ? installAppKey(install) : null,
 		repo,
-		ref: install.source_ref,
+		ref: refOf(request.ref, install.source_ref),
 		buildCommand: await lastBuildCommand(deps.db, install.id),
 		...baseline === void 0 ? {} : { baseline },
 		avoidVersions: await versionsInUse(deps.db, install.id, install.catalog_version, 15)
@@ -169544,7 +169545,7 @@ function parseManifest$1(text) {
 /**
 * Starts a build for review: of a repository an admin named, of a catalog
 * app from source at another commit, or of an install that came from a
-* repository, at its branch's newest commit ("Rebuild and update"). The
+* repository, at its current or a newly selected ref ("Rebuild and update"). The
 * ref is resolved first (so a missing branch, or a private repository no
 * GitHub access token can read, is refused before a container starts), and
 * the build is pinned to that commit, cloned with the token that read it.
@@ -302414,7 +302415,7 @@ var init_source_build_fields = __esmMin(() => {
 * The Overview section of an install whose code does not come from the catalog
 * (a repository, or a catalog app built from source): where it came from,
 * "Check for changes" (the newest commit of the branch or tag it follows),
-* and "Rebuild and update", which builds that commit for review; the review
+* and "Rebuild and update", which builds a selected ref for review; the review
 * then starts the ordinary update. Appflare never does either on its own.
 */
 function SourceChangesCard({ install, isAdmin }) {
@@ -302503,12 +302504,14 @@ function RebuildDialog({ install, target, disabled }) {
 	const jobStarted = useJobStarted();
 	const formId = (0, import_react$47.useId)();
 	const [open, setOpen] = (0, import_react$47.useState)(false);
+	const [ref, setRef] = (0, import_react$47.useState)("");
 	const [costConfirmed, setCostConfirmed] = (0, import_react$47.useState)(false);
 	const [pending, setPending] = (0, import_react$47.useState)(false);
 	const [error, setError] = (0, import_react$47.useState)(null);
 	function onOpenChange(next) {
 		setOpen(next);
 		if (next) {
+			setRef("");
 			setCostConfirmed(false);
 			setError(null);
 		}
@@ -302522,6 +302525,7 @@ function RebuildDialog({ install, target, disabled }) {
 			const { jobId } = await startSourceBuild({ data: {
 				kind: "rebuild",
 				installId: install.id,
+				ref,
 				costConfirmed
 			} });
 			await jobStarted(jobId, "Rebuild started");
@@ -302546,24 +302550,38 @@ function RebuildDialog({ install, target, disabled }) {
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime$76.jsxs)(LayerDialog.Title, { children: ["Rebuild ", install.label] }),
 				/* @__PURE__ */ (0, import_jsx_runtime$76.jsxs)(LayerDialog.Description, { children: [
-					"Builds the newest commit of ",
-					install.source?.ref ?? "its branch",
+					"Builds a branch, tag or commit for review. The current release follows",
+					" ",
+					install.source?.ref ?? "the default branch",
 					target === null ? "" : ` (${target.slice(0, 12)} when you checked)`,
-					" for review. Nothing changes until you review it and choose Update."
+					". Choose Update after reviewing the build to deploy it."
 				] }),
 				/* @__PURE__ */ (0, import_jsx_runtime$76.jsx)(LayerDialog.Body, { children: /* @__PURE__ */ (0, import_jsx_runtime$76.jsxs)("form", {
 					id: formId,
 					className: "grid gap-5",
 					onSubmit,
-					children: [/* @__PURE__ */ (0, import_jsx_runtime$76.jsx)(SourceBuildCostConfirmation, {
-						checked: costConfirmed,
-						onChange: setCostConfirmed,
-						disabled: pending,
-						what: `${install.name} again`
-					}), error !== null && /* @__PURE__ */ (0, import_jsx_runtime$76.jsx)(ErrorMessageBanner, {
-						message: error,
-						newTab: true
-					})]
+					children: [
+						/* @__PURE__ */ (0, import_jsx_runtime$76.jsx)(Input$2, {
+							label: "Branch, tag or commit",
+							value: ref,
+							onChange: (event) => setRef(event.currentTarget.value),
+							placeholder: install.source?.ref ?? "Default branch",
+							autoComplete: "off",
+							spellCheck: false,
+							maxLength: 200,
+							disabled: pending
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime$76.jsx)(SourceBuildCostConfirmation, {
+							checked: costConfirmed,
+							onChange: setCostConfirmed,
+							disabled: pending,
+							what: `${install.name} again`
+						}),
+						error !== null && /* @__PURE__ */ (0, import_jsx_runtime$76.jsx)(ErrorMessageBanner, {
+							message: error,
+							newTab: true
+						})
+					]
 				}) }),
 				/* @__PURE__ */ (0, import_jsx_runtime$76.jsx)(LayerDialog.Actions, {
 					dismissLabel: "Cancel",
